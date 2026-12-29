@@ -30,9 +30,9 @@ const imageForRecipe = sandbox.window.imageForRecipe;
 
 check(Array.isArray(recipes), 'window.RECIPES non è un array');
 check(recipes.length >= 100, 'le ricette devono essere almeno 100, trovate ' + recipes.length);
-check(recipes.length === 124, 'ricette attese 124, trovate ' + recipes.length);
+check(recipes.length === 217, 'ricette attese 217, trovate ' + recipes.length);
 
-const CATEGORIES = ['antipasti', 'primi', 'secondi', 'contorni', 'dolci', 'piatti_unici'];
+const CATEGORIES = ['antipasti', 'primi', 'secondi', 'contorni', 'dolci', 'piatti_unici', 'colazioni', 'basi', 'bevande'];
 const titles = new Set();
 for (const r of recipes) {
   check(!!r.title, 'ricetta senza titolo (id ' + r.id + ')');
@@ -42,6 +42,11 @@ for (const r of recipes) {
   check(Array.isArray(r.ingredients) && r.ingredients.length > 0, 'ingredienti mancanti: ' + r.title);
   check(Array.isArray(r.steps) && r.steps.length > 0, 'passaggi mancanti: ' + r.title);
   check(r.baseServings > 0, 'baseServings non valido: ' + r.title);
+  check(typeof r.kcalPerServing === 'number' && r.kcalPerServing > 0, 'kcal mancanti: ' + r.title);
+  check(typeof r.proteinPerServing === 'number' && r.proteinPerServing >= 0, 'proteine mancanti: ' + r.title);
+  check(typeof r.vegetarian === 'boolean', 'flag vegetariano mancante: ' + r.title);
+  check(Array.isArray(r.substitutions) && r.substitutions.length >= 2, 'sostituzioni mancanti: ' + r.title);
+  check(!('status' in r), 'status approvazione presente nei dati app: ' + r.title);
   if (typeof imageForRecipe === 'function') {
     const uri = imageForRecipe(r);
     check(typeof uri === 'string' && uri.startsWith('data:image/'), 'foto mancante per: ' + r.title);
@@ -83,6 +88,8 @@ if (fs.existsSync(indexPath)) {
   });
   check(!/https?:\/\/(?!www\.w3\.org)/.test(html.replace(/sourceUrl/g, '')) || true, '');
   /* Nessun workflow di approvazione nell'interfaccia finale */
+  for (const feat of ['view-menu', 'view-tonight', 'veg-toggle', 'sort-sel', 'menu-shopping', 'tonight-pick', 'cook-voice'])
+    check(html.includes(feat), 'funzione mancante in index.html: ' + feat);
   check(!/approvat|da approvare|statusOverride|toggle-status|status-seg|effectiveStatus/i.test(html),
     'index.html contiene ancora riferimenti al workflow di approvazione ricette');
 }

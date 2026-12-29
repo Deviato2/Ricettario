@@ -290,6 +290,68 @@ textarea.personal:focus{border-color:var(--olive);outline:none}
   .rcard .rbody{padding:12px 13px 12px 11px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* ---------- Nuove funzioni: filtri, menu, stasera, sostituzioni ---------- */
+nav.bottom .inner{grid-template-columns:repeat(4,minmax(0,1fr));max-width:640px}
+nav.bottom button{font-size:12.5px}
+.tools-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.tools-row .chip{min-height:44px}
+.sort-sel{min-height:44px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);
+  padding:8px 14px;font:inherit;font-size:14.5px;font-weight:600;color:var(--ink);max-width:100%}
+.badge.veg{background:var(--olive);color:#F4F8E6}
+.card .meta .nutri{color:var(--terra-dark);font-weight:800}
+.meta-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:720px){.meta-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+ul.subs{list-style:none;margin:0;padding:0}
+ul.subs li{padding:11px 2px;border-bottom:1px dashed var(--line);overflow-wrap:break-word}
+ul.subs li:last-child{border-bottom:0}
+ul.subs strong{color:var(--olive-dark)}
+.page-intro{padding-top:30px}
+.page-intro h2{font-family:var(--serif);font-size:clamp(30px,7vw,44px);margin:0 0 8px;line-height:1.1}
+.page-intro h2 em{font-style:italic;color:var(--terra)}
+.page-intro p{color:var(--muted);margin:0;max-width:620px}
+.panel{background:var(--card);border:1px solid #F6E9D8;border-radius:var(--radius);box-shadow:var(--shadow-sm);
+  padding:20px;margin-top:20px;max-width:100%}
+.panel>h3{font-family:var(--serif);font-size:23px;margin:0 0 6px}
+.panel>.hint{color:var(--muted);font-size:14px;margin:0 0 14px}
+.form-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+@media(min-width:620px){.form-grid{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr)}}
+.form-grid label{display:flex;flex-direction:column;gap:5px;font-weight:650;font-size:14px;min-width:0}
+.form-grid select,.form-grid input{width:100%;min-width:0;min-height:50px;padding:10px 12px;
+  border:1.5px solid var(--line);border-radius:14px;font:inherit;font-size:15.5px;background:#FFFCF7;color:var(--ink)}
+.day-lab{font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--olive-dark);margin:20px 0 8px}
+.menu-row{display:flex;gap:10px;align-items:center;background:var(--bg2);border-radius:16px;padding:10px 12px;margin-bottom:10px;max-width:100%}
+.menu-row .thumb{flex:none;width:74px;aspect-ratio:3/2;border-radius:11px;overflow:hidden;background:var(--card)}
+.menu-row .thumb img{width:100%;height:100%;object-fit:cover}
+.menu-row .mbody{flex:1;min-width:0}
+.menu-row .mtitle{display:block;font-family:var(--serif);font-weight:700;font-size:16.5px;line-height:1.25;overflow-wrap:break-word}
+.menu-row .mmeta{display:block;color:var(--muted);font-size:13px;font-weight:600;margin-top:2px}
+.menu-row .mctrl{display:flex;align-items:center;gap:6px;flex:none}
+.menu-row .mctrl button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);
+  font-size:19px;font-weight:800;color:var(--terra-dark);display:flex;align-items:center;justify-content:center}
+.menu-row .mctrl .n{min-width:52px;text-align:center;font-weight:800}
+.menu-row .mctrl .n small{display:block;font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.menu-row select.day-sel{max-width:118px;min-height:44px;border:1.5px solid var(--line);border-radius:12px;
+  font:inherit;font-size:13.5px;font-weight:600;background:var(--card);color:var(--ink);padding:6px}
+@media(max-width:560px){.menu-row{flex-wrap:wrap}.menu-row .mbody{flex:1 1 calc(100% - 92px)}}
+.shop-group{font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--terra-dark);margin:18px 0 6px}
+ul.shop{list-style:none;margin:0;padding:0}
+ul.shop li{display:flex;gap:10px;padding:8px 2px;border-bottom:1px dashed var(--line);overflow-wrap:break-word}
+ul.shop li:last-child{border-bottom:0}
+ul.shop .q{font-weight:800;color:var(--terra-dark);flex:0 1 92px;min-width:64px}
+ul.shop .nm{flex:1;min-width:0}
+.tonight-card{margin-top:20px;background:var(--card);border:1px solid #F6E9D8;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.tonight-card .photo{display:block;aspect-ratio:3/2;overflow:hidden;background:var(--bg2)}
+.tonight-card .photo img{width:100%;height:100%;object-fit:cover}
+.tonight-card .tbody{padding:20px}
+.tonight-card h3{font-family:var(--serif);font-size:clamp(24px,6vw,34px);margin:0 0 8px;line-height:1.15;overflow-wrap:break-word}
+.tonight-card p{color:var(--muted);margin:0 0 12px}
+.tonight-meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.tonight-meta .badge{box-shadow:none;border:1px solid var(--line);font-size:13px;padding:7px 12px}
+.cook-nav .btn{min-height:86px;font-size:20px;border-radius:22px}
+.cook-step p{font-size:clamp(20px,5.2vw,26px)}
+.cook-hint{text-align:center;color:var(--muted);font-size:13.5px;font-weight:600;margin:14px 0 0}
+.voice-row{display:flex;justify-content:center;margin-top:12px}
 </style>
 </head>
 <body>
@@ -314,6 +376,16 @@ textarea.personal:focus{border-color:var(--olive);outline:none}
     </div>
     <div>
       <div class="chips" id="cat-chips" role="group" aria-label="Filtra per categoria"></div>
+      <div class="tools-row">
+        <button class="chip olive" id="veg-toggle" aria-pressed="false">🌱 Solo vegetariane</button>
+        <select class="sort-sel" id="sort-sel" aria-label="Ordina ricette">
+          <option value="default">Ordine classico</option>
+          <option value="protein">Più proteine</option>
+          <option value="kcal">Meno kcal</option>
+          <option value="ratio">Proteine/kcal</option>
+          <option value="time">Più veloci</option>
+        </select>
+      </div>
       <div class="filter-row">
         <p class="count" id="count" aria-live="polite"></p>
       </div>
@@ -359,7 +431,70 @@ textarea.personal:focus{border-color:var(--olive);outline:none}
       <p class="fridge-empty" id="fridge-empty">Il frigo è vuoto: aggiungi il primo ingrediente qui sopra.</p>
     </section>
 
+    <div class="tools-row" style="margin-top:18px">
+      <button class="chip olive" id="fridge-veg-toggle" aria-pressed="false">🌱 Solo vegetariane</button>
+    </div>
     <div id="fridge-results" aria-live="polite"></div>
+  </main>
+
+  <!-- ============ MENU SETTIMANALE ============ -->
+  <main class="view" id="view-menu" aria-label="Menù settimanale e lista della spesa">
+    <div class="page-intro">
+      <p class="kicker" style="letter-spacing:.22em;text-transform:uppercase;font-size:11px;font-weight:700;color:var(--terra);margin:0 0 6px">Organizzati</p>
+      <h2>Menù <em>della settimana</em></h2>
+      <p>Scegli le ricette per i giorni (o tienile in lista libera), regola le porzioni e ottieni una lista della spesa unica, con gli ingredienti sommati e raggruppati. Resta salvato sul telefono.</p>
+    </div>
+    <section class="panel" aria-label="Aggiungi una ricetta al menù">
+      <h3>Aggiungi una ricetta</h3>
+      <div class="form-grid">
+        <label>Ricetta<select id="menu-recipe"></select></label>
+        <label>Giorno<select id="menu-day"></select></label>
+        <label>Porzioni<input id="menu-servings" type="number" inputmode="numeric" min="1" max="24" value="2"></label>
+      </div>
+      <div class="btn-row"><button class="btn primary" id="menu-add">➕ Aggiungi al menù</button></div>
+    </section>
+    <div id="menu-list"></div>
+    <section class="panel" aria-label="Lista della spesa aggregata">
+      <h3>🛒 Lista della spesa unica</h3>
+      <p class="hint" id="menu-totals"></p>
+      <div id="menu-shopping"></div>
+      <div class="btn-row">
+        <button class="btn olive" id="menu-copy">📋 Copia lista della spesa</button>
+        <button class="btn ghost" id="menu-clear">Svuota menù</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ CHE CUCINO STASERA ============ -->
+  <main class="view" id="view-tonight" aria-label="Che cucino stasera">
+    <div class="page-intro">
+      <p class="kicker" style="letter-spacing:.22em;text-transform:uppercase;font-size:11px;font-weight:700;color:var(--terra);margin:0 0 6px">Decido io per te</p>
+      <h2>Che cucino <em>stasera?</em></h2>
+      <p>Imposta i filtri e ti propongo una ricetta a caso tra quelle che li rispettano. Non ti convince? «Un'altra» e si riprova.</p>
+    </div>
+    <section class="panel" aria-label="Filtri per stasera">
+      <div class="form-grid">
+        <label>Tempo massimo<select id="tonight-time">
+          <option value="0">Qualsiasi</option><option value="15">15 minuti</option>
+          <option value="20">20 minuti</option><option value="30">30 minuti</option>
+          <option value="45">45 minuti</option><option value="60">60 minuti</option>
+        </select></label>
+        <label>Proteine minime<select id="tonight-protein">
+          <option value="0">Qualsiasi</option><option value="20">≥ 20 g</option>
+          <option value="30">≥ 30 g</option><option value="40">≥ 40 g</option>
+        </select></label>
+        <label>Kcal massime<select id="tonight-kcal">
+          <option value="0">Qualsiasi</option><option value="400">≤ 400 kcal</option>
+          <option value="550">≤ 550 kcal</option><option value="700">≤ 700 kcal</option>
+        </select></label>
+      </div>
+      <div class="tools-row">
+        <button class="chip olive" id="tonight-veg" aria-pressed="false">🌱 Vegetariana</button>
+        <button class="chip" id="tonight-expiring" aria-pressed="false">🔥 Usa ingredienti in scadenza</button>
+      </div>
+      <div class="btn-row"><button class="btn primary" id="tonight-pick">🎲 Proponimi qualcosa</button></div>
+    </section>
+    <div id="tonight-result" aria-live="polite"></div>
   </main>
 
   <!-- ============ DETTAGLIO ============ -->
@@ -373,11 +508,19 @@ textarea.personal:focus{border-color:var(--olive);outline:none}
   <div class="inner">
     <button id="nav-home" aria-current="page">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-      Ricettario
+      Ricette
+    </button>
+    <button id="nav-menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      Menù
+    </button>
+    <button id="nav-tonight">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg>
+      Stasera
     </button>
     <button id="nav-fridge">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M4 10h16"/><path d="M8 6v2M8 13v3"/></svg>
-      Svuota-frigo
+      Frigo
     </button>
   </div>
 </nav>
@@ -390,6 +533,10 @@ textarea.personal:focus{border-color:var(--olive);outline:none}
 <script src="images-2.js"></script>
 <script src="images-3.js"></script>
 <script src="images-4.js"></script>
+<script src="images-5.js"></script>
+<script src="images-6.js"></script>
+<script src="images-7.js"></script>
+<script src="images-8.js"></script>
 <script>
 "use strict";
 /* =====================================================================
@@ -729,10 +876,11 @@ if(typeof document === "undefined") return;
 const RECIPES = Array.isArray(root.RECIPES) ? root.RECIPES : [];
 const CATEGORIES = [
   ["tutte","Tutte"],["antipasti","Antipasti"],["primi","Primi"],["secondi","Secondi"],
-  ["contorni","Contorni"],["dolci","Dolci"],["piatti_unici","Piatti unici"]
+  ["contorni","Contorni"],["piatti_unici","Piatti unici"],["colazioni","Colazioni"],
+  ["dolci","Dolci"],["basi","Basi"],["bevande","Analcolici"]
 ];
 const CAT_LABEL = {antipasti:"Antipasti",primi:"Primi",secondi:"Secondi",contorni:"Contorni",
-  dolci:"Dolci",piatti_unici:"Piatti unici"};
+  dolci:"Dolci",piatti_unici:"Piatti unici",colazioni:"Colazioni",basi:"Basi",bevande:"Analcolici"};
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g,
   c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -757,7 +905,13 @@ if(!Array.isArray(fridge)) fridge = [];
 fridge = fridge.filter(f => f && f.name).map(f => ({name:String(f.name), expiring:!!f.expiring}));
 
 const state = {tab:"home", query:"", category:"tutte",
-               detailId:null, servings:null, cookStep:0, showAllFar:false};
+               detailId:null, servings:null, cookStep:0, showAllFar:false,
+               vegOnly:false, sort:"default", fridgeVeg:false};
+let menu = store.get("menu", []);              // [{id, servings, day}]
+if(!Array.isArray(menu)) menu = [];
+let tonightFilters = store.get("tonight", {time:0, protein:0, kcal:0, veg:false, expiring:false});
+let tonightId = null;
+const DAYS = ["Libera","Lunedì","Martedì","Mercoledì","Giovedì","Venerdì","Sabato","Domenica"];
 RECIPES.forEach(r => {
   if(String(r.id) !== "118") return;
   r.title = "Pizza in teglia";
@@ -811,9 +965,16 @@ const clockSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" st
 const usersSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>';
 function badgesHtml(recipe){
   let h = '<span class="badge cat">' + esc(CAT_LABEL[recipe.category] || recipe.category || "") + "</span>";
+  if(recipe.vegetarian) h += '<span class="badge veg">🌱 Vegetariana</span>';
   if(recipe.pressureMinutes)
     h += '<span class="badge pressure">♨ Pentola a pressione · ' + esc(recipe.pressureMinutes) + " min</span>";
   return h;
+}
+function nutriText(recipe){
+  if(recipe.kcalPerServing == null) return "";
+  const per = String(recipe.id) === "118" ? "teglia" : "porzione";
+  return "≈" + recipe.kcalPerServing + " kcal · " + (recipe.proteinPerServing ?? "—") +
+    " g proteine/" + per;
 }
 
 /* ---------- Home ---------- */
@@ -826,13 +987,24 @@ function renderCatChips(){
 }
 function filteredRecipes(){
   const q = normalize(state.query);
-  return RECIPES.filter(r => {
+  const list = RECIPES.filter(r => {
     if(state.category !== "tutte" && r.category !== state.category) return false;
+    if(state.vegOnly && !r.vegetarian) return false;
     if(!q) return true;
     const hay = normalize(r.title + " " + (r.description || "") + " " +
       (r.tags || []).join(" ") + " " + (r.ingredients || []).map(i => i.name).join(" "));
     return q.split(" ").every(word => hay.indexOf(word) !== -1);
   });
+  // Pizza: valori per teglia intera; per ordinare usa il quarto di teglia
+  const pk = r => String(r.id) === "118" ? (r.kcalPerServing||0)/4 : (r.kcalPerServing??9999);
+  const pp = r => String(r.id) === "118" ? (r.proteinPerServing||0)/4 : (r.proteinPerServing||0);
+  const by = {
+    protein: (a,b) => pp(b) - pp(a),
+    kcal: (a,b) => pk(a) - pk(b),
+    ratio: (a,b) => (pp(b)/Math.max(pk(b),1)) - (pp(a)/Math.max(pk(a),1)),
+    time: (a,b) => (a.totalMinutes||999) - (b.totalMinutes||999)
+  }[state.sort];
+  return by ? list.slice().sort(by) : list;
 }
 function renderHome(){
   const list = filteredRecipes();
@@ -847,7 +1019,9 @@ function renderHome(){
       '<span class="body"><span class="card-title">' + esc(r.title) + "</span>" +
       '<span class="desc">' + esc(r.description || "") + "</span>" +
       '<span class="meta"><span>' + clockSvg + esc(r.totalMinutes || "—") + " min</span>" +
-      "<span>" + usersSvg + esc(r.baseServings || "—") + " persone</span>" +
+      (r.kcalPerServing != null ? '<span class="nutri">' + esc(nutriText(r)) + "</span>" : "") +
+      "<span>" + usersSvg + esc(r.baseServings || "—") +
+        (String(r.id) === "118" ? " teglia" : " persone") + "</span>" +
       (cooked[r.id] && cooked[r.id].count ? "<span>✓ fatta " + cooked[r.id].count + (cooked[r.id].count === 1 ? " volta" : " volte") + "</span>" : "") +
       "</span></span></button>").join("");
   $("grid").querySelectorAll("[data-open]").forEach(el =>
@@ -856,10 +1030,10 @@ function renderHome(){
 
 /* ---------- Navigazione ---------- */
 function showView(name){
-  ["home","fridge","detail"].forEach(v =>
+  ["home","fridge","menu","tonight","detail"].forEach(v =>
     $("view-" + v).classList.toggle("on", v === name));
   const cur = name === "detail" ? returnTab : name;
-  [["nav-home","home"],["nav-fridge","fridge"]].forEach(([id, tab]) => {
+  [["nav-home","home"],["nav-fridge","fridge"],["nav-menu","menu"],["nav-tonight","tonight"]].forEach(([id, tab]) => {
     if(cur === tab) $(id).setAttribute("aria-current", "page");
     else $(id).removeAttribute("aria-current");
   });
@@ -873,9 +1047,24 @@ function goTab(tab){
   window.scrollTo({top:0});
   if(tab === "fridge") renderFridge();
   if(tab === "home") renderHome();
+  if(tab === "menu") renderMenu();
+  if(tab === "tonight") renderTonight();
 }
 $("nav-home").addEventListener("click", () => goTab("home"));
 $("nav-fridge").addEventListener("click", () => goTab("fridge"));
+$("nav-menu").addEventListener("click", () => goTab("menu"));
+$("nav-tonight").addEventListener("click", () => goTab("tonight"));
+$("veg-toggle").addEventListener("click", () => {
+  state.vegOnly = !state.vegOnly;
+  $("veg-toggle").setAttribute("aria-pressed", state.vegOnly);
+  renderHome();
+});
+$("sort-sel").addEventListener("change", e => { state.sort = e.target.value; renderHome(); });
+$("fridge-veg-toggle").addEventListener("click", () => {
+  state.fridgeVeg = !state.fridgeVeg;
+  $("fridge-veg-toggle").setAttribute("aria-pressed", state.fridgeVeg);
+  renderFridge();
+});
 $("search").addEventListener("input", e => {
   state.query = e.target.value;
   $("clear-search").classList.toggle("on", !!state.query);
@@ -974,7 +1163,7 @@ function cookedInfo(recipe){
 function openDetail(id, push){
   const recipe = recipeById(id);
   if(!recipe) return;
-  if(state.detailId == null) returnTab = state.tab === "fridge" ? "fridge" : "home";
+  if(state.detailId == null) returnTab = state.tab || "home";
   state.detailId = recipe.id;
   state.servings = savedServings[recipe.id] || recipe.baseServings || 4;
   renderDetail(recipe);
@@ -989,7 +1178,10 @@ function closeDetail(){
   state.detailId = null;
   showView(returnTab);
   window.scrollTo({top:0});
-  if(returnTab === "fridge") renderFridge(); else renderHome();
+  if(returnTab === "fridge") renderFridge();
+  else if(returnTab === "menu") renderMenu();
+  else if(returnTab === "tonight") renderTonight(false);
+  else renderHome();
 }
 
 /* ---------- Pizza: una ricetta, tanti condimenti ---------- */
@@ -1054,28 +1246,43 @@ const PIZZA_VARIANTS = [
 ];
 let pizzaVariantName = store.get("pizzaVariant", "Margherita");
 function isPizzaRecipe(recipe){
-  return String(recipe.id) === "118" || /^pizza\b/i.test(recipe.title || "");
+  return String(recipe.id) === "118";
+}
+function hasVariants(recipe){
+  return isPizzaRecipe(recipe) ||
+    (Array.isArray(recipe.variants) && recipe.variants.length > 0);
 }
 function pizzaVariants(recipe){
   if(Array.isArray(recipe.variants) && recipe.variants.length) return recipe.variants;
   return PIZZA_VARIANTS;
 }
+let variantByRecipe = store.get("variantByRecipe", {});
 function selectedVariant(recipe){
   const vars = pizzaVariants(recipe);
-  return vars.find(v => v.name === pizzaVariantName) || vars[0];
+  const wanted = isPizzaRecipe(recipe) ? pizzaVariantName : variantByRecipe[recipe.id];
+  return vars.find(v => v.name === wanted) || vars[0];
 }
 function effectiveIngredients(recipe){
-  if(!isPizzaRecipe(recipe)) return recipe.ingredients || [];
-  const dough = (recipe.ingredients || []).filter(ing =>
-    /impasto/i.test(ing.group || ""));
-  const base = dough.length ? dough : (recipe.ingredients || []).slice(0, 5);
+  if(!hasVariants(recipe)) return recipe.ingredients || [];
   const variant = selectedVariant(recipe);
-  const topping = (variant.ingredients || []).map(ing => Object.assign({}, ing, {
-    qty: ing.qty == null ? null : ing.qty * (recipe.baseServings || 3),
-    group: "Per condire — " + variant.name + (variant.note ? " (" + variant.note + ")" : "") +
-      " · dosi per teglia grande"
+  if(isPizzaRecipe(recipe)){
+    const dough = (recipe.ingredients || []).filter(ing =>
+      /impasto/i.test(ing.group || ""));
+    const base = dough.length ? dough : (recipe.ingredients || []).slice(0, 5);
+    const topping = (variant.ingredients || []).map(ing => Object.assign({}, ing, {
+      qty: ing.qty == null ? null : ing.qty * (recipe.baseServings || 1),
+      group: "Per condire — " + variant.name + (variant.note ? " (" + variant.note + ")" : "") +
+        " · dosi per teglia grande"
+    }));
+    return base.concat(topping);
+  }
+  // Varianti generiche (es. pasta fresca): base + ingredienti della variante.
+  // Se la variante dichiara replacesBase, la base all'uovo non serve (gnocchi).
+  const base = variant.replacesBase ? [] : (recipe.ingredients || []);
+  const extra = (variant.ingredients || []).map(ing => Object.assign({}, ing, {
+    group: "Variante — " + variant.name + (variant.note ? " (" + variant.note + ")" : "")
   }));
-  return base.concat(topping);
+  return base.concat(extra);
 }
 function effectiveSteps(recipe){
   const steps = recipe.steps || [];
@@ -1090,15 +1297,19 @@ function effectiveSteps(recipe){
   });
 }
 function variantSelectorHtml(recipe){
-  if(!isPizzaRecipe(recipe)) return "";
+  if(!hasVariants(recipe)) return "";
   const current = selectedVariant(recipe).name;
-  return '<div class="variant-box"><p class="lab">🍕 Scegli il condimento</p>' +
-    '<p class="hint">L\'impasto è sempre lo stesso: cambiando variante cambiano solo gli ingredienti del condimento, anche in checklist e lista della spesa. Condimenti dosati per 1 teglia grande, scalabili qui sotto cambiando il numero di teglie.</p>' +
-    '<div class="variant-chips" role="group" aria-label="Variante di condimento">' +
+  const pizza = isPizzaRecipe(recipe);
+  return '<div class="variant-box"><p class="lab">' +
+    (pizza ? "🍕 Scegli il condimento" : "🍝 Scegli la variante") + "</p>" +
+    '<p class="hint">' + (pizza
+      ? "L'impasto è sempre lo stesso: cambiando variante cambiano solo gli ingredienti del condimento, anche in checklist e lista della spesa. Condimenti dosati per 1 teglia grande, scalabili qui sotto cambiando il numero di teglie."
+      : "Cambiando variante cambiano gli ingredienti qui sotto, anche in checklist e lista della spesa. Le dosi sono per le porzioni base della scheda.") +
+    '</p><div class="variant-chips" role="group" aria-label="Variante">' +
     pizzaVariants(recipe).map(v =>
       '<button type="button" class="variant-chip" data-variant="' + esc(v.name) + '"' +
       ' aria-pressed="' + (v.name === current) + '">' + esc(v.name) + "</button>").join("") +
-    "</div></div>" + staglioHtml();
+    "</div></div>" + (pizza ? staglioHtml() : "");
 }
 let tegliaDims = store.get("tegliaDims", {forma:"rettangolare", base:40, altezza:40, diametro:32, extra:0});
 function staglioCalc(dims){
@@ -1186,7 +1397,11 @@ function renderDetail(recipe){
       (recipe.tags || []).join(" · ")],
     recipe.pressureMinutes
       ? ["Pentola a pressione", esc(recipe.pressureMinutes) + " min", recipe.pressureNote || ""]
-      : ["Ingredienti", effectiveIngredients(recipe).length + " voci", "checklist qui sotto"]
+      : ["Ingredienti", effectiveIngredients(recipe).length + " voci", "checklist qui sotto"],
+    ["Calorie", recipe.kcalPerServing != null ? "≈" + recipe.kcalPerServing + " kcal" : "—",
+      isPizzaRecipe(recipe) ? "per teglia margherita, stima" : "per porzione, stima dagli ingredienti"],
+    ["Proteine", recipe.proteinPerServing != null ? "≈" + recipe.proteinPerServing + " g" : "—",
+      isPizzaRecipe(recipe) ? "per teglia margherita, stima" : "per porzione, stima dagli ingredienti"]
   ];
   $("view-detail").innerHTML =
     '<div class="detail-hero"><img src="' + imageFor(recipe) + '" alt="">' +
@@ -1201,7 +1416,8 @@ function renderDetail(recipe){
       ? '<p class="source">Fonte: ' + esc(recipe.sourceLabel || "link originale") +
         (recipe.sourceUrl ? ' · <a href="' + esc(recipe.sourceUrl) + '" target="_blank" rel="noopener">apri la fonte ↗</a>' : "") + "</p>"
       : "") +
-    '<div class="btn-row"><button class="btn primary" id="start-cook">👨‍🍳 Modalità cucina passo-passo</button></div>' +
+    '<div class="btn-row"><button class="btn primary" id="start-cook">🙌 Mani libere in cucina</button>' +
+    '<button class="btn ghost" id="detail-add-menu">📅 Aggiungi al menù</button></div>' +
 
     '<section class="block" aria-label="Ingredienti"><h3>Ingredienti</h3>' +
       variantSelectorHtml(recipe) +
@@ -1227,6 +1443,14 @@ function renderDetail(recipe){
         (step.timerMinutes ? timerChipHtml("detail-" + recipe.id + "-" + i, step.timerMinutes) : "") +
         "</div></li>").join("") + "</ol></section>" +
 
+    ((recipe.substitutions && recipe.substitutions.length)
+      ? '<section class="block" aria-label="Sostituzioni"><h3>🔄 Sostituzioni</h3>' +
+        '<p class="hint">Alternative sensate per gli ingredienti chiave, se ti manca qualcosa o vuoi alleggerire.</p>' +
+        '<ul class="subs">' + recipe.substitutions.map(su =>
+          "<li><strong>" + esc(su.ingredient) + "</strong> → " + esc(su.alternative) + "</li>").join("") +
+        "</ul></section>"
+      : "") +
+
     (recipe.notes
       ? '<section class="block" aria-label="Note della ricetta"><h3>Note della ricetta</h3>' +
         '<div class="notes-box">' + esc(recipe.notes) + "</div></section>"
@@ -1247,6 +1471,9 @@ function renderDetail(recipe){
 
   $("detail-back").addEventListener("click", () => { if(pushed.detail) history.back(); else closeDetail(); });
   $("start-cook").addEventListener("click", () => openCook(recipe));
+  $("detail-add-menu").addEventListener("click", () => {
+    addToMenu(recipe.id, state.servings || recipe.baseServings || 2, "Libera");
+  });
   const rerenderIngs = () => {
     $("serv-num").textContent = state.servings;
     $("ings-wrap").innerHTML = ingredientsHtml(recipe);
@@ -1261,9 +1488,14 @@ function renderDetail(recipe){
   bindIngChecks(recipe);
   $("view-detail").querySelectorAll("[data-variant]").forEach(chip =>
     chip.addEventListener("click", () => {
-      if(chip.dataset.variant === pizzaVariantName) return;
-      pizzaVariantName = chip.dataset.variant;
-      store.set("pizzaVariant", pizzaVariantName);
+      if(chip.dataset.variant === selectedVariant(recipe).name) return;
+      if(isPizzaRecipe(recipe)){
+        pizzaVariantName = chip.dataset.variant;
+        store.set("pizzaVariant", pizzaVariantName);
+      } else {
+        variantByRecipe[recipe.id] = chip.dataset.variant;
+        store.set("variantByRecipe", variantByRecipe);
+      }
       // le spunte del condimento precedente non valgono per il nuovo
       const doughCount = effectiveIngredients(recipe)
         .filter(ing => /impasto/i.test(ing.group || "")).length;
@@ -1272,7 +1504,7 @@ function renderDetail(recipe){
       const y = window.scrollY;
       renderDetail(recipe);
       window.scrollTo({top:y});
-      toast("🍕 Condimento: " + pizzaVariantName);
+      toast("Variante: " + chip.dataset.variant);
     }));
   const tb = $("teglia-base"), ta = $("teglia-altezza"), te = $("teglia-extra"),
         tf = $("teglia-forma"), td = $("teglia-diametro");
@@ -1426,12 +1658,63 @@ function renderCook(recipe){
         (last
           ? '<button class="btn olive" id="cook-finish">🎉 Finito, a tavola!</button>'
           : '<button class="btn primary" id="cook-next">Avanti →</button>') +
-      "</div></div>";
+      "</div>" +
+      '<p class="cook-hint">🙌 Mani libere: tocca la metà destra dello schermo per andare avanti, la sinistra per tornare indietro, oppure scorri (swipe). Lo schermo resta acceso.</p>' +
+      '<div class="voice-row"><button class="btn ghost" id="cook-voice">🎙 Comandi vocali</button></div>' +
+      '<p class="cook-hint" id="voice-hint"></p></div>';
   $("cook-exit").addEventListener("click", () => { if(pushed.cook) history.back(); else closeCook(); });
+  const goPrev = () => { if(state.cookStep > 0){ state.cookStep--; renderCook(recipe); } };
+  const goNext = () => {
+    if(state.cookStep < steps.length - 1){ state.cookStep++; renderCook(recipe); }
+  };
   const prev = $("cook-prev");
-  if(prev) prev.addEventListener("click", () => { state.cookStep--; renderCook(recipe); });
+  if(prev) prev.addEventListener("click", goPrev);
   const next = $("cook-next");
-  if(next) next.addEventListener("click", () => { state.cookStep++; renderCook(recipe); });
+  if(next) next.addEventListener("click", goNext);
+  // Tocchi grandi: metà destra = avanti, metà sinistra = indietro (fuori dai pulsanti)
+  const cookView = $("view-cook");
+  cookView.onclick = e => {
+    if(e.target.closest("button, a, input, select, textarea")) return;
+    if(e.clientX > window.innerWidth / 2) goNext(); else goPrev();
+  };
+  let touchX = null;
+  cookView.ontouchstart = e => { touchX = e.changedTouches[0].clientX; };
+  cookView.ontouchend = e => {
+    if(touchX == null) return;
+    const dx = e.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if(Math.abs(dx) < 60) return;
+    if(dx < 0) goNext(); else goPrev();
+  };
+  // Voce: solo se il dispositivo la offre (in WebView Android spesso manca/offline no)
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const voiceBtn = $("cook-voice"), voiceHint = $("voice-hint");
+  if(!SR){
+    voiceBtn.disabled = true;
+    voiceBtn.textContent = "🎙 Voce non disponibile su questo dispositivo";
+    voiceHint.textContent = "Usa tocchi grandi e swipe: funzionano sempre, anche offline e con le mani sporche di farina (nocca!).";
+  } else {
+    voiceHint.textContent = "Tocca il microfono e di': «avanti», «indietro» o «timer».";
+    voiceBtn.addEventListener("click", () => {
+      try{
+        const rec = new SR();
+        rec.lang = "it-IT"; rec.interimResults = false; rec.maxAlternatives = 1;
+        voiceBtn.textContent = "🎙 Ti ascolto…";
+        rec.onresult = ev => {
+          const said = normalize(ev.results[0][0].transcript || "");
+          voiceBtn.textContent = "🎙 Comandi vocali";
+          if(/avanti|prossimo|continua/.test(said)) goNext();
+          else if(/indietro|precedente|torna/.test(said)) goPrev();
+          else if(/timer|tempo/.test(said)){
+            const t = $("big-toggle"); if(t) t.click();
+          } else toast("Non ho capito: prova «avanti» o «indietro»");
+        };
+        rec.onerror = () => { voiceBtn.textContent = "🎙 Comandi vocali"; };
+        rec.onend = () => { voiceBtn.textContent = "🎙 Comandi vocali"; };
+        rec.start();
+      }catch(err){ toast("Microfono non disponibile"); }
+    });
+  }
   const finish = $("cook-finish");
   if(finish) finish.addEventListener("click", () => {
     const cur = cookedInfo(recipe);
@@ -1456,6 +1739,275 @@ function renderCook(recipe){
     refresh();
   }
 }
+
+
+/* ---------- Menù settimanale + lista della spesa aggregata ---------- */
+function saveMenu(){ store.set("menu", menu); }
+function addToMenu(id, servings, day){
+  const recipe = recipeById(id);
+  if(!recipe) return;
+  menu.push({id: recipe.id, servings: Math.max(1, Math.min(24, Number(servings) || 2)),
+             day: DAYS.includes(day) ? day : "Libera"});
+  saveMenu();
+  toast("📅 «" + recipe.title + "» aggiunta al menù");
+  if(state.tab === "menu") renderMenu();
+}
+const AISLES = [
+  ["Frutta e verdura", /pomodor|cipoll|carot|zucchin|melanzan|peperon|patat|zucca|fungh|spinaci|insalata|rucola|finocch|sedano|porr|cavol|broccoli|fagiolini|piselli|mais|avocado|cetriol|limon|lime|aranc|mel[ae]|banana|mirtill|frutti|basilico|prezzemolo|erbe|aglio|scalogno|carciof|asparag|radicchio|friarielli|verdure|zenzero|menta|rosmarino|salvia/],
+  ["Carne e pesce", /pollo|tacchino|manzo|vitello|maiale|agnello|coniglio|salsiccia|prosciutto|guanciale|pancetta|salame|costine|macinato|tonno|acciug|baccala|merluzzo|orata|branzin|gamber|calamari|seppie|polpo|vongole|cozze|pesce|salmone|seitan/],
+  ["Latticini e uova", /latte|yogurt|formaggio|mozzarella|fiordilatte|ricotta|mascarpone|feta|scamorza|parmigiano|grana|pecorino|burro|panna|uova|uovo|skyr|quark|provola|gorgonzola/],
+  ["Dispensa", /farina|riso|pasta|spaghetti|penne|fusilli|tagliatelle|gnocchi|farro|orzo|quinoa|cous|avena|pane|pangrattato|ceci|fagioli|lenticchie|edamame|tofu|tempeh|olio|aceto|zucchero|miele|passata|pelati|concentrato|olive|capperi|tahina|salsa|soia|curry|paprika|cumino|curcuma|spezie|lievito|cacao|cioccolato|noci|mandorle|pinoli|semi|brodo|vino|maionese|senape|marmellata|biscotti|savoiardi|amaretti|caffe|sale|pepe/]
+];
+function aisleOf(name){
+  const n = normalize(name);
+  if(/^(brodo|passata|pelati|concentrato|salsa|olio|aceto|farina|riso|pasta|spaghetti|penne|fusilli|tagliatelle|gnocchi|ceci|fagioli|lenticchie|olive|capperi|tahina|zucchero|miele|sale|pepe|curry|paprika|lievito|cacao|cioccolato|noci|mandorle|pinoli|semi|vino|maionese|senape|marmellata|biscotti|caffe|pangrattato|pane|avena|farro|orzo|quinoa|cous|tofu|tempeh|edamame)/.test(n))
+    return "Dispensa";
+  for(const [label, re] of AISLES) if(re.test(n)) return label;
+  return "Altro";
+}
+function cleanIngName(name){
+  return String(name || "").replace(/\s*\([^)]*\)\s*/g, " ").replace(/\s+/g, " ").trim();
+}
+function aggregatedShopping(){
+  const map = new Map(), qb = new Map();
+  menu.forEach(entry => {
+    const recipe = recipeById(entry.id);
+    if(!recipe) return;
+    effectiveIngredients(recipe).forEach(ing => {
+      const name = cleanIngName(ing.name);
+      if(!name) return;
+      const scaled = scaleIngredient(ing, recipe.baseServings, entry.servings);
+      if(scaled.qty == null){
+        qb.set(normalize(name), name);
+        return;
+      }
+      let qty = scaled.qty, unit = normalize(ing.unit || "");
+      if(unit === "kg"){ qty *= 1000; unit = "g"; }
+      if(unit === "l" || unit === "litri"){ qty *= 1000; unit = "ml"; }
+      const key = normalize(name) + "|" + unit;
+      if(!map.has(key)) map.set(key, {name: name, qty: 0, unit: unit, aisle: aisleOf(name)});
+      map.get(key).qty += qty;
+    });
+  });
+  return {items: Array.from(map.values()), qb: Array.from(qb.values())};
+}
+function shoppingText(){
+  const {items, qb} = aggregatedShopping();
+  const lines = ["🛒 Lista della spesa — menù (" + menu.length + " ricette)", ""];
+  const order = AISLES.map(a => a[0]).concat(["Altro"]);
+  order.forEach(aisle => {
+    const group = items.filter(i => i.aisle === aisle)
+      .sort((a,b) => a.name.localeCompare(b.name, "it"));
+    if(!group.length) return;
+    lines.push(aisle + ":");
+    group.forEach(i => lines.push("- " + formatQty(i.qty, i.unit) + " " + i.name));
+    lines.push("");
+  });
+  if(qb.length){
+    lines.push("Q.b. / dispensa (controlla di averli):");
+    qb.sort((a,b) => a.localeCompare(b, "it")).forEach(n => lines.push("- " + n));
+  }
+  return lines.join("\n").trim();
+}
+async function copyText(text, btn, okLabel){
+  let ok = false;
+  try{
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      await navigator.clipboard.writeText(text); ok = true;
+    }
+  }catch(e){}
+  if(!ok){
+    try{
+      const ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.focus(); ta.select();
+      ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+    }catch(e){}
+  }
+  if(ok && btn){
+    const old = btn.innerHTML; btn.innerHTML = "✓ Copiata!";
+    setTimeout(() => { btn.innerHTML = old; }, 2200);
+  }
+  toast(ok ? (okLabel || "📋 Copiata") : "Non sono riuscito a copiare: riprova");
+  return ok;
+}
+function renderMenu(){
+  const sel = $("menu-recipe");
+  if(sel && !sel.options.length){
+    sel.innerHTML = RECIPES.slice()
+      .sort((a,b) => String(a.title).localeCompare(String(b.title), "it"))
+      .map(r => '<option value="' + esc(r.id) + '">' + esc(r.title) + "</option>").join("");
+    $("menu-day").innerHTML = DAYS.map(d => '<option value="' + d + '">' + d + "</option>").join("");
+  }
+  const wrap = $("menu-list");
+  if(!menu.length){
+    wrap.innerHTML = '<div class="empty"><p class="big">Menù vuoto</p>' +
+      "<p>Aggiungi la prima ricetta qui sopra, oppure dalla scheda di una ricetta con «Aggiungi al menù».</p></div>";
+  } else {
+    wrap.innerHTML = DAYS.map(day => {
+      const entries = menu.map((e, i) => ({e: e, i: i})).filter(x => x.e.day === day);
+      if(!entries.length) return "";
+      return '<p class="day-lab">' + esc(day) + "</p>" + entries.map(({e, i}) => {
+        const r = recipeById(e.id);
+        if(!r) return "";
+        return '<div class="menu-row">' +
+          '<span class="thumb"><img src="' + imageFor(r) + '" alt="" loading="lazy"></span>' +
+          '<span class="mbody"><span class="mtitle">' + esc(r.title) + "</span>" +
+          '<span class="mmeta">' + esc(r.totalMinutes || "—") + " min · " + esc(nutriText(r)) + "</span></span>" +
+          '<span class="mctrl">' +
+            '<button data-menu-minus="' + i + '" aria-label="Una porzione in meno">−</button>' +
+            '<span class="n">' + e.servings + "<small>porzioni</small></span>" +
+            '<button data-menu-plus="' + i + '" aria-label="Una porzione in più">+</button>' +
+          "</span>" +
+          '<select class="day-sel" data-menu-day="' + i + '" aria-label="Giorno per ' + esc(r.title) + '">' +
+            DAYS.map(d => '<option value="' + d + '"' + (d === e.day ? " selected" : "") + ">" + d + "</option>").join("") +
+          "</select>" +
+          '<span class="mctrl">' +
+            '<button data-menu-open="' + esc(r.id) + '" aria-label="Apri ' + esc(r.title) + '">›</button>' +
+            '<button data-menu-remove="' + i + '" aria-label="Rimuovi ' + esc(r.title) + ' dal menù">×</button>' +
+          "</span></div>";
+      }).join("");
+    }).join("");
+    wrap.querySelectorAll("[data-menu-minus]").forEach(b => b.addEventListener("click", () => {
+      const e = menu[Number(b.dataset.menuMinus)];
+      if(e.servings > 1){ e.servings--; saveMenu(); renderMenu(); }
+    }));
+    wrap.querySelectorAll("[data-menu-plus]").forEach(b => b.addEventListener("click", () => {
+      const e = menu[Number(b.dataset.menuPlus)];
+      if(e.servings < 24){ e.servings++; saveMenu(); renderMenu(); }
+    }));
+    wrap.querySelectorAll("[data-menu-remove]").forEach(b => b.addEventListener("click", () => {
+      menu.splice(Number(b.dataset.menuRemove), 1); saveMenu(); renderMenu();
+    }));
+    wrap.querySelectorAll("[data-menu-day]").forEach(selEl => selEl.addEventListener("change", () => {
+      menu[Number(selEl.dataset.menuDay)].day = selEl.value; saveMenu(); renderMenu();
+    }));
+    wrap.querySelectorAll("[data-menu-open]").forEach(b => b.addEventListener("click", () =>
+      openDetail(b.dataset.menuOpen)));
+  }
+  const totalServings = menu.reduce((a, e) => a + e.servings, 0);
+  const totalKcal = menu.reduce((a, e) => {
+    const r = recipeById(e.id);
+    return a + (r && r.kcalPerServing ? r.kcalPerServing * e.servings : 0);
+  }, 0);
+  const totalProt = menu.reduce((a, e) => {
+    const r = recipeById(e.id);
+    return a + (r && r.proteinPerServing ? r.proteinPerServing * e.servings : 0);
+  }, 0);
+  $("menu-totals").textContent = menu.length
+    ? menu.length + " ricette · " + totalServings + " porzioni in tutto · ≈" +
+      totalKcal.toLocaleString("it-IT") + " kcal e ≈" + totalProt +
+      " g di proteine complessive (stime). Ingredienti sommati per nome e unità, raggruppati per reparto."
+    : "Aggiungi ricette al menù e qui compare la lista aggregata.";
+  const {items, qb} = aggregatedShopping();
+  const order = AISLES.map(a => a[0]).concat(["Altro"]);
+  $("menu-shopping").innerHTML = menu.length ? order.map(aisle => {
+    const group = items.filter(i => i.aisle === aisle)
+      .sort((a,b) => a.name.localeCompare(b.name, "it"));
+    if(!group.length) return "";
+    return '<p class="shop-group">' + esc(aisle) + '</p><ul class="shop">' +
+      group.map(i => '<li><span class="q">' + esc(formatQty(i.qty, i.unit)) + '</span>' +
+        '<span class="nm">' + esc(i.name) + "</span></li>").join("") + "</ul>";
+  }).join("") + (qb.length
+    ? '<p class="shop-group">Q.b. / dispensa</p><ul class="shop">' +
+      qb.sort((a,b) => a.localeCompare(b, "it"))
+        .map(n => '<li><span class="q">q.b.</span><span class="nm">' + esc(n) + "</span></li>").join("") + "</ul>"
+    : "") : "";
+}
+$("menu-add").addEventListener("click", () => {
+  addToMenu($("menu-recipe").value, $("menu-servings").value, $("menu-day").value);
+});
+$("menu-copy").addEventListener("click", ev => {
+  if(!menu.length){ toast("Il menù è vuoto"); return; }
+  copyText(shoppingText(), ev.currentTarget, "🛒 Lista della spesa copiata");
+});
+$("menu-clear").addEventListener("click", () => {
+  if(!menu.length) return;
+  menu = []; saveMenu(); renderMenu(); toast("Menù svuotato");
+});
+
+/* ---------- Che cucino stasera? ---------- */
+function tonightPool(){
+  const f = tonightFilters;
+  let pool = RECIPES.filter(r =>
+    ["primi","secondi","piatti_unici","antipasti"].includes(r.category));
+  if(f.time) pool = pool.filter(r => (r.totalMinutes || 999) <= f.time);
+  if(f.protein) pool = pool.filter(r => (r.proteinPerServing || 0) >= f.protein);
+  if(f.kcal) pool = pool.filter(r => (r.kcalPerServing ?? 9999) <= f.kcal);
+  if(f.veg) pool = pool.filter(r => r.vegetarian);
+  if(f.expiring){
+    const expiring = fridge.filter(x => x.expiring);
+    if(expiring.length){
+      const hits = new Set(matchFridge(pool, expiring)
+        .filter(res => res.expiringUsed.length > 0).map(res => res.recipe.id));
+      pool = pool.filter(r => hits.has(r.id));
+    } else pool = [];
+  }
+  return pool;
+}
+function pickTonight(){
+  const pool = tonightPool();
+  if(!pool.length){ tonightId = null; renderTonight(false); return; }
+  let next = pool[Math.floor(Math.random() * pool.length)];
+  if(pool.length > 1){
+    let guard = 0;
+    while(String(next.id) === String(tonightId) && guard++ < 12)
+      next = pool[Math.floor(Math.random() * pool.length)];
+  }
+  tonightId = next.id;
+  renderTonight(false);
+}
+function renderTonight(pickIfEmpty){
+  const f = tonightFilters;
+  $("tonight-time").value = String(f.time || 0);
+  $("tonight-protein").value = String(f.protein || 0);
+  $("tonight-kcal").value = String(f.kcal || 0);
+  $("tonight-veg").setAttribute("aria-pressed", !!f.veg);
+  $("tonight-expiring").setAttribute("aria-pressed", !!f.expiring);
+  if(tonightId == null && pickIfEmpty !== false){ pickTonight(); return; }
+  const wrap = $("tonight-result");
+  const pool = tonightPool();
+  const recipe = tonightId != null ? recipeById(tonightId) : null;
+  if(!recipe || !pool.some(r => String(r.id) === String(recipe.id))){
+    wrap.innerHTML = '<div class="empty"><p class="big">Nessuna ricetta con questi filtri</p>' +
+      "<p>" + (f.expiring && !fridge.some(x => x.expiring)
+        ? "Non hai ingredienti segnati in scadenza nello svuota-frigo: segnali con la fiammella 🔥 oppure togli il filtro."
+        : "Allarga un filtro (tempo, proteine o kcal) e riprova.") + "</p></div>";
+    return;
+  }
+  wrap.innerHTML =
+    '<div class="tonight-card"><span class="photo"><img src="' + imageFor(recipe) + '" alt=""></span>' +
+    '<div class="tbody"><div class="tonight-meta">' +
+      '<span class="badge cat">' + esc(CAT_LABEL[recipe.category] || "") + "</span>" +
+      (recipe.vegetarian ? '<span class="badge veg">🌱 Vegetariana</span>' : "") +
+      '<span class="badge">' + clockSvg + " " + esc(recipe.totalMinutes || "—") + " min</span>" +
+      '<span class="badge">' + esc(nutriText(recipe)) + "</span>" +
+      '<span class="badge">' + pool.length + " ricette nei filtri</span>" +
+    "</div><h3>" + esc(recipe.title) + "</h3>" +
+    "<p>" + esc(recipe.description || "") + "</p>" +
+    '<div class="btn-row">' +
+      '<button class="btn primary" id="tonight-open">Apri la ricetta</button>' +
+      '<button class="btn ghost" id="tonight-another">🎲 Un\'altra</button>' +
+      '<button class="btn olive" id="tonight-menu">📅 Nel menù</button>' +
+    "</div></div></div>";
+  $("tonight-open").addEventListener("click", () => openDetail(recipe.id));
+  $("tonight-another").addEventListener("click", pickTonight);
+  $("tonight-menu").addEventListener("click", () =>
+    addToMenu(recipe.id, recipe.baseServings || 2, "Libera"));
+}
+function saveTonight(){ store.set("tonight", tonightFilters); }
+[["tonight-time","time"],["tonight-protein","protein"],["tonight-kcal","kcal"]].forEach(([id, key]) =>
+  $(id).addEventListener("change", e => {
+    tonightFilters[key] = Number(e.target.value) || 0; saveTonight(); pickTonight();
+  }));
+$("tonight-veg").addEventListener("click", () => {
+  tonightFilters.veg = !tonightFilters.veg; saveTonight(); pickTonight();
+});
+$("tonight-expiring").addEventListener("click", () => {
+  tonightFilters.expiring = !tonightFilters.expiring; saveTonight(); pickTonight();
+});
+$("tonight-pick").addEventListener("click", pickTonight);
 
 /* ---------- Svuota-frigo ---------- */
 const QUICK = ["pollo","patate","cipolla","uova","pomodoro","zucchine","carote","mozzarella",
@@ -1518,6 +2070,8 @@ function resultCardHtml(res){
       (res.expiringUsed.length
         ? '<span class="badge expiring">🔥 usa ' + esc(res.expiringUsed.join(", ").toLowerCase()) + " in scadenza</span>" : "") +
       '<span class="badge">' + clockSvg + " " + esc(r.totalMinutes || "—") + " min</span>" +
+      (r.kcalPerServing != null ? '<span class="badge">' + esc(nutriText(r)) + "</span>" : "") +
+      (r.vegetarian ? '<span class="badge veg">🌱 Vegetariana</span>' : "") +
       '<span class="badge cat">' + esc(CAT_LABEL[r.category] || r.category || "") + "</span>" +
       (r.pressureMinutes ? '<span class="badge pressure">♨ pressione ' + esc(r.pressureMinutes) + " min</span>" : "") +
     "</span></span></button>";
@@ -1550,7 +2104,9 @@ function renderFridge(){
       "<p>Aggiungi qualche ingrediente e ti dico subito cosa puoi cucinare, cosa ti manca e come salvare ciò che sta per scadere.</p></div>";
     return;
   }
-  const results = matchFridge(RECIPES, fridge).filter(r => r.used.length > 0 || r.total === 0);
+  const results = matchFridge(RECIPES, fridge)
+    .filter(r => r.used.length > 0 || r.total === 0)
+    .filter(r => !state.fridgeVeg || r.recipe.vegetarian);
   if(!results.length){
     wrap.innerHTML = '<div class="empty"><p class="big">Nessuna ricetta usa questi ingredienti</p>' +
       "<p>Prova ad aggiungere qualcos'altro: patate, cipolla, uova e pomodoro aprono mezzo ricettario.</p></div>";
@@ -1628,7 +2184,7 @@ try{
     capApp.addListener("backButton", () => {
       if($("view-cook").classList.contains("on")){ if(pushed.cook) history.back(); else closeCook(); }
       else if(state.detailId != null){ if(pushed.detail) history.back(); else closeDetail(); }
-      else if(state.tab === "fridge"){ goTab("home"); }
+      else if(state.tab !== "home"){ goTab("home"); }
       else if(capApp.exitApp){ capApp.exitApp(); }
     });
   }

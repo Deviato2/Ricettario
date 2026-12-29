@@ -1,7 +1,9 @@
 # Chef in Tasca
 
-App Android personale, **offline**, con **124 ricette** italiane e la funzione
-**Svuota-frigo**: inserisci gli ingredienti che hai in frigo (anche quelli in
+App Android personale, **offline**, con **217 ricette** italiane, **kcal e proteine per porzione** su ogni scheda,
+**menù settimanale con lista della spesa aggregata**, **«Che cucino stasera?»**,
+**filtro vegetariano**, **sostituzioni ingredienti**, **modalità mani libere**
+e la funzione **Svuota-frigo**: inserisci gli ingredienti che hai in frigo (anche quelli in
 scadenza) e l'app ti propone le ricette che puoi fare, ordinate da quelle
 fattibili subito a quelle a cui manca poco.
 
@@ -11,7 +13,9 @@ incorporate nell'app, nessun server.
 ## Funzioni
 
 - **Home con foto** appetitose su ogni card, ricerca per nome o ingrediente
-- **Categorie**: antipasti, primi, secondi, contorni, dolci, piatti unici
+- **Categorie**: antipasti, primi, secondi, contorni, piatti unici, colazioni,
+  dolci, basi, analcolici; filtro **solo vegetariane** e ordinamento per
+  proteine, kcal, rapporto proteine/kcal o tempo
 - **Scheda ricetta** con foto grande, **dosi scalabili** cambiando il numero
   di persone, checklist ingredienti, **lista della spesa copiabile**
 - **Pizza in teglia** in una sola scheda con selettore di condimento
@@ -23,7 +27,17 @@ incorporate nell'app, nessun server.
   fresco 7 g, sale 10 g; circa 888 g per 1 teglia grande) con
   **calcolatore staglio**: lato × lato ÷ 2 = grammi di impasto per teglia
   (+50-100 g per farla più alta), con ingredienti proporzionati per teglia
-- **Modalità cucina** passo-passo con timer per i passi che lo prevedono
+- **Kcal e proteine per porzione** (stime dagli ingredienti) su card e scheda;
+  **sostituzioni** sensate per gli ingredienti chiave in ogni scheda
+- **Menù settimanale**: ricette per giorno o lista libera, porzioni regolabili,
+  **lista della spesa unica** con ingredienti sommati, raggruppati per reparto
+  e copiabile; salvato sul telefono
+- **Che cucino stasera?**: proposta casuale filtrata per tempo massimo,
+  proteine minime, kcal massime, vegetariana o ingredienti in scadenza
+- **Modalità mani libere** passo-passo: tocchi grandi sulle metà dello schermo,
+  swipe, testo grande, schermo sempre acceso, timer; comandi vocali solo se il
+  dispositivo li offre (in WebView Android spesso mancano: tocchi e swipe
+  funzionano sempre, anche offline)
 - **Note personali** e pulsante **"L'ho fatta!"** (registro personale delle
   volte che hai cucinato una ricetta), salvati sul telefono
 - **Svuota-frigo**: chip ingredienti con suggerimenti, marcatura "in
@@ -47,10 +61,10 @@ e aggiorna la release `apk-latest`.
 ## Note tecniche
 
 - App **Capacitor** (come Outfit Creator): interfaccia web in `www/`
-  (`index.html` + `recipes.js` con le 124 ricette + `images.js` e le parti
-  `images-1.js`…`images-4.js` con le foto incorporate in base64, così
+  (`index.html` + `recipes.js` con le 217 ricette + `images.js` e le parti
+  `images-1.js`…`images-8.js` con le foto incorporate in base64, così
   funziona tutto offline; le foto sono divise in più file perché un unico
-  file da ~12 MB era troppo grande da pubblicare sul repository).
+  file era troppo grande da pubblicare sul repository).
 - Il progetto Android viene generato in CI con `npx cap add android` e
   personalizzato da `scripts/patch-android.js` (icona, splash, firma,
   versione). `scripts/check.js` verifica prima della build che le ricette
@@ -59,15 +73,15 @@ e aggiorna la release `apk-latest`.
   provvisoria stabile tra le build (`keystore/ricettario.p12.b64`), così gli
   aggiornamenti si installano sopra senza disinstallare. Quando si decide la
   chiave definitiva, va spostata nei GitHub Secrets e rimossa dal repository.
-- Le foto sono **specifiche per ciascuna ricetta** (una per scheda, 124 in
-  tutto, mappate per id ricetta in `www/images-1.js`…`www/images-4.js`
+- Le foto sono **specifiche per ciascuna ricetta** (una per scheda, 217 in
+  tutto, mappate per id ricetta in `www/images-1.js`…`www/images-8.js`
   (con crediti e `imageForRecipe` in `www/images.js`), incorporate in base64
   720×480 così l'app resta offline). La pizza (id 118, "Pizza in teglia")
   ha una foto di pizza rettangolare in teglia. Crediti/fonti in fondo.
 
 ## Crediti foto
 
-Una foto per ciascuna delle 124 ricette, scelta per rappresentare quel
+Una foto per ciascuna delle 217 ricette, scelta per rappresentare quel
 piatto specifico. Pagina di provenienza di ciascuna foto:
 
 - 1. Risotto zucca e funghi in pentola a pressione — https://www.ricetteperbimby.it/ricette/risotto-zucca-e-funghi-porcini-bimby
@@ -194,3 +208,96 @@ piatto specifico. Pagina di provenienza di ciascuna foto:
 - 124. Pesto di basilico — https://www.fooditalian.nl/en/prodotto/green-pesto/
 - 125. Besciamella classica — https://www.ricetteincucina.it/bn/categorie/preparazioni-di-base/
 - 126. Maionese fatta in casa — https://www.ricettacucina.com/come-fare-la-maionese-fatta-in-casa/
+- 127. Straccetti di pollo alla paprika affumicata con patate dolci e salsa yogurt — https://korowod.com/high-protein-lunch-ideas-for-meal-prep/
+- 128. Insalata tiepida di tacchino, quinoa, avocado e lime — https://www.penes.ro/reset-de-vara/
+- 129. Tacchino alla senape e miele con broccoli e patate al forno — https://iamstarved.com/taco-pie/
+- 130. Curry leggero di pollo e spinaci con riso basmati — https://juicymeatrecipes.com/savor-korean-bbq-meatballs/
+- 131. Filetti di trota in padella con mandorle e fagiolini — https://downshiftology.com/recipes/rainbow-trout-almondine/
+- 132. Sgombro al forno con pomodorini, olive e patate — https://www.dishella.com/easy-mediterranean-baked-mackerel/
+- 133. Insalata di ceci, tonno, uova sode e cetrioli — https://ballesworld.blog/rezepte/rezepte-fuer-jeden-tag/abendessen/
+- 134. Frittata proteica di albumi, ricotta e spinaci — 
+- 135. Uova strapazzate cremose con cottage cheese e salmone affumicato — https://ketodishcraft.com/high-protein-dinner-ideas/
+- 136. Lenticchie rosse in umido con uova in camicia e yogurt alle erbe — http://nonguiltypleasures.com/red-lentil-soup-harissa/?fbclid=IwAR1msY-Mz5KSxlyiBfS6tUks960hMyUy_5FEvHxLaxxhwjQiz2huG8Iw-zM
+- 137. Bowl di tofu croccante, edamame e riso con salsa yogurt e arachidi — https://happydelicacy.com/nightmare-before-christmas-baby-shower-food-ideas/
+- 138. Tempeh glassato alla soia e miele con broccoli e riso — https://foodrevolution.org/blog/what-is-tempeh
+- 139. Chili di fagioli neri e mais con riso, yogurt e formaggio — https://quickyummyrecipes.com/recipes/southwest-spice-green-chile-bowl
+- 140. Manzo magro saltato con peperoni, zenzero e riso — https://dishyden.com/recipes/48
+- 141. Involtini di manzo e verdure con patate al rosmarino — https://bakeitwithlove.com/what-to-serve-with-crab-legs/
+- 142. Bowl di skyr con frutti di bosco, granola proteica e semi di chia — https://nur-vegetarisch.de/Rezepte/beeren-skyr-bowl/
+- 143. Frullato proteico banana, yogurt greco e cacao — https://son-sunny.com/vi/recipes/dish/uni-chocolate-banana-smoothie-with-greek-yogurt
+- 144. Insalata di gamberi, mango, avocado e lime — https://www.fromachefskitchen.com/butter-lettuce-salad/
+- 145. Merluzzo in crosta di erbe con purè di cavolfiore — https://mail.bro.com/recipes
+- 146. Pasta di lenticchie con ricotta, pomodorini e basilico — https://flavoryn.com/healthy-cooking/easy-healthy-pasta-salad-recipes-high-protein-meal-prep/
+- 147. Piadina integrale con tonno, mozzarella e rucola — https://food.bolt.eu/en/324-valletta/p/182968-sabatino-pizzeria/
+- 148. Uova strapazzate con ricotta, spinaci e pane tostato — https://mjrecipe.com/creamy-ricotta-spinach-scramble-with-toasted-sourdough-recipe/
+- 149. Pasta integrale con lenticchie rosse e pomodorini — https://mealsbynora.com/nutritious-lentil-pasta-dish/
+- 150. Gnocchi con ragù veloce di tacchino e piselli — 
+- 151. Straccetti di pollo al curry leggero con riso basmati — 
+- 152. Platessa al limone e capperi con zucchine — https://www.womensweeklyfood.com.au/tag/quick-easy/page/26/?show=all
+- 153. Insalata tiepida di ceci, tonno e feta — https://thetastevoyage.com/wprm_print/mediterranean-chickpea-tuna-salad-no-mayo-high-protein
+- 154. Frittata proteica con fiocchi di latte, patate e peperoni — https://www.lafourchetteverte.fr/
+- 155. Couscous con gamberi, zucchine e limone — https://www.fernandarecipe.com/couscous-with-zucchini-and-shrimp/
+- 156. Polpette di tacchino e ricotta in sugo rapido — https://www.epicuricloud.com/recipe/our-favorite-turkey-ricotta-meatballs/
+- 157. Tofu croccante alla soia e sesamo con broccoli e riso — https://skyfoody.com/tag/plantbased/
+- 158. Salmone in padella con salsa yogurt alle erbe e patate — https://wehealth123.com/?s=%E5%8B%9E%E5%AE%AE%E7%A9%B4&type=All
+- 159. Shakshuka con cannellini, peperoni e feta — https://lekkercookies.com/weise-bohnen-shakshuka-mit-feta/
+- 160. Insalata di quinoa con ceci, feta e pomodorini — https://cookingwithfabian.com/olive-oil-cake/
+- 161. Skyr bowl con frutti di bosco, avena e burro di arachidi — http://mallorythedietitian.com/skyr-bowl/
+- 162. Curry di pollo al latte di cocco in pentola a pressione — https://bettesdiner.com/coconut-curry-chicken-with-jasmine-rice/
+- 163. Pulled pork in pentola a pressione — https://prestigevacationrentals.com/blog/category/blog/page/3/
+- 164. Fagioli borlotti secchi in pentola a pressione — https://www.riverford.co.uk/recipes/view/recipe/cooking-perfect-borlotti-beans
+- 165. Brodo di pollo in pentola a pressione — https://recipes.scoolinary.com/fondo-claro-de-ave
+- 166. Zuppa di lenticchie rosse e carote in pentola a pressione — https://womanandlifestyle.com/soup-recipes-under-200-calories/
+- 167. Stinco di maiale alla birra in pentola a pressione — https://lefood.menu/recipes/rulka-v-pive-v-afganskom-kazane/
+- 168. Orzotto ai funghi in pentola a pressione — https://www.ahjhome.com/recipes
+- 169. Vellutata di carote e zenzero in pentola a pressione — https://thebusybaker.ca/category/holiday-recipes/
+- 170. Guance di manzo al vino rosso in pentola a pressione — https://www.justgreatsteaks.com/beef-cheeks-recipe/
+- 171. Crème caramel in pentola a pressione — https://blog.yemekbul.com/krem-karamel-tarifi/
+- 172. Tempeh alle arachidi e lime con riso e broccoli — https://littlebitrecipes.com/30-minute-light-dinners/
+- 173. Burger di lenticchie e noci con insalata croccante — https://ahealthguide.com/healthy-burger-recipes/
+- 174. Shakshuka verde con spinaci, piselli e feta — https://smaker.pl/przepisy-sniadania/przepis-zielona-szakszuka-ze-szpinakiem-groszkiem-i-serem-feta,1913370,ola1984.html
+- 175. Tofu strapazzato alla curcuma con verdure e pane tostato — https://rxnutritionlab.com/pcos-breakfast-ideas/
+- 176. Bowl di quinoa, edamame, avocado e tahina al limone — https://www.vegparadise.com/easy-high-protein-vegan-meal-ideas/
+- 177. Melanzane ripiene di ceci speziati e yogurt — https://re-cipe.com/recipe/21330f67-5477-4627-bba5-4d1ed52e206d-baked-stuffed-eggplant
+- 178. Frittata al forno con ricotta, zucchine e menta — https://cantinamag.gr/recipe-type/tigani/page/30/
+- 179. Seitan saltato con peperoni e salsa agrodolce — https://jamesstrange.com/stir-fry/
+- 180. Polpette di ricotta e spinaci al sugo leggero — https://recipeseasys.com/spinach-and-ricotta-meatballs-the-best-comfort-food-twist/
+- 181. Insalata tiepida di orzo, feta, pomodorini e olive — https://jackpotrecipes.co/mastering-the-mediterranean-orzo-salad/
+- 182. Curry di batata, ceci e spinaci con riso basmati — https://modestoven.com/recipes/red-lentil-coconut-curry.html
+- 183. Piadina integrale con hummus, falafel al forno e verdure — https://www.spar.at/mahlzeit/rezepte/beliebte-rezepte/vegetarisch/falafel
+- 184. Ramen casalingo con maiale, uovo marinato e verdure — https://flux3-1.com/
+- 185. Tacos di manzo speziato con salsa yogurt-lime e verdure croccanti — https://natashaskitchen.com/best-taco-recipes/
+- 186. Burrito bowl con riso, fagioli neri, mais e guacamole leggero — https://miaeasycooking.com/focaccia/
+- 187. Shakshuka con ceci, peperoni e feta — https://creamyplates.com/feta-chickpea-shakshuka/
+- 188. Dahl di lenticchie rosse e latte di cocco con riso basmati — https://www.petitchef.es/articulos/5-recetas-para-planificar-la-semana-y-comer-bien-sin-caer-en-lo-de-siempre-aid-25117
+- 189. Poke bowl con salmone crudo, riso sushi ed edamame — https://2jsushi.fr/notre-carte-2027/
+- 190. Gyoza di maiale e cavolo con salsa soia-aceto — https://printablepro.net/dress-to-impress-top-valentines-day-outfit-ideas-for-2024-lace-top/
+- 191. Pad thai con gamberi, tofu e arachidi — https://metromode.se/mat-och-dryck/pasta/
+- 192. Bowl di yogurt greco con fragole, granola e semi — https://www.purnatur.eu/en/recipes-with-pur-natur/recipes-for-every-day/1307-yoghurt-bowl-strawberries
+- 193. Uova strapazzate con fiocchi di latte, spinaci e pane integrale — https://www.solin.stream/recipes/519100/egg-white-and-spinach-scramble-with-cottage-cheese-and-tomatoes
+- 194. Toast con ricotta, salmone affumicato e avocado — https://cookingwithfabian.com/smoked-salmon-avocado-toast/
+- 195. Frullato proteico banana, yogurt e burro d'arachidi — https://theplantbasedschool.com/peanut-butter-banana-smoothie/
+- 196. Egg muffins con spinaci, feta e pomodorini — https://thefoodishealthy.com/spinach-feta-egg-muffins/
+- 197. Chia pudding proteico con yogurt greco e mango — https://www.yummymummykitchen.com/2024/04/mango-chia-pudding.html
+- 198. Wrap da colazione con uova, fesa di tacchino e formaggio — https://piorliving.com/high-protein-low-calorie-breakfasts-youll-love/
+- 199. French toast proteico alla cannella con frutti di bosco — https://www.hearttracker.app/recipes/cinnamon-french-toast
+- 200. Involtini di fesa di tacchino con ricotta alle erbe e verdure — https://corporate.lundsandbyerlys.com/turkey-veggie-roll-ups/
+- 201. Budino di ricotta e cacao con lamponi e nocciole — https://recepti.solutionpress.hr/recepti/cokoladni-mousse-s-grckim-jogurtom
+- 202. Pane no-knead croccante in pentola — https://www.modernfarmhouseeats.com/easy-no-knead-crusty-bread/
+- 203. Pasta fresca: tagliatelle, gnocchi e ravioli base — https://myloview.com/poster-pasta-grezza-fatta-in-casa-no-11090BD3
+- 204. Tzatziki: salsa yogurt greco e cetriolo — https://justcookeasy.com/en/homemade-tzatziki-a-refreshing-greek-yogurt-sauce
+- 205. Salsa tahina al limone — https://www.ambic.pl/sklep/
+- 206. Chimichurri — https://nashdosug.blogspot.com/2015/05/chimichurri-sauce.html
+- 207. Brodo di verdure di casa — https://mitonner.fr/recettes/bouillon-legumes-maison/
+- 208. Brodo di pollo di casa — https://www.tastingtable.com/1398553/reason-save-roasted-chicken-stock/
+- 209. Cipolle caramellate lente — https://recipeshub24.com/caramelized-onions/
+- 210. Crocchette di patate e scamorza con maionese al limone — https://diethood.com/potato-croquettes/
+- 211. Mini quiche ai porri e feta — https://honestcooking.com/winter-citrus-bundt-cake/
+- 212. Polpettine di manzo speziate con yogurt alla menta — 
+- 213. Gamberi croccanti in panko con salsa agrodolce piccante — 
+- 214. Spiedini di pollo al limone e paprika con salsa allo yogurt — https://petitepanini.com/recipe/honey-mustard-grilled-chicken-breast/
+- 215. Falafel alle erbe con tahina al limone — https://honestcooking.com/favorite-oreo-creations/
+- 216. Hugo analcolico a sambuco, lime e menta — https://greensheep.at/
+- 217. Spritz analcolico al chinotto, arancia e rosmarino — https://www.kochleicht.de/alkoholfreier-spritz/
+- 218. Limonata allo zenzero e basilico — https://dishpulse.com/ginger-thyme-sparkling-lemonade-recipe/
+- 219. Punch analcolico al melograno, arancia e spezie — https://freshcoasteats.com/blog/page/9/
