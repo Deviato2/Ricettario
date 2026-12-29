@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8F0">
+<title>Chef in Tasca</title>
+<style>
+:root{
+  --bg:#FFF8F0; --bg2:#FDF0DF; --card:#FFFFFF; --ink:#2E2118; --muted:#7A675A;
+  --terra:#C4532E; --terra-dark:#A33F20; --terra-soft:#FBE7DC;
+  --olive:#5F7233; --olive-dark:#47571F; --olive-soft:#EBF0DA;
+  --amber:#9A6B00; --amber-soft:#FCEFC7; --red:#B42318; --red-soft:#FDE4E0;
+  --line:#EFDFCE; --shadow:0 2px 6px rgba(94,52,28,.07),0 14px 34px rgba(94,52,28,.10);
+  --shadow-sm:0 1px 3px rgba(94,52,28,.08),0 6px 18px rgba(94,52,28,.08);
+  --radius:20px; --nav-h:68px;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype","Book Antiqua",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;
+  background-image:radial-gradient(900px 420px at 85% -120px,rgba(196,83,46,.13),transparent 60%),
+                   radial-gradient(700px 380px at -10% 0,rgba(95,114,51,.12),transparent 55%);}
+button{font-family:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid rgba(196,83,46,.55);outline-offset:2px}
+img{display:block;max-width:100%}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px calc(var(--nav-h) + 36px)}
+@media(min-width:720px){.wrap{padding:0 24px calc(var(--nav-h) + 44px)}}
+
+/* ---------- Header ---------- */
+header.hero{padding:30px 0 6px;text-align:left}
+.hero .kicker{letter-spacing:.22em;text-transform:uppercase;font-size:11px;font-weight:700;color:var(--terra);margin:0 0 6px}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(34px,7vw,52px);line-height:1.05;margin:0;color:var(--ink)}
+.hero h1 em{font-style:italic;color:var(--terra)}
+.hero p.sub{margin:10px 0 0;color:var(--muted);font-size:16px;max-width:560px}
+.hero .rule{display:flex;align-items:center;gap:12px;margin:20px 0 4px;color:var(--terra)}
+.hero .rule::before,.hero .rule::after{content:"";height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);flex:1}
+.hero .rule span{font-size:15px}
+
+/* ---------- Search & filters ---------- */
+.searchbar{position:sticky;top:0;z-index:30;padding:14px 0 10px;background:linear-gradient(180deg,var(--bg) 78%,rgba(255,248,240,0))}
+.searchbox{display:flex;align-items:center;gap:10px;background:var(--card);border:1.5px solid var(--line);border-radius:999px;
+  padding:0 8px 0 18px;box-shadow:var(--shadow-sm);transition:border-color .2s}
+.searchbox:focus-within{border-color:var(--terra)}
+.searchbox svg{flex:none;color:var(--terra)}
+.searchbox input{flex:1;border:0;background:none;font-size:16px;padding:15px 0;color:var(--ink);min-width:0}
+.searchbox input:focus{outline:none}
+.searchbox input::placeholder{color:#B49B88}
+.clear-search{flex:none;border:0;background:var(--terra-soft);color:var(--terra-dark);width:44px;height:44px;border-radius:50%;
+  font-size:17px;line-height:1;display:none;align-items:center;justify-content:center}
+.clear-search.on{display:flex}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;
+  padding:9px 16px;font-size:14.5px;font-weight:600;min-height:44px;transition:all .18s}
+.chip:hover{border-color:var(--terra)}
+.chip[aria-pressed="true"]{background:var(--terra);border-color:var(--terra);color:#FFF7EF;box-shadow:0 6px 16px rgba(196,83,46,.35)}
+.chip.olive[aria-pressed="true"]{background:var(--olive);border-color:var(--olive);box-shadow:0 6px 16px rgba(95,114,51,.35)}
+.filter-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:4px}
+.seg{display:inline-flex;background:#F3E4D2;border-radius:999px;padding:4px;gap:2px}
+.seg button{border:0;background:none;padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--muted);min-height:44px}
+.seg button[aria-pressed="true"]{background:var(--card);color:var(--terra-dark);box-shadow:var(--shadow-sm)}
+.count{color:var(--muted);font-size:14px;margin:0}
+.count strong{color:var(--ink)}
+
+/* ---------- Recipe cards ---------- */
+.grid{display:grid;grid-template-columns:1fr;gap:20px;margin-top:18px}
+@media(min-width:620px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);border:1px solid #F6E9D8;
+  text-align:left;padding:0;width:100%;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+  animation:rise .45s ease both}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card:active{transform:translateY(-1px) scale(.995)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.card .photo{display:block;position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--bg2)}
+.card .photo img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .photo img{transform:scale(1.05)}
+.card .photo::after{content:"";position:absolute;inset:auto 0 0;height:44%;background:linear-gradient(180deg,transparent,rgba(46,25,12,.34))}
+.card .badges{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:6px;flex-wrap:wrap;z-index:2}
+.badge{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;letter-spacing:.02em;
+  padding:5px 10px;border-radius:999px;background:rgba(255,252,247,.94);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.16)}
+.badge.cat{color:var(--terra-dark);text-transform:uppercase;letter-spacing:.08em;font-size:11px}
+.badge.ok{background:var(--olive);color:#F4F8E6}
+.badge.todo{background:#F5C542;color:#5C4300}
+.badge.pressure{background:rgba(46,33,24,.82);color:#FFE9D6}
+.badge.expiring{background:var(--red);color:#FFF1EF}
+.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card .card-title{display:block;font-family:var(--serif);font-size:21px;line-height:1.22;margin:0;font-weight:700}
+.card .desc{display:block;margin:0;color:var(--muted);font-size:14.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .meta{margin-top:auto;padding-top:8px;display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13.5px;font-weight:600}
+.card .meta span{display:inline-flex;align-items:center;gap:6px}
+.card .meta svg{color:var(--terra)}
+.empty{text-align:center;padding:56px 20px;color:var(--muted)}
+.empty .big{font-family:var(--serif);font-size:24px;color:var(--ink);margin:0 0 8px}
+.empty p{margin:0 auto;max-width:420px}
+
+/* ---------- Bottom nav ---------- */
+nav.bottom{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,252,247,.94);backdrop-filter:blur(14px);
+  border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav.bottom .inner{max-width:520px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr}
+nav.bottom button{border:0;background:none;min-height:var(--nav-h);display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:3px;font-size:13px;font-weight:700;color:var(--muted);position:relative}
+nav.bottom button svg{width:24px;height:24px}
+nav.bottom button[aria-current="page"]{color:var(--terra-dark)}
+nav.bottom button[aria-current="page"]::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);
+  width:44px;height:3.5px;border-radius:0 0 6px 6px;background:var(--terra)}
+
+/* ---------- Detail ---------- */
+.view{display:none}
+.view.on{display:block;animation:fade .3s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.detail-hero{position:relative;margin:0 -16px}
+@media(min-width:720px){.detail-hero{margin:18px 0 0;border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}}
+.detail-hero img{width:100%;aspect-ratio:16/10;object-fit:cover}
+@media(min-width:720px){.detail-hero img{aspect-ratio:21/9}}
+.detail-hero::after{content:"";position:absolute;inset:auto 0 0;height:52%;background:linear-gradient(180deg,transparent,rgba(40,20,8,.55))}
+.back-btn{position:absolute;top:calc(14px + env(safe-area-inset-top));left:16px;z-index:5;border:0;width:48px;height:48px;border-radius:50%;
+  background:rgba(255,252,247,.95);color:var(--terra-dark);font-size:22px;box-shadow:0 4px 16px rgba(0,0,0,.25);
+  display:flex;align-items:center;justify-content:center}
+.detail-hero .badges{position:absolute;left:18px;right:18px;bottom:16px;z-index:4;display:flex;gap:6px;flex-wrap:wrap}
+.detail-head{padding:22px 2px 0}
+.detail-head h2{font-family:var(--serif);font-size:clamp(28px,6vw,40px);line-height:1.12;margin:0 0 10px}
+.detail-head .desc{color:var(--muted);font-size:17px;margin:0;max-width:720px}
+.meta-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:22px 0 6px}
+@media(min-width:720px){.meta-grid{grid-template-columns:repeat(4,1fr)}}
+.meta-box{background:var(--card);border:1px solid #F6E9D8;border-radius:16px;padding:14px 16px;box-shadow:var(--shadow-sm)}
+.meta-box .lab{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--terra);margin:0 0 4px}
+.meta-box .val{font-family:var(--serif);font-size:20px;font-weight:700;margin:0;line-height:1.25}
+.meta-box .val small{display:block;font-family:var(--sans);font-size:13px;font-weight:500;color:var(--muted);margin-top:3px;line-height:1.4}
+.source{color:var(--muted);font-size:14px;margin:14px 2px 0}
+.source a{color:var(--terra-dark);font-weight:700}
+section.block{background:var(--card);border:1px solid #F6E9D8;border-radius:var(--radius);box-shadow:var(--shadow-sm);
+  padding:22px;margin-top:20px}
+section.block>h3{font-family:var(--serif);font-size:24px;margin:0 0 4px}
+section.block>.hint{color:var(--muted);font-size:14px;margin:0 0 16px}
+.staglio-box{margin:0 0 14px;padding:14px;border:1px dashed var(--terra);border-radius:16px;background:#fff}.staglio-box .lab{font-weight:800;margin:0 0 4px}.staglio-inputs{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin:10px 0}.staglio-inputs label{display:flex;flex-direction:column;gap:4px;font-weight:650;font-size:14px}.staglio-inputs input,.staglio-inputs select{width:96px;min-height:48px;padding:10px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:17px}.staglio-out{font-size:15.5px;line-height:1.55}.staglio-out strong{color:var(--terra)}
+.variant-box{margin:4px 0 14px;padding:14px;border:1px solid var(--line);border-radius:16px;background:#FFF3E4}.variant-box .lab{font-weight:800;margin:0 0 4px}.variant-box .hint{margin:0 0 10px}.variant-chips{display:flex;flex-wrap:wrap;gap:8px}.variant-chip{min-height:44px;padding:9px 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:inherit;font-weight:650;cursor:pointer;color:var(--ink)}.variant-chip[aria-pressed="true"]{background:var(--terra);border-color:var(--terra);color:#fff}.variant-chip:active{transform:scale(.97)}
+.servings{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  background:var(--bg2);border-radius:16px;padding:12px 14px;margin-bottom:18px}
+.servings .lab{font-weight:700}
+.servings .lab small{display:block;color:var(--muted);font-weight:500;font-size:13px}
+.stepper{display:inline-flex;align-items:center;gap:4px;background:var(--card);border-radius:999px;padding:4px;box-shadow:var(--shadow-sm)}
+.stepper button{width:48px;height:48px;border-radius:50%;border:0;background:var(--terra-soft);color:var(--terra-dark);
+  font-size:24px;font-weight:700;line-height:1;display:flex;align-items:center;justify-content:center}
+.stepper button:disabled{opacity:.35}
+.stepper .num{min-width:64px;text-align:center;font-family:var(--serif);font-size:22px;font-weight:700}
+.stepper .num small{display:block;font-family:var(--sans);font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.ing-group{font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--olive-dark);margin:20px 0 8px}
+.ing-group:first-of-type{margin-top:4px}
+ul.ings{list-style:none;margin:0;padding:0}
+ul.ings li{border-bottom:1px dashed var(--line)}
+ul.ings li:last-child{border-bottom:0}
+ul.ings label{display:flex;align-items:flex-start;gap:13px;padding:12px 4px;cursor:pointer;min-height:48px}
+ul.ings input{appearance:none;flex:none;width:26px;height:26px;margin:1px 0 0;border:2px solid #D8BEA4;border-radius:8px;
+  background:var(--card);cursor:pointer;position:relative;transition:all .15s}
+ul.ings input:checked{background:var(--olive);border-color:var(--olive)}
+ul.ings input:checked::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:17px;font-weight:800;
+  display:flex;align-items:center;justify-content:center}
+ul.ings .qty{font-weight:800;color:var(--terra-dark);white-space:nowrap;min-width:74px}
+ul.ings .name{flex:1}
+ul.ings .note{display:block;color:var(--muted);font-size:13.5px}
+ul.ings li.done .name,ul.ings li.done .qty{color:#B49B88;text-decoration:line-through}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;min-height:52px;
+  padding:13px 24px;font-size:16px;font-weight:700;transition:all .18s;text-decoration:none}
+.btn.primary{background:var(--terra);color:#FFF7EF;box-shadow:0 10px 24px rgba(196,83,46,.32)}
+.btn.primary:hover{background:var(--terra-dark)}
+.btn.olive{background:var(--olive);color:#F4F8E6;box-shadow:0 10px 24px rgba(95,114,51,.3)}
+.btn.ghost{background:var(--card);color:var(--terra-dark);border:1.5px solid var(--line)}
+.btn.ghost:hover{border-color:var(--terra)}
+.btn.wide{width:100%}
+.btn:disabled{opacity:.5;cursor:default}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.btn-row .btn{flex:1;min-width:200px}
+ol.steps{list-style:none;counter-reset:step;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+ol.steps li{display:flex;gap:16px;padding:16px 0;border-bottom:1px dashed var(--line)}
+ol.steps li:last-child{border-bottom:0}
+ol.steps .n{counter-increment:step;flex:none;width:40px;height:40px;border-radius:50%;background:var(--terra-soft);
+  color:var(--terra-dark);font-family:var(--serif);font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center}
+ol.steps .n::before{content:counter(step)}
+ol.steps h4{margin:6px 0 5px;font-size:16.5px}
+ol.steps p{margin:0;color:#55443A}
+.timer-chip{margin-top:12px;display:inline-flex;align-items:center;gap:10px;background:var(--bg2);border:1.5px solid var(--line);
+  border-radius:999px;padding:6px 8px 6px 16px;font-weight:700}
+.timer-chip .clock{font-variant-numeric:tabular-nums;font-family:var(--serif);font-size:19px;min-width:58px}
+.timer-chip button{border:0;border-radius:999px;min-height:44px;padding:8px 16px;font-weight:700;background:var(--terra);color:#FFF7EF}
+.timer-chip button.reset{background:var(--card);color:var(--muted);border:1.5px solid var(--line)}
+.timer-chip.done{background:var(--olive-soft);border-color:var(--olive)}
+.notes-box{background:var(--olive-soft);border-radius:16px;padding:16px 18px;color:#3E4A22;white-space:pre-line}
+textarea.personal{width:100%;min-height:104px;border:1.5px solid var(--line);border-radius:16px;padding:15px;
+  font-family:inherit;font-size:16px;background:#FFFCF7;color:var(--ink);resize:vertical}
+textarea.personal:focus{border-color:var(--olive);outline:none}
+.saved-hint{color:var(--olive-dark);font-size:13.5px;font-weight:600;min-height:20px;margin:8px 2px 0}
+.cooked-line{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.cooked-line .info{color:var(--muted);font-size:14.5px}
+.cooked-line .info strong{color:var(--ink)}
+
+/* ---------- Cook mode ---------- */
+#view-cook{position:fixed;inset:0;z-index:80;background:var(--bg);overflow-y:auto;display:none}
+#view-cook.on{display:block;animation:fade .3s ease both}
+.cook-inner{max-width:760px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 20px calc(30px + env(safe-area-inset-bottom));
+  min-height:100%;display:flex;flex-direction:column}
+.cook-top{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.cook-top .title{font-family:var(--serif);font-size:19px;font-weight:700;line-height:1.25}
+.exit-btn{flex:none;border:1.5px solid var(--line);background:var(--card);border-radius:999px;min-height:48px;padding:10px 20px;
+  font-weight:700;color:var(--terra-dark)}
+.progress{height:9px;background:#F0DEC9;border-radius:99px;margin:22px 0 10px;overflow:hidden}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--olive),var(--terra));border-radius:99px;transition:width .35s ease}
+.progress-lab{color:var(--muted);font-weight:700;font-size:14px;letter-spacing:.04em}
+.cook-step{flex:1;display:flex;flex-direction:column;justify-content:center;padding:26px 0}
+.cook-step .step-kicker{color:var(--terra);font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:12.5px;margin:0 0 10px}
+.cook-step h3{font-family:var(--serif);font-size:clamp(28px,6.5vw,40px);line-height:1.15;margin:0 0 16px}
+.cook-step p{font-size:clamp(18px,4.6vw,22px);line-height:1.65;color:#44352B;margin:0}
+.big-timer{margin-top:30px;background:var(--card);border:1px solid #F6E9D8;border-radius:24px;box-shadow:var(--shadow);
+  padding:24px;text-align:center}
+.big-timer .clock{font-family:var(--serif);font-size:clamp(52px,14vw,76px);font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.big-timer .lab{color:var(--muted);font-weight:600;margin:8px 0 18px}
+.big-timer.done{background:var(--olive-soft)}
+.big-timer.done .clock{color:var(--olive-dark)}
+.cook-nav{display:grid;grid-template-columns:1fr 1.4fr;gap:12px;margin-top:22px}
+.cook-nav .btn{min-height:60px;font-size:17px}
+
+/* ---------- Fridge ---------- */
+.fridge-intro{padding-top:30px}
+.fridge-intro h2{font-family:var(--serif);font-size:clamp(30px,7vw,44px);margin:0 0 8px;line-height:1.1}
+.fridge-intro h2 em{font-style:italic;color:var(--olive-dark)}
+.fridge-intro p{color:var(--muted);margin:0;max-width:600px}
+.add-row{position:relative;margin-top:22px}
+.add-box{display:flex;gap:10px}
+.add-box .searchbox{flex:1}
+.add-box .btn{min-height:56px}
+.suggest{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:40;background:var(--card);border:1.5px solid var(--line);
+  border-radius:18px;box-shadow:var(--shadow);overflow:hidden;display:none}
+.suggest.on{display:block}
+.suggest button{display:flex;width:100%;align-items:center;gap:10px;border:0;background:none;text-align:left;
+  padding:14px 18px;font-size:16px;min-height:52px;color:var(--ink)}
+.suggest button:hover,.suggest button.hl{background:var(--bg2)}
+.suggest button small{color:var(--muted);margin-left:auto;font-size:12.5px;font-weight:600}
+.quick-lab{font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:24px 0 10px}
+.quick{display:flex;flex-wrap:wrap;gap:8px}
+.quick button{border:1.5px dashed #D8BEA4;background:rgba(255,255,255,.6);border-radius:999px;padding:9px 15px;
+  font-size:14.5px;font-weight:600;min-height:44px;color:var(--ink)}
+.quick button:hover{border-color:var(--olive);color:var(--olive-dark)}
+.fridge-list{margin-top:26px;background:var(--card);border:1px solid #F6E9D8;border-radius:var(--radius);
+  box-shadow:var(--shadow-sm);padding:20px}
+.fridge-list .head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.fridge-list h3{font-family:var(--serif);font-size:22px;margin:0}
+.link-btn{border:0;background:none;color:var(--terra-dark);font-weight:700;font-size:14.5px;min-height:44px;padding:8px 4px}
+.fridge-list .hint{color:var(--muted);font-size:14px;margin:0 0 14px}
+.fridge-chips{display:flex;flex-wrap:wrap;gap:9px}
+.fchip{display:inline-flex;align-items:center;gap:2px;background:var(--olive-soft);border:1.5px solid #D5DFB4;
+  border-radius:999px;padding:4px 6px 4px 16px;font-weight:700;font-size:15px}
+.fchip.expiring{background:var(--red-soft);border-color:#F3B8B1;color:#7A1A12}
+.fchip button{border:0;background:rgba(255,255,255,.65);width:44px;height:44px;border-radius:50%;font-size:16px;
+  display:flex;align-items:center;justify-content:center;color:inherit}
+.fchip button.flame{font-size:17px;filter:grayscale(1);opacity:.45}
+.fchip.expiring button.flame{filter:none;opacity:1;background:#fff}
+.fridge-empty{color:var(--muted);margin:4px 0 2px}
+.result-group{margin-top:34px}
+.result-group>h3{font-family:var(--serif);font-size:25px;margin:0;display:flex;align-items:baseline;gap:11px;flex-wrap:wrap}
+.result-group>h3 .n{font-family:var(--sans);font-size:13px;font-weight:800;background:var(--terra-soft);color:var(--terra-dark);
+  border-radius:999px;padding:4px 11px}
+.result-group.ready>h3 .n{background:var(--olive);color:#F4F8E6}
+.result-group>p{color:var(--muted);margin:5px 0 0;font-size:14.5px}
+.result-list{display:flex;flex-direction:column;gap:14px;margin-top:16px}
+.rcard{display:flex;gap:0;background:var(--card);border:1px solid #F6E9D8;border-radius:18px;overflow:hidden;
+  box-shadow:var(--shadow-sm);text-align:left;padding:0;width:100%;transition:transform .18s,box-shadow .18s;animation:rise .4s ease both}
+.rcard:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.rcard .thumb{display:block;flex:none;width:118px;min-height:118px}
+.rcard .thumb img{width:100%;height:100%;object-fit:cover}
+@media(min-width:620px){.rcard .thumb{width:170px}}
+.rcard .rbody{display:block;padding:15px 17px;flex:1;min-width:0}
+.rcard .rtitle{display:block;font-family:var(--serif);font-size:19px;line-height:1.25;margin:0 0 6px}
+.rcard .uses{display:block;margin:0;font-size:14px;color:var(--olive-dark);font-weight:600}
+.rcard .missing{display:block;margin:5px 0 0;font-size:14px;color:var(--muted)}
+.rcard .missing strong{color:var(--terra-dark)}
+.rcard .rmeta{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
+.rcard .rmeta .badge{box-shadow:none;border:1px solid var(--line)}
+.more-btn{margin-top:16px}
+.toast{position:fixed;left:50%;bottom:calc(var(--nav-h) + 20px);transform:translate(-50%,16px);z-index:120;
+  background:#2E2118;color:#FFF3E4;border-radius:999px;padding:14px 24px;font-weight:700;box-shadow:0 16px 40px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:all .3s ease;max-width:calc(100vw - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app">
+
+  <!-- ============ HOME ============ -->
+  <main class="view on" id="view-home" aria-label="Ricettario">
+    <header class="hero">
+      <p class="kicker">Cucina di casa · offline</p>
+      <h1>Chef in <em>Tasca</em></h1>
+      <p class="sub">Le ricette che ci piacciono davvero, con dosi che si scalano, timer e modalità cucina. Funziona anche senza connessione.</p>
+      <div class="rule" aria-hidden="true"><span>✦</span></div>
+    </header>
+
+    <div class="searchbar">
+      <div class="searchbox">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input id="search" type="search" placeholder="Cerca una ricetta o un ingrediente…" autocomplete="off"
+               aria-label="Cerca per nome o ingrediente">
+        <button class="clear-search" id="clear-search" aria-label="Cancella ricerca">×</button>
+      </div>
+    </div>
+    <div>
+      <div class="chips" id="cat-chips" role="group" aria-label="Filtra per categoria"></div>
+      <div class="filter-row">
+        <div class="seg" id="status-seg" role="group" aria-label="Filtra per stato">
+          <button data-status="tutte" aria-pressed="true">Tutte</button>
+          <button data-status="approvata" aria-pressed="false">Approvate</button>
+          <button data-status="da_approvare" aria-pressed="false">Da approvare</button>
+        </div>
+        <p class="count" id="count" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="home-empty" hidden>
+      <p class="big">Nessuna ricetta trovata</p>
+      <p>Prova con un altro nome o ingrediente, oppure togli qualche filtro.</p>
+    </div>
+  </main>
+
+  <!-- ============ SVUOTA-FRIGO ============ -->
+  <main class="view" id="view-fridge" aria-label="Svuota-frigo">
+    <div class="fridge-intro">
+      <p class="kicker" style="letter-spacing:.22em;text-transform:uppercase;font-size:11px;font-weight:700;color:var(--olive-dark);margin:0 0 6px">Cosa cuciniamo stasera?</p>
+      <h2>Svuota-<em>frigo</em></h2>
+      <p>Dimmi cosa hai in casa: ti propongo le ricette che lo usano, partendo da quelle fattibili subito. Segna con la fiammella 🔥 ciò che è in scadenza: avrà la precedenza. Sale, olio, farina e spezie le do per scontate.</p>
+    </div>
+
+    <div class="add-row">
+      <div class="add-box">
+        <div class="searchbox">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          <input id="fridge-input" type="text" placeholder="Aggiungi un ingrediente… es. pollo" autocomplete="off"
+                 aria-label="Ingrediente da aggiungere al frigo" aria-expanded="false" role="combobox" aria-controls="suggest">
+        </div>
+        <button class="btn olive" id="fridge-add">Aggiungi</button>
+      </div>
+      <div class="suggest" id="suggest" role="listbox" aria-label="Suggerimenti ingredienti"></div>
+    </div>
+
+    <p class="quick-lab">Aggiunte rapide</p>
+    <div class="quick" id="quick"></div>
+
+    <section class="fridge-list" aria-label="Ingredienti in frigo">
+      <div class="head">
+        <h3>Nel tuo frigo <span id="fridge-count" style="color:var(--muted);font-family:var(--sans);font-size:15px"></span></h3>
+        <button class="link-btn" id="fridge-clear">Svuota tutto</button>
+      </div>
+      <p class="hint">Tocca la fiammella per segnare un ingrediente in scadenza. La lista resta salvata sul telefono.</p>
+      <div class="fridge-chips" id="fridge-chips"></div>
+      <p class="fridge-empty" id="fridge-empty">Il frigo è vuoto: aggiungi il primo ingrediente qui sopra.</p>
+    </section>
+
+    <div id="fridge-results" aria-live="polite"></div>
+  </main>
+
+  <!-- ============ DETTAGLIO ============ -->
+  <main class="view" id="view-detail" aria-label="Scheda ricetta"></main>
+</div>
+
+<!-- ============ MODALITÀ CUCINA ============ -->
+<div id="view-cook" role="dialog" aria-modal="true" aria-label="Modalità cucina"></div>
+
+<nav class="bottom" aria-label="Navigazione principale">
+  <div class="inner">
+    <button id="nav-home" aria-current="page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      Ricettario
+    </button>
+    <button id="nav-fridge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M4 10h16"/><path d="M8 6v2M8 13v3"/></svg>
+      Svuota-frigo
+    </button>
+  </div>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="recipes.js"></script>
+<script src="images.js"></script>
+<script src="images-1.js"></script>
+<script src="images-2.js"></script>
+<script src="images-3.js"></script>
+<script src="images-4.js"></script>
+<script>
+"use strict";
+/* =====================================================================
+   Chef in Tasca — logica pura (testabile) + interfaccia.
+   Dati: window.RECIPES (recipes.js), window.FOOD_IMAGES e
+   window.imageForRecipe (images.js + images-1.js...images-4.js). Nessuna risorsa esterna.
+   ===================================================================== */
+const root = typeof window !== "undefined" ? window : globalThis;
+
+/* ---------------- Normalizzazione e formattazione ---------------- */
+function normalize(str){
+  return String(str == null ? "" : str)
+    .toLowerCase()
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/['’`]/g, " ")
+    .replace(/[^a-z0-9]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+const FRACTIONS = [[0.25,"¼"],[1/3,"⅓"],[0.5,"½"],[2/3,"⅔"],[0.75,"¾"]];
+function italianNumber(v){ // 1800 → "1.800", 2.5 → "2,5" (deterministico, niente dipendenza dalla locale)
+  const parts = String(v).split(".");
+  parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+  return parts.join(",");
+}
+function formatNumberIt(value, unit){
+  const u = normalize(unit || "");
+  if(u === "g" || u === "ml" || u === "gr" || u === "grammi"){
+    let v = value;
+    if(v >= 100) v = Math.round(v / 5) * 5;          // 525 g, 1.800 g
+    else if(v >= 10) v = Math.round(v);              // 33 g
+    else v = Math.round(v * 10) / 10;                // 2,5 g (spezie)
+    return italianNumber(v);
+  }
+  // Pezzi e piccole quantità: frazioni quando ci vanno vicine.
+  const whole = Math.floor(value), frac = value - whole;
+  for(const [f, glyph] of FRACTIONS){
+    if(Math.abs(frac - f) < 0.06) return (whole > 0 ? String(whole) : "") + glyph;
+  }
+  if(Math.abs(frac) < 0.06 || Math.abs(frac - 1) < 0.06)
+    return String(Math.round(value)).replace(".", ",");
+  return italianNumber(Math.round(value * 10) / 10);
+}
+function formatQty(qty, unit){
+  if(qty == null || qty === "" || isNaN(Number(qty))) return "q.b.";
+  const num = formatNumberIt(Number(qty), unit);
+  const u = String(unit || "").trim();
+  return u ? num + " " + u : num;
+}
+function scaleIngredient(ingredient, baseServings, servings){
+  // scaleIngredient(ing, base, persone) oppure scaleIngredient(ing, fattore)
+  let factor;
+  if(servings == null) factor = Number(baseServings) || 1;
+  else factor = (Number(servings) || 0) / (Number(baseServings) || 1);
+  if(typeof ingredient === "number") return ingredient * factor;
+  const ing = ingredient || {};
+  const qty = (ing.qty == null || isNaN(Number(ing.qty))) ? null : Number(ing.qty) * factor;
+  return Object.assign({}, ing, {qty: qty, formatted: formatQty(qty, ing.unit)});
+}
+
+/* ---------------- Matching svuota-frigo ----------------
+   Ogni ingrediente viene ridotto a una o più "chiavi canoniche"
+   (alternative accettabili). Un ingrediente del frigo soddisfa la
+   ricetta se le chiavi si incrociano. Dispensa base e aromi q.b.
+   sono sempre disponibili e non compaiono né tra gli usati né
+   tra i mancanti. */
+const PANTRY_STARTERS = ["sale","pepe","olio","acqua","farina","zucchero","aceto",
+  "pangrattato","cacao","lievito","brodo","semola","bicarbonato"];
+const HERB_SPICE = ["basilico","prezzemolo","rosmarino","salvia","menta","origano",
+  "alloro","timo","maggiorana","erba cipollina","peperoncino","paprika","cumino",
+  "curcuma","curry","cannella","noce moscata","chiodi di garofano","vaniglia",
+  "semi di carvi","zafferano in polvere"];
+function hasWord(n, word){ return new RegExp("(^| )" + word + "( |$)").test(n); }
+function isHerbSpicePart(part){
+  const p = normalize(part);
+  if(!p) return true;
+  if(HERB_SPICE.some(h => hasWord(p, h) || p.indexOf(h) === 0)) return true;
+  if(hasWord(p,"sale") || hasWord(p,"pepe") || hasWord(p,"olio") || hasWord(p,"aceto")) return true;
+  if(p === "aglio" || p.indexOf("aglio ") === 0) return true;      // aglio q.b. in combo aromatica
+  if(p.indexOf("scorza di limone") === 0 || p === "limone" || p.indexOf("succo di limone") === 0) return true;
+  if(p.indexOf("semi di ") === 0) return true;                      // semi q.b. da finitura
+  if(p === "vino" || p === "vino rosso" || p === "vino bianco") return true; // solo in combo q.b.
+  return false;
+}
+function splitParts(name){
+  return String(name || "").split(/,| e (?=[a-zàèéìòù])| ed /i).map(s => s.trim()).filter(Boolean);
+}
+/* Chiavi canoniche di un nome ingrediente (o di un item del frigo). */
+function canonicalKeys(rawName){
+  const n = normalize(rawName);
+  if(!n) return [];
+  // Alternative "X o Y": valgono entrambe.
+  if(/(^| )o( |$)/.test(n)){
+    const parts = n.split(/ o /).map(s => s.trim()).filter(Boolean);
+    if(parts.length > 1){
+      let keys = [];
+      parts.forEach(p => { keys = keys.concat(canonicalKeys(p)); });
+      return Array.from(new Set(keys));
+    }
+  }
+  const has = w => hasWord(n, w);
+  // --- gruppi con sinonimi (ordine: dal più specifico) ---
+  if(n.indexOf("gnocchi") === 0) return ["gnocchi"];
+  if(n.indexOf("sfoglie di lasagna") === 0 || n.indexOf("sfoglia") === 0) return ["sfoglia"];
+  if(n.indexOf("pasta sfoglia") === 0) return ["pasta-sfoglia"];
+  if(has("cannelloni")) return ["cannelloni"];
+  if(has("pollo") || has("cosce") || has("sovracosce") || has("sovracoscia") || has("coscia")) return ["pollo"];
+  if(has("pomodoro") || has("pomodori") || has("pomodorini") || has("pomodorino") ||
+     has("passata") || has("pelati") || has("pelato")) return ["pomodoro"];
+  if(has("pecorino")) return ["pecorino"];
+  if(has("parmigiano") || has("grana") || n === "formaggio grattugiato" ||
+     n.indexOf("formaggio grattugiato") === 0 || n === "formaggio") return ["formaggio-grattugiato"];
+  if(has("scamorza")) return ["scamorza"];
+  if(has("mozzarella") || has("fiordilatte") || n.indexOf("formaggio a pasta filata") === 0) return ["mozzarella"];
+  if(has("ricotta")) return ["ricotta"];
+  if(has("mascarpone")) return ["mascarpone"];
+  if(has("feta")) return ["feta"];
+  if(n.indexOf("formaggio spalmabile") === 0) return ["formaggio-spalmabile"];
+  if(n.indexOf("formaggio a fette") === 0) return ["formaggio-a-fette"];
+  if(has("patate") || has("patata")) return ["patate"];
+  if(has("cipolla") || has("cipolle")) return ["cipolla"];
+  if(has("scalogno")) return ["scalogno"];
+  if(has("uova") || has("uovo") || has("tuorli") || has("tuorlo")) return ["uova"];
+  if(has("zucchine") || has("zucchina")) return ["zucchine"];
+  if(has("carote") || has("carota")) return ["carote"];
+  if(has("fagiolini")) return ["fagiolini"];
+  if(has("fagioli") || has("fagiolo")) return ["fagioli"];
+  if(has("ceci")) return ["ceci"];
+  if(has("tonno")) return ["tonno"];
+  if(has("salsiccia") || has("salsicce")) return ["salsiccia"];
+  if(n.indexOf("ragu") === 0) return ["ragu"];
+  if(n.indexOf("besciamella") === 0) return ["besciamella"];
+  if(has("macinato") && has("misto")) return ["manzo","maiale"];
+  if(has("manzo")) return ["manzo"];
+  if(has("vitello")) return ["vitello"];
+  if(has("maiale")) return ["maiale"];
+  if(has("agnello")) return ["agnello"];
+  if(has("coniglio")) return ["coniglio"];
+  if(has("spaghetti") || has("penne") || has("rigatoni") || has("bucatini") ||
+     has("orecchiette") || has("trofie") || has("trenette") || has("risoni") ||
+     has("tagliatelle") || has("fettuccine") || has("pappardelle") || has("fusilli") ||
+     has("casarecce") || has("ditalini") || n.indexOf("pasta") === 0) return ["pasta"];
+  if(has("riso") || has("carnaroli") || has("arborio") || has("basmati")) return ["riso"];
+  if(has("farro")) return ["farro"];
+  if(has("cous")) return ["cous-cous"];
+  if(n.indexOf("verdure miste") === 0 || n.indexOf("verdure crude") === 0 || n === "verdure")
+    return ["verdure","zucchine","carote","peperoni","melanzane","cipolla","sedano","patate","finocchi","cavolfiore"];
+  if(has("vino")){
+    if(has("rosso")) return ["vino-rosso"];
+    if(has("bianco")) return ["vino-bianco"];
+    return ["vino-rosso","vino-bianco"];
+  }
+  if(has("latte") && has("cocco")) return ["latte-di-cocco"];
+  if(has("latte")) return ["latte"];
+  if(has("burro")) return ["burro"];
+  if(has("panna")) return ["panna"];
+  if(has("yogurt")) return ["yogurt"];
+  if(has("funghi") || has("fungo")) return ["funghi"];
+  if(has("melanzane") || has("melanzana")) return ["melanzane"];
+  if(has("peperoni") || has("peperone")) return ["peperoni"];
+  if(has("piselli")) return ["piselli"];
+  if(has("spinaci")) return ["spinaci"];
+  if(has("zucca")) return ["zucca"];
+  if(has("limone") || has("limoni")) return ["limone"];
+  if(has("olive") || has("oliva")) return ["olive"];
+  if(has("pane") || has("panini") || has("panino")) return ["pane"];
+  if(has("prosciutto") && has("cotto")) return ["prosciutto-cotto"];
+  if(has("prosciutto") && has("crudo")) return ["prosciutto-crudo"];
+  if(has("guanciale")) return ["guanciale"];
+  if(has("gamberi") || has("gamberetti") || has("gambero")) return ["gamberi"];
+  if(has("calamari")) return ["calamari"];
+  if(has("seppie") || has("seppia")) return ["seppie"];
+  if(has("polpo")) return ["polpo"];
+  if(has("vongole")) return ["vongole"];
+  if(has("cozze")) return ["cozze"];
+  if(has("merluzzo")) return ["merluzzo"];
+  if(has("broccoli")) return ["broccoli"];
+  if(has("banana") || has("banane")) return ["banana"];
+  if(has("mandorle")) return ["mandorle"];
+  if(has("avena")) return ["avena"];
+  if(has("acciughe") || has("acciuga")) return ["acciughe"];
+  if(has("baccala")) return ["baccala"];
+  if(has("orate") || has("orata")) return ["orata"];
+  if(has("branzini") || has("branzino")) return ["branzino"];
+  if(has("pesce")) return ["pesce-misto"];   // "pesce" generico in frigo non matcha i pesci specifici
+  if(has("caffe")) return ["caffe"];
+  if(has("cioccolato")) return ["cioccolato"];
+  if(has("savoiardi")) return ["savoiardi"];
+  if(has("biscotti")) return ["biscotti"];
+  if(has("amaretti")) return ["amaretti"];
+  if(has("marmellata")) return ["marmellata"];
+  if(has("mele") || has("mela")) return ["mele"];
+  if(has("mirtilli")) return ["mirtilli"];
+  if(has("frutti di bosco") || n.indexOf("frutti") === 0) return ["frutti-di-bosco"];
+  if(has("noci") || has("noce") && !has("moscata")) return ["noci"];
+  if(has("pinoli")) return ["pinoli"];
+  if(has("miele")) return ["miele"];
+  if(has("maionese")) return ["maionese"];
+  if(has("capperi")) return ["capperi"];
+  if(has("sedano")) return ["sedano"];
+  if(has("porri") || has("porro")) return ["porri"];
+  if(has("finocchi") || has("finocchio")) return ["finocchi"];
+  if(has("cavolfiore")) return ["cavolfiore"];
+  if(has("cavolo") || has("verza")) return ["cavolo"];
+  if(has("carciofi") || has("carciofo")) return ["carciofi"];
+  if(has("asparagi")) return ["asparagi"];
+  if(has("radicchio")) return ["radicchio"];
+  if(has("friarielli") || has("cime")) return ["friarielli"];
+  if(has("rucola")) return ["rucola"];
+  if(has("insalata")) return ["insalata"];
+  if(has("cetriolo") || has("cetrioli")) return ["cetriolo"];
+  if(has("avocado")) return ["avocado"];
+  if(has("mais")) return ["mais"];
+  if(has("aglio")) return ["aglio"];
+  if(has("zenzero")) return ["zenzero"];
+  if(has("zafferano")) return ["zafferano"];
+  if(has("gelatina")) return ["gelatina"];
+  if(has("tahina")) return ["tahina"];
+  if(has("senape")) return ["senape"];
+  if(has("soia")) return ["salsa-di-soia"];
+  if(has("barbecue")) return ["salsa-barbecue"];
+  if(has("rum") || has("amaretto") || has("liquore")) return ["liquore"];
+  if(has("arancia") || has("arance")) return ["arancia"];
+  if(has("lime")) return ["lime"];
+  // Fallback: nome ripulito dai qualificativi, con stem finale per singolare/plurale.
+  const stop = ["fresco","freschi","fresca","fresche","freschissime","puliti","pulita","pulito","pulite",
+    "cotti","cotto","cotta","surgelati","surgelato","secchi","secco","secca","intero","intera","interi",
+    "a","pezzi","con","osso","in","di","del","della","per","grattugiato","grattugiata","affumicata",
+    "affumicato","freddo","fredda","fuso","fusa","caldo","calda","maturi","maturo","mature","sott","olio",
+    "sgusciati","dissalato","dissalati","perlato","precotto","raffermo","casereccio","toscano","misto",
+    "mista","miste","misti","dolce","piccante","rosso","rossa","rossi","bianco","bianca","verde","verdi",
+    "gialli","giallo","dorate","dorata","farinose","farinosa","vecchie","nuove","crude","crudo"];
+  const words = n.split(" ").filter(w => w && stop.indexOf(w) === -1)
+    .map(w => (w.length > 3 && /[aeio]$/.test(w)) ? w.slice(0, -1) : w);
+  return words.length ? [words.join("-")] : [n.replace(/ /g, "-")];
+}
+/* Un ingrediente è "di dispensa" (sempre disponibile)? */
+function isPantryIngredient(ing){
+  const name = String((ing && ing.name) || "");
+  const n = normalize(name);
+  const note = normalize((ing && ing.note) || "");
+  if(!n) return true;
+  if(note.indexOf("facoltativ") !== -1) return true;       // dichiarato facoltativo
+  if(n.indexOf("a piacere") !== -1) return true;
+  // Alternative: se una delle opzioni è dispensa (es. "vino bianco o brodo"), è coperto.
+  if(/(^| )o( |$)/.test(n)){
+    const parts = n.split(/ o /).map(s => s.trim()).filter(Boolean);
+    if(parts.some(p => isPantryIngredient({name:p, qty:ing.qty, unit:ing.unit}))) return true;
+  }
+  const first = n.split(" ")[0];
+  if(PANTRY_STARTERS.indexOf(first) !== -1) return true;   // sale, olio, farina, brodo…
+  if(first === "zucchero" || first === "cacao") return true;
+  if(first === "aglio") return true; // aroma di dispensa, come nelle combo q.b.
+  const isQB = ing.qty == null;
+  if(isQB){
+    // q.b.: dispensa/aromi se ogni parte è erba, spezia o dispensa.
+    const parts = splitParts(name);
+    if(parts.length && parts.every(isHerbSpicePart)) return true;
+    if(HERB_SPICE.some(h => hasWord(n, h))) return true;
+    return false; // q.b. ma ingrediente vero (uova, pane, cipolla…): si conteggia
+  }
+  // Erbe/spezie in piccola quantità non bloccano la ricetta (basilico 50 g per il pesto sì).
+  if(HERB_SPICE.some(h => hasWord(n, h) || n.indexOf(h) === 0)){
+    const qty = Number(ing.qty), unit = normalize(ing.unit || "");
+    if(unit === "g" || unit === "ml") return qty <= 20;
+    return qty <= 10;
+  }
+  if(first === "paprika" || first === "curry" || first === "cumino") return true;
+  return false;
+}
+/* Sotto-ingredienti da valutare: le combo q.b. con virgole si spezzano
+   ("Cipolla, carota e sedano" → tre voci), il resto resta intero. */
+function ingredientUnits(ing){
+  if(isPantryIngredient(ing)) return [];
+  const name = String(ing.name || "");
+  if(ing.qty == null && name.indexOf(",") !== -1){
+    return splitParts(name)
+      .filter(p => !isHerbSpicePart(p))
+      .map(p => ({name: p.charAt(0).toUpperCase() + p.slice(1), keys: canonicalKeys(p)}))
+      .filter(u => u.keys.length);
+  }
+  return [{name: name, keys: canonicalKeys(name)}];
+}
+function fridgeItemName(item){ return typeof item === "string" ? item : (item && item.name) || ""; }
+function fridgeItemExpiring(item){
+  return !!(item && typeof item === "object" && (item.expiring || item.inScadenza || item.expiry));
+}
+/* matchFridge(recipes, fridgeItems) → [{recipe, used, missing, expiringUsed, coverage}]
+   used/missing/expiringUsed: nomi (stringhe) degli ingredienti della ricetta.
+   Ordinati: meno mancanti, poi chi usa più ingredienti in scadenza,
+   poi maggiore copertura, poi tempo totale minore. */
+function matchFridge(recipes, fridgeItems){
+  const fridge = (fridgeItems || []).map(item => ({
+    name: fridgeItemName(item),
+    expiring: fridgeItemExpiring(item),
+    keys: canonicalKeys(fridgeItemName(item))
+  })).filter(f => f.name && f.keys.length);
+  const results = (recipes || []).map(recipe => {
+    const used = [], missing = [], expiringUsed = [];
+    let total = 0;
+    (recipe.ingredients || []).forEach(ing => {
+      ingredientUnits(ing).forEach(unit => {
+        total++;
+        const hit = fridge.find(f => f.keys.some(k => unit.keys.indexOf(k) !== -1));
+        if(hit){
+          used.push(unit.name);
+          if(hit.expiring) expiringUsed.push(unit.name);
+        } else missing.push(unit.name);
+      });
+    });
+    return {recipe: recipe, used: used, missing: missing, expiringUsed: expiringUsed,
+            total: total, coverage: total ? used.length / total : 0};
+  });
+  results.sort((a, b) =>
+    a.missing.length - b.missing.length ||
+    b.expiringUsed.length - a.expiringUsed.length ||
+    b.used.length - a.used.length ||
+    b.coverage - a.coverage ||
+    (a.recipe.totalMinutes || 999) - (b.recipe.totalMinutes || 999) ||
+    String(a.recipe.title).localeCompare(String(b.recipe.title), "it"));
+  return results;
+}
+root.RicettarioLogic = {
+  normalize: normalize,
+  matchFridge: matchFridge,
+  formatQty: formatQty,
+  scaleIngredient: scaleIngredient,
+  canonicalKeys: canonicalKeys,
+  isPantryIngredient: isPantryIngredient
+};
+</script>
+<script>
+"use strict";
+/* ================= Interfaccia ================= */
+(function(){
+if(typeof document === "undefined") return;
+const RECIPES = Array.isArray(root.RECIPES) ? root.RECIPES : [];
+const CATEGORIES = [
+  ["tutte","Tutte"],["antipasti","Antipasti"],["primi","Primi"],["secondi","Secondi"],
+  ["contorni","Contorni"],["dolci","Dolci"],["piatti_unici","Piatti unici"]
+];
+const CAT_LABEL = {antipasti:"Antipasti",primi:"Primi",secondi:"Secondi",contorni:"Contorni",
+  dolci:"Dolci",piatti_unici:"Piatti unici"};
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g,
+  c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* ---------- localStorage (chiavi ricettario.*) ---------- */
+const store = {
+  get(key, fallback){
+    try{ const v = localStorage.getItem("ricettario." + key);
+      return v == null ? fallback : JSON.parse(v); }
+    catch(e){ return fallback; }
+  },
+  set(key, value){
+    try{ localStorage.setItem("ricettario." + key, JSON.stringify(value)); }catch(e){}
+  }
+};
+let statusOverride = store.get("statusOverride", {});   // {id: "approvata"|"da_approvare"}
+let personalNotes  = store.get("personalNotes", {});    // {id: testo}
+let cooked         = store.get("cooked", {});           // {id: {count, last}}
+let checkedIngs    = store.get("checked", {});          // {id: [indici]}
+let savedServings  = store.get("servings", {});         // {id: persone}
+let fridge         = store.get("fridge", []);           // [{name, expiring}]
+if(!Array.isArray(fridge)) fridge = [];
+fridge = fridge.filter(f => f && f.name).map(f => ({name:String(f.name), expiring:!!f.expiring}));
+
+const state = {tab:"home", query:"", category:"tutte", status:"tutte",
+               detailId:null, servings:null, cookStep:0, showAllFar:false};
+RECIPES.forEach(r => {
+  if(String(r.id) !== "118") return;
+  r.title = "Pizza in teglia";
+  r.baseServings = 1;
+  r.description = "La tua pizza in teglia, impasto no-knead senza olio: 500 g di farina forte, 375 ml di acqua, 10 g di sale, 3 g di lievito secco (oppure 7 g di lievito di birra fresco) — circa 888 g di impasto per 1 teglia grande. Scegli il condimento qui sotto; l'olio serve solo per ungere la teglia, non va nell'impasto.";
+  r.ingredients = [
+    {group:"Per l'impasto (1 teglia grande, circa 888 g)", name:"Farina forte", note:"", qty:500, unit:"g"},
+    {group:"Per l'impasto (1 teglia grande, circa 888 g)", name:"Acqua a temperatura ambiente", note:"idratazione 75%", qty:375, unit:"ml"},
+    {group:"Per l'impasto (1 teglia grande, circa 888 g)", name:"Lievito di birra secco", note:"oppure 7 g di lievito di birra fresco", qty:3, unit:"g"},
+    {group:"Per l'impasto (1 teglia grande, circa 888 g)", name:"Sale fino", note:"", qty:10, unit:"g"},
+    {group:"Per l'impasto (1 teglia grande, circa 888 g)", name:"Olio extravergine d'oliva", note:"solo per ungere la teglia, NON nell'impasto", qty:null, unit:"q.b."}
+  ];
+  r.steps = [
+    {title:"Mescola (no knead)", text:"Mescola farina forte, acqua, lievito e sale finché non resta farina asciutta: niente impasto vero, deve restare un composto grezzo e appiccicoso.", timerMinutes:null},
+    {title:"Riposi e pieghe", text:"Copri e lascia riposare 15-20 minuti, poi fai un giro di pieghe tirando l'impasto dai bordi verso il centro con la mano bagnata. Ripeti riposo e pieghe per 2-3 volte in tutto: a ogni giro l'impasto diventa più liscio e teso.", timerMinutes:20},
+    {title:"Fermentazione", text:"Lascia fermentare a temperatura ambiente fino al raddoppio, circa 2-3 ore. Poi metti in frigo per 8-12 ore (8, 10 o 12: quando ti torna comodo).", timerMinutes:null},
+    {title:"Staglio e appretto", text:"Staglia secondo la teglia: grammi di impasto = lato × lato ÷ 2 (30×40 = 600 g, 40×40 = 800 g), più 50-100 g se la vuoi più alta. Forma il paniello e lascialo fermentare 2-3 ore a temperatura ambiente; gli ultimi 30 minuti mettilo in frigo: si stende meglio.", timerMinutes:null},
+    {title:"Stesura e condimento", text:"Ungi bene la teglia con olio (l'olio va solo qui, non nell'impasto). Stendi il paniello in teglia con le mani, dal centro verso gli angoli, senza schiacciare troppo i bordi, e condisci con la variante scelta.", timerMinutes:null},
+    {title:"Forno al massimo", text:"Cuoci in forno al massimo della temperatura finché il fondo è croccante e dorato e il formaggio fonde. Riposo di qualche minuto e taglio a quadrotti.", timerMinutes:null}
+  ];
+});
+let returnTab = "home";
+const pushed = {detail:false, cook:false};
+
+function effectiveStatus(recipe){
+  return statusOverride[recipe.id] || recipe.status || "da_approvare";
+}
+function recipeById(id){ return RECIPES.find(r => String(r.id) === String(id)); }
+function imageFor(recipe){
+  try{
+    if(typeof root.imageForRecipe === "function"){
+      const uri = root.imageForRecipe(recipe);
+      if(uri) return uri;
+    }
+  }catch(e){}
+  if(root.FOOD_IMAGES && recipe.imageKey && root.FOOD_IMAGES[recipe.imageKey])
+    return root.FOOD_IMAGES[recipe.imageKey];
+  // Segnaposto offline: nessuna scheda senza immagine.
+  const letter = esc(String(recipe.title || "R").trim().charAt(0).toUpperCase());
+  const svg = "<svg xmlns='http://www.w3.org/2000/svg' width='800' height='500'>"
+    + "<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>"
+    + "<stop offset='0' stop-color='#C4532E'/><stop offset='1' stop-color='#5F7233'/></linearGradient></defs>"
+    + "<rect width='800' height='500' fill='url(#g)'/>"
+    + "<text x='400' y='300' font-family='Georgia,serif' font-size='190' fill='rgba(255,248,240,.92)' text-anchor='middle'>" + letter + "</text></svg>";
+  return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+}
+let toastTimer = null;
+function toast(msg){
+  const t = $("toast"); t.textContent = msg; t.classList.add("on");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("on"), 2600);
+}
+const clockSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
+const usersSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>';
+function badgesHtml(recipe){
+  const st = effectiveStatus(recipe);
+  let h = '<span class="badge cat">' + esc(CAT_LABEL[recipe.category] || recipe.category || "") + "</span>";
+  h += st === "approvata"
+    ? '<span class="badge ok">✓ Approvata</span>'
+    : '<span class="badge todo">Da approvare</span>';
+  if(recipe.pressureMinutes)
+    h += '<span class="badge pressure">♨ Pentola a pressione · ' + esc(recipe.pressureMinutes) + " min</span>";
+  return h;
+}
+
+/* ---------- Home ---------- */
+function renderCatChips(){
+  $("cat-chips").innerHTML = CATEGORIES.map(([key,label]) =>
+    '<button class="chip' + (key === "tutte" ? " olive" : "") + '" data-cat="' + key +
+    '" aria-pressed="' + (state.category === key) + '">' + label + "</button>").join("");
+  $("cat-chips").querySelectorAll("[data-cat]").forEach(btn =>
+    btn.addEventListener("click", () => { state.category = btn.dataset.cat; renderCatChips(); renderHome(); }));
+}
+function filteredRecipes(){
+  const q = normalize(state.query);
+  return RECIPES.filter(r => {
+    if(state.category !== "tutte" && r.category !== state.category) return false;
+    if(state.status !== "tutte" && effectiveStatus(r) !== state.status) return false;
+    if(!q) return true;
+    const hay = normalize(r.title + " " + (r.description || "") + " " +
+      (r.tags || []).join(" ") + " " + (r.ingredients || []).map(i => i.name).join(" "));
+    return q.split(" ").every(word => hay.indexOf(word) !== -1);
+  });
+}
+function renderHome(){
+  const list = filteredRecipes();
+  $("count").innerHTML = "<strong>" + list.length + "</strong> " +
+    (list.length === 1 ? "ricetta" : "ricette") + " su " + RECIPES.length;
+  $("home-empty").hidden = list.length > 0;
+  $("grid").innerHTML = list.map((r, i) =>
+    '<button class="card" data-open="' + esc(r.id) + '" style="animation-delay:' + Math.min(i,12)*35 + 'ms" ' +
+      'aria-label="Apri la ricetta ' + esc(r.title) + '">' +
+      '<span class="photo"><img src="' + imageFor(r) + '" alt="" loading="lazy">' +
+      '<span class="badges">' + badgesHtml(r) + "</span></span>" +
+      '<span class="body"><span class="card-title">' + esc(r.title) + "</span>" +
+      '<span class="desc">' + esc(r.description || "") + "</span>" +
+      '<span class="meta"><span>' + clockSvg + esc(r.totalMinutes || "—") + " min</span>" +
+      "<span>" + usersSvg + esc(r.baseServings || "—") + " persone</span>" +
+      (cooked[r.id] && cooked[r.id].count ? "<span>✓ fatta " + cooked[r.id].count + (cooked[r.id].count === 1 ? " volta" : " volte") + "</span>" : "") +
+      "</span></span></button>").join("");
+  $("grid").querySelectorAll("[data-open]").forEach(el =>
+    el.addEventListener("click", () => openDetail(el.dataset.open)));
+}
+
+/* ---------- Navigazione ---------- */
+function showView(name){
+  ["home","fridge","detail"].forEach(v =>
+    $("view-" + v).classList.toggle("on", v === name));
+  const cur = name === "detail" ? returnTab : name;
+  [["nav-home","home"],["nav-fridge","fridge"]].forEach(([id, tab]) => {
+    if(cur === tab) $(id).setAttribute("aria-current", "page");
+    else $(id).removeAttribute("aria-current");
+  });
+  if(name !== "detail") state.tab = name;
+}
+function goTab(tab){
+  closeCook(false);
+  state.detailId = null;
+  returnTab = tab;
+  showView(tab);
+  window.scrollTo({top:0});
+  if(tab === "fridge") renderFridge();
+  if(tab === "home") renderHome();
+}
+$("nav-home").addEventListener("click", () => goTab("home"));
+$("nav-fridge").addEventListener("click", () => goTab("fridge"));
+$("search").addEventListener("input", e => {
+  state.query = e.target.value;
+  $("clear-search").classList.toggle("on", !!state.query);
+  renderHome();
+});
+$("clear-search").addEventListener("click", () => {
+  state.query = ""; $("search").value = "";
+  $("clear-search").classList.remove("on"); renderHome(); $("search").focus();
+});
+$("status-seg").querySelectorAll("[data-status]").forEach(btn =>
+  btn.addEventListener("click", () => {
+    state.status = btn.dataset.status;
+    $("status-seg").querySelectorAll("[data-status]").forEach(b =>
+      b.setAttribute("aria-pressed", String(b === btn)));
+    renderHome();
+  }));
+/* ---------- Timer (dettaglio + modalità cucina) ---------- */
+let audioCtx = null;
+function beep(){
+  try{
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if(!AC) return;
+    audioCtx = audioCtx || new AC();
+    if(audioCtx.state === "suspended") audioCtx.resume();
+    [0, 0.28, 0.56].forEach(delay => {
+      const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+      osc.type = "sine"; osc.frequency.value = 880;
+      gain.gain.setValueAtTime(0.0001, audioCtx.currentTime + delay);
+      gain.gain.exponentialRampToValueAtTime(0.35, audioCtx.currentTime + delay + 0.03);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + delay + 0.24);
+      osc.connect(gain).connect(audioCtx.destination);
+      osc.start(audioCtx.currentTime + delay);
+      osc.stop(audioCtx.currentTime + delay + 0.26);
+    });
+  }catch(e){}
+  try{ if(navigator.vibrate) navigator.vibrate([220, 120, 220, 120, 340]); }catch(e){}
+}
+function fmtClock(sec){
+  sec = Math.max(0, Math.ceil(sec));
+  const m = Math.floor(sec / 60), s = sec % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+/* Un timer per chiave: {total, remaining, running, interval, onTick} */
+const timers = {};
+function timerFor(key, minutes){
+  if(!timers[key] || timers[key].total !== minutes * 60)
+    timers[key] = {total: minutes * 60, remaining: minutes * 60, running:false, interval:null};
+  return timers[key];
+}
+function timerStop(t){ t.running = false; if(t.interval) clearInterval(t.interval); t.interval = null; }
+function timerToggle(key, minutes, onTick){
+  const t = timerFor(key, minutes);
+  if(t.running){ timerStop(t); onTick(t); return; }
+  if(t.remaining <= 0) t.remaining = t.total;
+  t.running = true;
+  const endAt = Date.now() + t.remaining * 1000;
+  t.interval = setInterval(() => {
+    t.remaining = Math.max(0, (endAt - Date.now()) / 1000);
+    if(t.remaining <= 0){ timerStop(t); onTick(t); beep(); toast("⏰ Timer finito!"); return; }
+    onTick(t);
+  }, 250);
+  onTick(t);
+}
+function timerReset(key, minutes, onTick){
+  const t = timerFor(key, minutes);
+  timerStop(t); t.remaining = t.total; onTick(t);
+}
+function timerChipHtml(key, minutes){
+  const t = timerFor(key, minutes);
+  return '<span class="timer-chip' + (t.remaining <= 0 ? " done" : "") + '" data-timer="' + esc(key) + '">' +
+    '<span aria-hidden="true">⏱</span><span class="clock">' + fmtClock(t.remaining) + "</span>" +
+    '<button data-timer-toggle="' + esc(key) + '" data-minutes="' + minutes + '">' +
+      (t.running ? "Pausa" : (t.remaining < t.total && t.remaining > 0 ? "Riprendi" : "Avvia timer")) + "</button>" +
+    '<button class="reset" data-timer-reset="' + esc(key) + '" data-minutes="' + minutes + '" aria-label="Azzera timer">Azzera</button></span>';
+}
+function refreshTimerChip(key, minutes){
+  document.querySelectorAll('[data-timer="' + key + '"]').forEach(chip => {
+    const t = timerFor(key, minutes);
+    chip.classList.toggle("done", t.remaining <= 0);
+    chip.querySelector(".clock").textContent = fmtClock(t.remaining);
+    chip.querySelector("[data-timer-toggle]").textContent =
+      t.running ? "Pausa" : (t.remaining < t.total && t.remaining > 0 ? "Riprendi" : "Avvia timer");
+  });
+}
+function bindTimerChips(scope){
+  scope.querySelectorAll("[data-timer-toggle]").forEach(btn =>
+    btn.addEventListener("click", () => {
+      const key = btn.dataset.timerToggle, min = Number(btn.dataset.minutes);
+      timerToggle(key, min, () => refreshTimerChip(key, min));
+    }));
+  scope.querySelectorAll("[data-timer-reset]").forEach(btn =>
+    btn.addEventListener("click", () => {
+      const key = btn.dataset.timerReset, min = Number(btn.dataset.minutes);
+      timerReset(key, min, () => refreshTimerChip(key, min));
+    }));
+}
+
+/* ---------- Scheda ricetta ---------- */
+function cookedInfo(recipe){
+  if(cooked[recipe.id]) return cooked[recipe.id];
+  return {count: recipe.timesCooked || 0, last: recipe.lastCookedAt || null};
+}
+function openDetail(id, push){
+  const recipe = recipeById(id);
+  if(!recipe) return;
+  if(state.detailId == null) returnTab = state.tab === "fridge" ? "fridge" : "home";
+  state.detailId = recipe.id;
+  state.servings = savedServings[recipe.id] || recipe.baseServings || 4;
+  renderDetail(recipe);
+  showView("detail");
+  window.scrollTo({top:0});
+  if(push !== false){
+    try{ history.pushState({ricettario:"detail", id:recipe.id}, ""); pushed.detail = true; }
+    catch(e){ pushed.detail = false; }
+  }
+}
+function closeDetail(){
+  state.detailId = null;
+  showView(returnTab);
+  window.scrollTo({top:0});
+  if(returnTab === "fridge") renderFridge(); else renderHome();
+}
+
+/* ---------- Pizza: una ricetta, tanti condimenti ---------- */
+const PIZZA_VARIANTS = [
+  {name:"Margherita", ingredients:[
+    {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:300, unit:"g"},
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:300, unit:"g"},
+    {name:"Basilico fresco", note:"", qty:null, unit:"q.b."},
+    {name:"Olio extravergine d'oliva", note:"a crudo", qty:20, unit:"g"}]},
+  {name:"Marinara", ingredients:[
+    {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:350, unit:"g"},
+    {name:"Aglio", note:"a fettine sottili", qty:2, unit:"spicchi"},
+    {name:"Origano secco", note:"", qty:null, unit:"q.b."},
+    {name:"Olio extravergine d'oliva", note:"a crudo", qty:20, unit:"g"}]},
+  {name:"Napoli", ingredients:[
+    {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:300, unit:"g"},
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:200, unit:"g"},
+    {name:"Acciughe sott'olio", note:"filetti", qty:8, unit:""},
+    {name:"Capperi", note:"sciacquati", qty:20, unit:"g"},
+    {name:"Olive nere", note:"denocciolate", qty:50, unit:"g"},
+    {name:"Origano secco", note:"", qty:null, unit:"q.b."}]},
+  {name:"Tonno e cipolla", ingredients:[
+    {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:200, unit:"g"},
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:200, unit:"g"},
+    {name:"Tonno sott'olio", note:"sgocciolato", qty:200, unit:"g"},
+    {name:"Cipolla rossa", note:"affettata fine", qty:120, unit:"g"}]},
+  {name:"Diavola", ingredients:[
+    {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:300, unit:"g"},
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:300, unit:"g"},
+    {name:"Salame piccante", note:"a fette", qty:100, unit:"g"},
+    {name:"Peperoncino", note:"facoltativo, per i temerari", qty:null, unit:"q.b."}]},
+  {name:"Capricciosa", ingredients:[
+    {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:300, unit:"g"},
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:300, unit:"g"},
+    {name:"Prosciutto cotto", note:"a striscioline", qty:120, unit:"g"},
+    {name:"Funghi champignon", note:"a fettine, saltati prima", qty:120, unit:"g"},
+    {name:"Carciofini sott'olio", note:"sgocciolati e a spicchi", qty:100, unit:"g"},
+    {name:"Olive nere", note:"denocciolate", qty:50, unit:"g"}]},
+  {name:"Quattro formaggi", note:"bianca", ingredients:[
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:200, unit:"g"},
+    {name:"Gorgonzola", note:"a pezzetti", qty:100, unit:"g"},
+    {name:"Scamorza", note:"a cubetti", qty:100, unit:"g"},
+    {name:"Parmigiano grattugiato", note:"", qty:50, unit:"g"}]},
+  {name:"Ortolana", ingredients:[
+    {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:200, unit:"g"},
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:200, unit:"g"},
+    {name:"Verdure grigliate miste", note:"zucchine, melanzane, peperoni, già grigliate e asciutte", qty:350, unit:"g"}]},
+  {name:"Prosciutto e funghi", ingredients:[
+    {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:300, unit:"g"},
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:300, unit:"g"},
+    {name:"Prosciutto cotto", note:"a striscioline", qty:120, unit:"g"},
+    {name:"Funghi champignon", note:"a fettine, saltati prima", qty:200, unit:"g"}]},
+  {name:"Salsiccia e friarielli", note:"bianca", ingredients:[
+    {name:"Provola o fiordilatte", note:"a cubetti, ben sgocciolata", qty:300, unit:"g"},
+    {name:"Salsiccia", note:"spellata e sbriciolata", qty:250, unit:"g"},
+    {name:"Friarielli", note:"saltati con aglio e peperoncino, ben strizzati", qty:250, unit:"g"}]},
+  {name:"Patate e rosmarino", note:"bianca", ingredients:[
+    {name:"Patate", note:"a fette sottilissime, condite con olio e sale", qty:500, unit:"g"},
+    {name:"Fiordilatte", note:"facoltativo, a cubetti", qty:150, unit:"g"},
+    {name:"Rosmarino", note:"aghi tritati", qty:null, unit:"q.b."},
+    {name:"Olio extravergine d'oliva", note:"a crudo", qty:20, unit:"g"}]}
+];
+let pizzaVariantName = store.get("pizzaVariant", "Margherita");
+function isPizzaRecipe(recipe){
+  return String(recipe.id) === "118" || /^pizza\b/i.test(recipe.title || "");
+}
+function pizzaVariants(recipe){
+  if(Array.isArray(recipe.variants) && recipe.variants.length) return recipe.variants;
+  return PIZZA_VARIANTS;
+}
+function selectedVariant(recipe){
+  const vars = pizzaVariants(recipe);
+  return vars.find(v => v.name === pizzaVariantName) || vars[0];
+}
+function effectiveIngredients(recipe){
+  if(!isPizzaRecipe(recipe)) return recipe.ingredients || [];
+  const dough = (recipe.ingredients || []).filter(ing =>
+    /impasto/i.test(ing.group || ""));
+  const base = dough.length ? dough : (recipe.ingredients || []).slice(0, 5);
+  const variant = selectedVariant(recipe);
+  const topping = (variant.ingredients || []).map(ing => Object.assign({}, ing, {
+    qty: ing.qty == null ? null : ing.qty * (recipe.baseServings || 3),
+    group: "Per condire — " + variant.name + (variant.note ? " (" + variant.note + ")" : "") +
+      " · dosi per teglia grande"
+  }));
+  return base.concat(topping);
+}
+function effectiveSteps(recipe){
+  const steps = recipe.steps || [];
+  if(!isPizzaRecipe(recipe)) return steps;
+  const variant = selectedVariant(recipe);
+  return steps.map(step => {
+    if(/condisci/i.test(step.title || ""))
+      return Object.assign({}, step, {text: step.text +
+        " Condimento scelto: " + variant.name + (variant.note ? " (" + variant.note + ")" : "") +
+        " — distribuisci gli ingredienti del condimento in modo uniforme, senza esagerare con quelli umidi."});
+    return step;
+  });
+}
+function variantSelectorHtml(recipe){
+  if(!isPizzaRecipe(recipe)) return "";
+  const current = selectedVariant(recipe).name;
+  return '<div class="variant-box"><p class="lab">🍕 Scegli il condimento</p>' +
+    '<p class="hint">L\'impasto è sempre lo stesso: cambiando variante cambiano solo gli ingredienti del condimento, anche in checklist e lista della spesa. Condimenti dosati per 1 teglia grande, scalabili qui sotto cambiando il numero di teglie.</p>' +
+    '<div class="variant-chips" role="group" aria-label="Variante di condimento">' +
+    pizzaVariants(recipe).map(v =>
+      '<button type="button" class="variant-chip" data-variant="' + esc(v.name) + '"' +
+      ' aria-pressed="' + (v.name === current) + '">' + esc(v.name) + "</button>").join("") +
+    "</div></div>" + staglioHtml();
+}
+let tegliaDims = store.get("tegliaDims", {forma:"rettangolare", base:40, altezza:40, diametro:32, extra:0});
+function staglioCalc(dims){
+  let dough;
+  if(dims.forma === "rotonda"){
+    const r = (Number(dims.diametro) || 32) / 2;
+    dough = r * r * 3.14 / 2;                    // area cerchio x 0,5
+  } else {
+    dough = (Number(dims.base) || 40) * (Number(dims.altezza) || 40) / 2;
+  }
+  dough += Number(dims.extra) || 0;              // +50/100 se piu alta
+  const flour = dough / 1.776;  // 1 + 0,75 acqua + 0,006 lievito secco + 0,02 sale
+  return {dough:dough, flour:flour, water:flour*0.75,
+          yeastDry:flour*0.006, yeastFresh:flour*0.006*7/3,
+          salt:flour*0.02, trays:888/dough};
+}
+function staglioOutHtml(){
+  const c = staglioCalc(tegliaDims);
+  const fmt = n => Math.round(n).toLocaleString("it-IT");
+  const fmt1 = n => n.toLocaleString("it-IT",{maximumFractionDigits:1});
+  return "Impasto per questa teglia: <strong>" + fmt(c.dough) + " g</strong>" +
+    " · dalla dose base (888 g) escono circa <strong>" + fmt1(c.trays) + " teglie</strong> così.<br>" +
+    "Per 1 teglia: farina forte <strong>" + fmt(c.flour) + " g</strong>, acqua <strong>" + fmt(c.water) +
+    " ml</strong>, lievito secco <strong>" + fmt1(c.yeastDry) + " g</strong> (oppure fresco <strong>" +
+    fmt1(c.yeastFresh) + " g</strong>), sale <strong>" + fmt1(c.salt) + " g</strong>. Niente olio nell'impasto.";
+}
+function staglioHtml(){
+  const extra = Number(tegliaDims.extra) || 0;
+  const forma = tegliaDims.forma === "rotonda" ? "rotonda" : "rettangolare";
+  const opt = (v, lab) => '<option value="' + v + '"' + (extra === v ? " selected" : "") + ">" + lab + "</option>";
+  const fopt = (v, lab) => '<option value="' + v + '"' + (forma === v ? " selected" : "") + ">" + lab + "</option>";
+  return '<div class="staglio-box"><p class="lab">📐 Calcolatore staglio</p>' +
+    '<p class="hint">Rettangolare: base × altezza ÷ 2 (30×40 = 600 g, 40×40 = 800 g). ' +
+    'Rotonda: raggio × raggio × 3,14 ÷ 2 (Ø28 ≈ 308 g, Ø30 ≈ 353 g, Ø32 ≈ 402 g, Ø36 ≈ 509 g). ' +
+    'Aggiungi 50-100 g per farla più alta. Idratazione 75%, lievito secco 0,6% e sale 2% della farina.</p>' +
+    '<div class="staglio-inputs">' +
+      '<label>Forma<select id="teglia-forma">' +
+        fopt("rettangolare", "Rettangolare") + fopt("rotonda", "Rotonda") +
+      "</select></label>" +
+      '<span id="teglia-rett" style="display:' + (forma === "rettangolare" ? "contents" : "none") + '">' +
+        '<label>Base (cm)<input type="number" inputmode="decimal" min="10" max="80" id="teglia-base" value="' + esc(tegliaDims.base || 40) + '"></label>' +
+        '<label>Altezza (cm)<input type="number" inputmode="decimal" min="10" max="80" id="teglia-altezza" value="' + esc(tegliaDims.altezza || 40) + '"></label>' +
+      "</span>" +
+      '<span id="teglia-rot" style="display:' + (forma === "rotonda" ? "contents" : "none") + '">' +
+        '<label>Diametro (cm)<input type="number" inputmode="decimal" min="15" max="60" id="teglia-diametro" value="' + esc(tegliaDims.diametro || 32) + '"></label>' +
+      "</span>" +
+      '<label>Altezza pizza<select id="teglia-extra">' +
+        opt(0, "Normale") + opt(50, "Più alta +50 g") + opt(100, "Alta +100 g") +
+      "</select></label>" +
+    '</div><div class="staglio-out" id="staglio-out">' + staglioOutHtml() + "</div></div>";
+}
+
+function ingredientsHtml(recipe){
+  const checked = new Set(checkedIngs[recipe.id] || []);
+  let html = "", lastGroup = null;
+  effectiveIngredients(recipe).forEach((ing, idx) => {
+    const group = ing.group || "";
+    if(group !== lastGroup){
+      if(lastGroup !== null) html += "</ul>";
+      if(group) html += '<p class="ing-group">' + esc(group) + "</p>";
+      html += '<ul class="ings">';
+      lastGroup = group;
+    }
+    const scaled = scaleIngredient(ing, recipe.baseServings, state.servings);
+    const done = checked.has(idx);
+    html += '<li class="' + (done ? "done" : "") + '"><label>' +
+      '<input type="checkbox" data-ing="' + idx + '"' + (done ? " checked" : "") +
+        ' aria-label="Segna come pronto: ' + esc(ing.name) + '">' +
+      '<span class="qty">' + esc(scaled.formatted) + "</span>" +
+      '<span class="name">' + esc(ing.name) +
+      (ing.note ? '<span class="note">' + esc(ing.note) + "</span>" : "") +
+      "</span></label></li>";
+  });
+  if(lastGroup !== null) html += "</ul>";
+  return html;
+}
+function renderDetail(recipe){
+  const st = effectiveStatus(recipe);
+  const info = cookedInfo(recipe);
+  const lastDate = info.last ? new Date(info.last).toLocaleDateString("it-IT",
+    {day:"numeric", month:"long", year:"numeric"}) : null;
+  const meta = [
+    ["Tempo totale", esc(recipe.totalMinutes || "—") + " min", ""],
+    ["Dosi base", esc(recipe.baseServings || "—") + (isPizzaRecipe(recipe) ? " teglia grande" : " persone"), "scalabili qui sotto"],
+    ["Categoria", esc(CAT_LABEL[recipe.category] || recipe.category || "—"),
+      (recipe.tags || []).join(" · ")],
+    recipe.pressureMinutes
+      ? ["Pentola a pressione", esc(recipe.pressureMinutes) + " min", recipe.pressureNote || ""]
+      : ["Stato", st === "approvata" ? "Approvata ✓" : "Da approvare", ""]
+  ];
+  $("view-detail").innerHTML =
+    '<div class="detail-hero"><img src="' + imageFor(recipe) + '" alt="">' +
+      '<button class="back-btn" id="detail-back" aria-label="Torna indietro">←</button>' +
+      '<div class="badges">' + badgesHtml(recipe) + "</div></div>" +
+    '<div class="detail-head"><h2>' + esc(recipe.title) + "</h2>" +
+      '<p class="desc">' + esc(recipe.description || "") + "</p></div>" +
+    '<div class="meta-grid">' + meta.map(m =>
+      '<div class="meta-box"><p class="lab">' + m[0] + '</p><p class="val">' + m[1] +
+      (m[2] ? "<small>" + esc(m[2]) + "</small>" : "") + "</p></div>").join("") + "</div>" +
+    (recipe.sourceLabel || recipe.sourceUrl
+      ? '<p class="source">Fonte: ' + esc(recipe.sourceLabel || "link originale") +
+        (recipe.sourceUrl ? ' · <a href="' + esc(recipe.sourceUrl) + '" target="_blank" rel="noopener">apri la fonte ↗</a>' : "") + "</p>"
+      : "") +
+    '<div class="btn-row"><button class="btn primary" id="start-cook">👨‍🍳 Modalità cucina passo-passo</button></div>' +
+
+    '<section class="block" aria-label="Ingredienti"><h3>Ingredienti</h3>' +
+      variantSelectorHtml(recipe) +
+      '<p class="hint">Spunta man mano che li prepari. Le dosi si ricalcolano per le ' +
+        (isPizzaRecipe(recipe) ? "teglie" : "persone") + ' che scegli.</p>' +
+      '<div class="servings"><div class="lab">' +
+        (isPizzaRecipe(recipe) ? "Quante teglie?" : "Per quante persone?") +
+        '<small>Dose originale per ' +
+        esc(recipe.baseServings || "—") + (isPizzaRecipe(recipe) ? " teglia grande" : " persone") + '</small></div>' +
+        '<div class="stepper"><button id="serv-minus" aria-label="Una persona in meno">−</button>' +
+        '<span class="num"><span id="serv-num">' + state.servings + "</span><small>" +
+        (isPizzaRecipe(recipe) ? "teglie" : "persone") + "</small></span>" +
+        '<button id="serv-plus" aria-label="Una persona in più">+</button></div></div>' +
+      '<div id="ings-wrap">' + ingredientsHtml(recipe) + "</div>" +
+      '<div class="btn-row"><button class="btn ghost" id="copy-list">🛒 Copia lista della spesa</button></div>' +
+    "</section>" +
+
+    '<section class="block" aria-label="Procedimento"><h3>Procedimento</h3>' +
+      '<p class="hint">I passi con il timer si possono avviare direttamente da qui.</p>' +
+      '<ol class="steps">' + effectiveSteps(recipe).map((step, i) =>
+        "<li><span class=\"n\" aria-hidden=\"true\"></span><div><h4>" + esc(step.title || ("Passo " + (i+1))) + "</h4>" +
+        "<p>" + esc(step.text || "") + "</p>" +
+        (step.timerMinutes ? timerChipHtml("detail-" + recipe.id + "-" + i, step.timerMinutes) : "") +
+        "</div></li>").join("") + "</ol></section>" +
+
+    (recipe.notes
+      ? '<section class="block" aria-label="Note della ricetta"><h3>Note della ricetta</h3>' +
+        '<div class="notes-box">' + esc(recipe.notes) + "</div></section>"
+      : "") +
+
+    '<section class="block" aria-label="Le tue note"><h3>Le tue note</h3>' +
+      '<p class="hint">Trucchi, varianti e aggiustamenti: restano salvati sul telefono, solo per questa ricetta.</p>' +
+      '<textarea class="personal" id="personal-note" placeholder="Es. la prossima volta meno sale, più peperoncino…">' +
+        esc(personalNotes[recipe.id] || "") + "</textarea>" +
+      '<p class="saved-hint" id="note-saved" aria-live="polite"></p>' +
+      '<div class="cooked-line" style="margin-top:10px">' +
+        '<button class="btn olive" id="made-it">✓ L\'ho fatta!</button>' +
+        '<span class="info" id="cooked-info">' +
+          (info.count ? "Fatta <strong>" + info.count + (info.count === 1 ? " volta" : " volte") + "</strong>" +
+            (lastDate ? " · ultima il " + esc(lastDate) : "") : "Non l'hai ancora segnata come fatta.") +
+        "</span></div>" +
+      '<div class="btn-row"><button class="btn ghost" id="toggle-status">' +
+        (st === "approvata" ? "Riporta a «da approvare»" : "✓ Approva questa ricetta") +
+      "</button></div></section>";
+
+  $("detail-back").addEventListener("click", () => { if(pushed.detail) history.back(); else closeDetail(); });
+  $("start-cook").addEventListener("click", () => openCook(recipe));
+  const rerenderIngs = () => {
+    $("serv-num").textContent = state.servings;
+    $("ings-wrap").innerHTML = ingredientsHtml(recipe);
+    bindIngChecks(recipe);
+    savedServings[recipe.id] = state.servings;
+    store.set("servings", savedServings);
+  };
+  $("serv-minus").addEventListener("click", () => {
+    if(state.servings > 1){ state.servings--; rerenderIngs(); }});
+  $("serv-plus").addEventListener("click", () => {
+    if(state.servings < 24){ state.servings++; rerenderIngs(); }});
+  bindIngChecks(recipe);
+  $("view-detail").querySelectorAll("[data-variant]").forEach(chip =>
+    chip.addEventListener("click", () => {
+      if(chip.dataset.variant === pizzaVariantName) return;
+      pizzaVariantName = chip.dataset.variant;
+      store.set("pizzaVariant", pizzaVariantName);
+      // le spunte del condimento precedente non valgono per il nuovo
+      const doughCount = effectiveIngredients(recipe)
+        .filter(ing => /impasto/i.test(ing.group || "")).length;
+      checkedIngs[recipe.id] = (checkedIngs[recipe.id] || []).filter(i => i < doughCount);
+      store.set("checked", checkedIngs);
+      const y = window.scrollY;
+      renderDetail(recipe);
+      window.scrollTo({top:y});
+      toast("🍕 Condimento: " + pizzaVariantName);
+    }));
+  const tb = $("teglia-base"), ta = $("teglia-altezza"), te = $("teglia-extra"),
+        tf = $("teglia-forma"), td = $("teglia-diametro");
+  if(tb && ta && tf && td){
+    const upd = () => {
+      tegliaDims = {forma: tf.value === "rotonda" ? "rotonda" : "rettangolare",
+                    base:Number(tb.value)||40, altezza:Number(ta.value)||40,
+                    diametro:Number(td.value)||32,
+                    extra: te ? Number(te.value)||0 : 0};
+      store.set("tegliaDims", tegliaDims);
+      $("teglia-rett").style.display = tegliaDims.forma === "rettangolare" ? "contents" : "none";
+      $("teglia-rot").style.display = tegliaDims.forma === "rotonda" ? "contents" : "none";
+      $("staglio-out").innerHTML = staglioOutHtml();
+    };
+    tb.addEventListener("input", upd);
+    ta.addEventListener("input", upd);
+    td.addEventListener("input", upd);
+    tf.addEventListener("change", upd);
+    if(te) te.addEventListener("change", upd);
+  }
+  bindTimerChips($("view-detail"));
+  $("copy-list").addEventListener("click", ev => copyShoppingList(recipe, ev.currentTarget));
+  let noteTimer = null;
+  $("personal-note").addEventListener("input", e => {
+    clearTimeout(noteTimer);
+    noteTimer = setTimeout(() => {
+      personalNotes[recipe.id] = e.target.value;
+      store.set("personalNotes", personalNotes);
+      $("note-saved").textContent = "✓ Nota salvata";
+      setTimeout(() => { const el = $("note-saved"); if(el) el.textContent = ""; }, 2200);
+    }, 450);
+  });
+  $("made-it").addEventListener("click", () => {
+    const cur = cookedInfo(recipe);
+    cooked[recipe.id] = {count:(cur.count || 0) + 1, last:new Date().toISOString()};
+    store.set("cooked", cooked);
+    toast("🎉 Segnata! Fatta " + cooked[recipe.id].count + (cooked[recipe.id].count === 1 ? " volta" : " volte") + ".");
+    renderDetail(recipe);
+  });
+  $("toggle-status").addEventListener("click", () => {
+    const next = effectiveStatus(recipe) === "approvata" ? "da_approvare" : "approvata";
+    statusOverride[recipe.id] = next;
+    store.set("statusOverride", statusOverride);
+    toast(next === "approvata" ? "✓ Ricetta approvata" : "Ricetta riportata a «da approvare»");
+    renderDetail(recipe);
+  });
+}
+function bindIngChecks(recipe){
+  $("ings-wrap").querySelectorAll("[data-ing]").forEach(box =>
+    box.addEventListener("change", () => {
+      const set = new Set(checkedIngs[recipe.id] || []);
+      const idx = Number(box.dataset.ing);
+      if(box.checked) set.add(idx); else set.delete(idx);
+      checkedIngs[recipe.id] = Array.from(set);
+      store.set("checked", checkedIngs);
+      box.closest("li").classList.toggle("done", box.checked);
+    }));
+}
+function shoppingListText(recipe){
+  const pizza = isPizzaRecipe(recipe);
+  const lines = ["🛒 " + recipe.title + (pizza ? " — " + selectedVariant(recipe).name : ""),
+    "Per " + state.servings + (pizza ? " teglia grande" : " persone"), ""];
+  let lastGroup = null;
+  effectiveIngredients(recipe).forEach(ing => {
+    const group = ing.group || "";
+    if(group && group !== lastGroup){ lines.push(group + ":"); lastGroup = group; }
+    const scaled = scaleIngredient(ing, recipe.baseServings, state.servings);
+    lines.push("- " + scaled.formatted + " " + ing.name + (ing.note ? " (" + ing.note + ")" : ""));
+  });
+  return lines.join("\n");
+}
+async function copyShoppingList(recipe, btn){
+  const text = shoppingListText(recipe);
+  let ok = false;
+  try{
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      await navigator.clipboard.writeText(text); ok = true;
+    }
+  }catch(e){}
+  if(!ok){
+    try{
+      const ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.focus(); ta.select();
+      ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+    }catch(e){}
+  }
+  if(ok){
+    const old = btn.innerHTML;
+    btn.innerHTML = "✓ Copiata!";
+    toast("🛒 Lista della spesa copiata");
+    setTimeout(() => { btn.innerHTML = old; }, 2200);
+  } else toast("Non sono riuscito a copiare: riprova");
+}
+/* ---------- Modalità cucina ---------- */
+let wakeLock = null;
+async function requestWakeLock(){
+  try{
+    if(navigator.wakeLock && !wakeLock){
+      wakeLock = await navigator.wakeLock.request("screen");
+      wakeLock.addEventListener("release", () => { wakeLock = null; });
+    }
+  }catch(e){ wakeLock = null; }
+}
+function releaseWakeLock(){
+  try{ if(wakeLock) wakeLock.release(); }catch(e){}
+  wakeLock = null;
+}
+document.addEventListener("visibilitychange", () => {
+  if(document.visibilityState === "visible" && $("view-cook").classList.contains("on"))
+    requestWakeLock();
+});
+function openCook(recipe){
+  state.cookStep = 0;
+  renderCook(recipe);
+  $("view-cook").classList.add("on");
+  document.body.style.overflow = "hidden";
+  requestWakeLock();
+  try{ history.pushState({ricettario:"cook", id:recipe.id}, ""); pushed.cook = true; }
+  catch(e){ pushed.cook = false; }
+}
+function closeCook(rerender){
+  if(!$("view-cook").classList.contains("on")) return;
+  $("view-cook").classList.remove("on");
+  document.body.style.overflow = "";
+  releaseWakeLock();
+}
+function renderCook(recipe){
+  const steps = effectiveSteps(recipe);
+  const i = Math.min(Math.max(state.cookStep, 0), Math.max(steps.length - 1, 0));
+  state.cookStep = i;
+  const step = steps[i] || {title:"", text:""};
+  const last = i >= steps.length - 1;
+  $("view-cook").innerHTML =
+    '<div class="cook-inner">' +
+      '<div class="cook-top"><div class="title">' + esc(recipe.title) + "</div>" +
+      '<button class="exit-btn" id="cook-exit">✕ Esci</button></div>' +
+      '<div class="progress" aria-hidden="true"><i style="width:' +
+        (steps.length ? ((i + 1) / steps.length * 100) : 100) + '%"></i></div>' +
+      '<div class="progress-lab">Passo ' + (i + 1) + " di " + steps.length + "</div>" +
+      '<div class="cook-step"><p class="step-kicker">Passo ' + (i + 1) + "</p>" +
+        "<h3>" + esc(step.title || ("Passo " + (i + 1))) + "</h3>" +
+        "<p>" + esc(step.text || "") + "</p>" +
+        (step.timerMinutes
+          ? '<div class="big-timer" id="big-timer"><div class="clock" id="big-clock">' +
+              fmtClock(timerFor("cook-" + recipe.id + "-" + i, step.timerMinutes).remaining) + "</div>" +
+              '<div class="lab">Timer di questo passo · ' + step.timerMinutes + " minuti</div>" +
+              '<div class="btn-row" style="margin-top:0">' +
+                '<button class="btn primary" id="big-toggle">' +
+                  (timerFor("cook-" + recipe.id + "-" + i, step.timerMinutes).running ? "⏸ Pausa" : "▶ Avvia timer") + "</button>" +
+                '<button class="btn ghost" id="big-reset">Azzera</button>' +
+              "</div></div>"
+          : "") +
+      "</div>" +
+      '<div class="cook-nav">' +
+        '<button class="btn ghost" id="cook-prev"' + (i === 0 ? " disabled" : "") + ">← Indietro</button>" +
+        (last
+          ? '<button class="btn olive" id="cook-finish">🎉 Finito, a tavola!</button>'
+          : '<button class="btn primary" id="cook-next">Avanti →</button>') +
+      "</div></div>";
+  $("cook-exit").addEventListener("click", () => { if(pushed.cook) history.back(); else closeCook(); });
+  const prev = $("cook-prev");
+  if(prev) prev.addEventListener("click", () => { state.cookStep--; renderCook(recipe); });
+  const next = $("cook-next");
+  if(next) next.addEventListener("click", () => { state.cookStep++; renderCook(recipe); });
+  const finish = $("cook-finish");
+  if(finish) finish.addEventListener("click", () => {
+    const cur = cookedInfo(recipe);
+    cooked[recipe.id] = {count:(cur.count || 0) + 1, last:new Date().toISOString()};
+    store.set("cooked", cooked);
+    toast("🎉 Buon appetito! Ricetta segnata come fatta.");
+    if(pushed.cook) history.back(); else closeCook();
+    setTimeout(() => { if(state.detailId != null) renderDetail(recipe); }, 60);
+  });
+  if(step.timerMinutes){
+    const key = "cook-" + recipe.id + "-" + i, min = step.timerMinutes;
+    const refresh = () => {
+      const t = timerFor(key, min), clock = $("big-clock");
+      if(!clock) return;
+      clock.textContent = fmtClock(t.remaining);
+      $("big-timer").classList.toggle("done", t.remaining <= 0);
+      $("big-toggle").textContent = t.running ? "⏸ Pausa"
+        : (t.remaining < t.total && t.remaining > 0 ? "▶ Riprendi" : "▶ Avvia timer");
+    };
+    $("big-toggle").addEventListener("click", () => timerToggle(key, min, refresh));
+    $("big-reset").addEventListener("click", () => timerReset(key, min, refresh));
+    refresh();
+  }
+}
+
+/* ---------- Svuota-frigo ---------- */
+const QUICK = ["pollo","patate","cipolla","uova","pomodoro","zucchine","carote","mozzarella",
+  "tonno","pasta","riso","salsiccia","manzo","funghi","latte","burro","formaggio grattugiato",
+  "piselli","peperoni","melanzane","ceci","fagioli","limone","yogurt greco","prosciutto cotto","zucca"];
+function suggestionPool(){
+  const seen = new Map();
+  const add = label => {
+    const key = canonicalKeys(label).join("|") || normalize(label);
+    if(label && !seen.has(key)) seen.set(key, label);
+  };
+  QUICK.forEach(add);
+  RECIPES.forEach(r => (r.ingredients || []).forEach(ing => {
+    if(isPantryIngredient(ing)) return;
+    ingredientUnits(ing).forEach(u => {
+      let label = u.name.replace(/\s*\([^)]*\)\s*/g, "").trim();
+      label = label.replace(/\s+(fresco|freschi|fresca|puliti|pulita|cotti|cotto|surgelati|secchi|intero|interi|a pezzi.*|con osso|sgusciati|dissalato|perlato|precotto|raffermo.*|casereccio|maturi|mature)$/i, "");
+      if(label.length >= 3 && label.length <= 34) add(label.charAt(0).toLowerCase() + label.slice(1));
+    });
+  }));
+  return Array.from(seen.values()).sort((a, b) => a.localeCompare(b, "it"));
+}
+let pool = null;
+function saveFridge(){ store.set("fridge", fridge); }
+function addToFridge(name){
+  const clean = String(name || "").trim().replace(/\s+/g, " ");
+  if(!clean) return;
+  const keys = canonicalKeys(clean).join("|");
+  if(fridge.some(f => canonicalKeys(f.name).join("|") === keys || normalize(f.name) === normalize(clean))){
+    toast("«" + clean + "» è già nel frigo");
+    return;
+  }
+  fridge.push({name: clean.charAt(0).toLowerCase() + clean.slice(1), expiring:false});
+  saveFridge();
+  $("fridge-input").value = "";
+  hideSuggest();
+  renderFridge();
+}
+function renderQuick(){
+  const have = new Set(fridge.map(f => canonicalKeys(f.name).join("|")));
+  $("quick").innerHTML = QUICK.filter(q => !have.has(canonicalKeys(q).join("|")))
+    .map(q => '<button data-quick="' + esc(q) + '">+ ' + esc(q) + "</button>").join("");
+  $("quick").querySelectorAll("[data-quick]").forEach(btn =>
+    btn.addEventListener("click", () => addToFridge(btn.dataset.quick)));
+}
+function resultCardHtml(res){
+  const r = res.recipe;
+  const uses = res.used.length
+    ? "Usa " + res.used.length + (res.used.length === 1 ? " ingrediente" : " ingredienti") +
+      " del frigo: " + res.used.join(", ").toLowerCase()
+    : "Non usa ingredienti del frigo";
+  const missing = res.missing.length
+    ? '<span class="missing">Manca: <strong>' + esc(res.missing.join(", ").toLowerCase()) + "</strong></span>"
+    : '<span class="missing" style="color:var(--olive-dark);font-weight:700">Hai già tutto ✓</span>';
+  return '<button class="rcard" data-open="' + esc(r.id) + '" aria-label="Apri la ricetta ' + esc(r.title) + '">' +
+    '<span class="thumb"><img src="' + imageFor(r) + '" alt="" loading="lazy"></span>' +
+    '<span class="rbody"><span class="rtitle">' + esc(r.title) + "</span>" +
+    '<span class="uses">' + esc(uses) + "</span>" + missing +
+    '<span class="rmeta">' +
+      (res.expiringUsed.length
+        ? '<span class="badge expiring">🔥 usa ' + esc(res.expiringUsed.join(", ").toLowerCase()) + " in scadenza</span>" : "") +
+      '<span class="badge">' + clockSvg + " " + esc(r.totalMinutes || "—") + " min</span>" +
+      '<span class="badge cat">' + esc(CAT_LABEL[r.category] || r.category || "") + "</span>" +
+      (r.pressureMinutes ? '<span class="badge pressure">♨ pressione ' + esc(r.pressureMinutes) + " min</span>" : "") +
+    "</span></span></button>";
+}
+function renderFridge(){
+  renderQuick();
+  $("fridge-count").textContent = fridge.length ? "· " + fridge.length + (fridge.length === 1 ? " ingrediente" : " ingredienti") : "";
+  $("fridge-empty").hidden = fridge.length > 0;
+  $("fridge-clear").style.visibility = fridge.length ? "visible" : "hidden";
+  $("fridge-chips").innerHTML = fridge.map((f, i) =>
+    '<span class="fchip' + (f.expiring ? " expiring" : "") + '">' +
+      (f.expiring ? "🔥 " : "") + esc(f.name) +
+      '<button class="flame" data-flame="' + i + '" aria-pressed="' + f.expiring +
+        '" aria-label="' + (f.expiring ? "Togli il segno in scadenza da " : "Segna come in scadenza ") + esc(f.name) +
+        '" title="In scadenza">🔥</button>' +
+      '<button data-remove="' + i + '" aria-label="Rimuovi ' + esc(f.name) + ' dal frigo">×</button></span>').join("");
+  $("fridge-chips").querySelectorAll("[data-flame]").forEach(btn =>
+    btn.addEventListener("click", () => {
+      const f = fridge[Number(btn.dataset.flame)];
+      f.expiring = !f.expiring; saveFridge(); renderFridge();
+    }));
+  $("fridge-chips").querySelectorAll("[data-remove]").forEach(btn =>
+    btn.addEventListener("click", () => {
+      fridge.splice(Number(btn.dataset.remove), 1); saveFridge(); renderFridge();
+    }));
+
+  const wrap = $("fridge-results");
+  if(!fridge.length){
+    wrap.innerHTML = '<div class="empty"><p class="big">Cosa hai in casa?</p>' +
+      "<p>Aggiungi qualche ingrediente e ti dico subito cosa puoi cucinare, cosa ti manca e come salvare ciò che sta per scadere.</p></div>";
+    return;
+  }
+  const results = matchFridge(RECIPES, fridge).filter(r => r.used.length > 0 || r.total === 0);
+  if(!results.length){
+    wrap.innerHTML = '<div class="empty"><p class="big">Nessuna ricetta usa questi ingredienti</p>' +
+      "<p>Prova ad aggiungere qualcos'altro: patate, cipolla, uova e pomodoro aprono mezzo ricettario.</p></div>";
+    return;
+  }
+  const groups = [
+    {title:"Fattibili subito", hint:"Hai già tutto in casa: si cucina!", ready:true,
+     items:results.filter(r => r.missing.length === 0)},
+    {title:"Manca 1 ingrediente", hint:"Un salto al negozio e ci sei.", items:results.filter(r => r.missing.length === 1)},
+    {title:"Manca 2 ingredienti", hint:"Quasi: controlla cosa manca in ogni scheda.", items:results.filter(r => r.missing.length === 2)},
+    {title:"Mancano 3+ ingredienti", hint:"Per quando fai la spesa grossa.", far:true,
+     items:results.filter(r => r.missing.length >= 3)}
+  ];
+  wrap.innerHTML = groups.filter(g => g.items.length).map(g => {
+    const shown = (g.far && !state.showAllFar) ? g.items.slice(0, 12) : g.items;
+    return '<section class="result-group' + (g.ready ? " ready" : "") + '">' +
+      "<h3>" + g.title + ' <span class="n">' + g.items.length + "</span></h3>" +
+      "<p>" + g.hint + "</p>" +
+      '<div class="result-list">' + shown.map(resultCardHtml).join("") + "</div>" +
+      (g.far && g.items.length > shown.length
+        ? '<button class="btn ghost wide more-btn" id="show-far">Mostra anche le altre ' +
+          (g.items.length - shown.length) + " ricette</button>"
+        : "") +
+      "</section>";
+  }).join("");
+  wrap.querySelectorAll("[data-open]").forEach(el =>
+    el.addEventListener("click", () => openDetail(el.dataset.open)));
+  const more = $("show-far");
+  if(more) more.addEventListener("click", () => { state.showAllFar = true; renderFridge(); });
+}
+/* Suggerimenti con dropdown custom */
+function hideSuggest(){
+  $("suggest").classList.remove("on");
+  $("fridge-input").setAttribute("aria-expanded", "false");
+}
+function showSuggest(){
+  pool = pool || suggestionPool();
+  const q = normalize($("fridge-input").value);
+  const have = new Set(fridge.map(f => normalize(f.name)));
+  let items = pool.filter(p => !have.has(normalize(p)));
+  if(q){
+    items = items.filter(p => normalize(p).indexOf(q) !== -1)
+      .sort((a, b) => (normalize(a).indexOf(q) === 0 ? 0 : 1) - (normalize(b).indexOf(q) === 0 ? 0 : 1));
+  }
+  items = items.slice(0, 8);
+  if(!items.length){ hideSuggest(); return; }
+  $("suggest").innerHTML = items.map(p =>
+    '<button role="option" data-suggest="' + esc(p) + '">' + esc(p) + "<small>aggiungi +</small></button>").join("");
+  $("suggest").classList.add("on");
+  $("fridge-input").setAttribute("aria-expanded", "true");
+  $("suggest").querySelectorAll("[data-suggest]").forEach(btn =>
+    btn.addEventListener("mousedown", e => { e.preventDefault(); addToFridge(btn.dataset.suggest); }));
+}
+$("fridge-input").addEventListener("input", showSuggest);
+$("fridge-input").addEventListener("focus", showSuggest);
+$("fridge-input").addEventListener("blur", () => setTimeout(hideSuggest, 150));
+$("fridge-input").addEventListener("keydown", e => {
+  if(e.key === "Enter"){ e.preventDefault(); addToFridge($("fridge-input").value); }
+  if(e.key === "Escape") hideSuggest();
+});
+$("fridge-add").addEventListener("click", () => addToFridge($("fridge-input").value));
+$("fridge-clear").addEventListener("click", () => {
+  fridge = []; state.showAllFar = false; saveFridge(); renderFridge();
+  toast("Frigo svuotato");
+});
+
+/* ---------- Tasto indietro (browser + Android/Capacitor) ---------- */
+window.addEventListener("popstate", () => {
+  if($("view-cook").classList.contains("on")){ pushed.cook = false; closeCook(); return; }
+  if(state.detailId != null){ pushed.detail = false; closeDetail(); return; }
+});
+try{
+  const capApp = root.Capacitor && root.Capacitor.Plugins && root.Capacitor.Plugins.App;
+  if(capApp && capApp.addListener){
+    capApp.addListener("backButton", () => {
+      if($("view-cook").classList.contains("on")){ if(pushed.cook) history.back(); else closeCook(); }
+      else if(state.detailId != null){ if(pushed.detail) history.back(); else closeDetail(); }
+      else if(state.tab === "fridge"){ goTab("home"); }
+      else if(capApp.exitApp){ capApp.exitApp(); }
+    });
+  }
+}catch(e){}
+
+/* ---------- Avvio ---------- */
+renderCatChips();
+renderHome();
+if(!RECIPES.length)
+  $("grid").innerHTML = '<div class="empty"><p class="big">Ricette non caricate</p>' +
+    "<p>Manca il file recipes.js accanto a questa pagina.</p></div>";
+
+})();
+</script>
+</body>
+</html>
