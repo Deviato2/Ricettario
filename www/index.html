@@ -57,10 +57,7 @@ header.hero{padding:30px 0 6px;text-align:left}
 .chip:hover{border-color:var(--terra)}
 .chip[aria-pressed="true"]{background:var(--terra);border-color:var(--terra);color:#FFF7EF;box-shadow:0 6px 16px rgba(196,83,46,.35)}
 .chip.olive[aria-pressed="true"]{background:var(--olive);border-color:var(--olive);box-shadow:0 6px 16px rgba(95,114,51,.35)}
-.filter-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:4px}
-.seg{display:inline-flex;background:#F3E4D2;border-radius:999px;padding:4px;gap:2px}
-.seg button{border:0;background:none;padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--muted);min-height:44px}
-.seg button[aria-pressed="true"]{background:var(--card);color:var(--terra-dark);box-shadow:var(--shadow-sm)}
+.filter-row{display:flex;align-items:center;justify-content:flex-end;gap:12px;flex-wrap:wrap;margin-top:4px}
 .count{color:var(--muted);font-size:14px;margin:0}
 .count strong{color:var(--ink)}
 
@@ -82,8 +79,6 @@ header.hero{padding:30px 0 6px;text-align:left}
 .badge{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;letter-spacing:.02em;
   padding:5px 10px;border-radius:999px;background:rgba(255,252,247,.94);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.16)}
 .badge.cat{color:var(--terra-dark);text-transform:uppercase;letter-spacing:.08em;font-size:11px}
-.badge.ok{background:var(--olive);color:#F4F8E6}
-.badge.todo{background:#F5C542;color:#5C4300}
 .badge.pressure{background:rgba(46,33,24,.82);color:#FFE9D6}
 .badge.expiring{background:var(--red);color:#FFF1EF}
 .card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
@@ -308,11 +303,6 @@ textarea.personal:focus{border-color:var(--olive);outline:none}
     <div>
       <div class="chips" id="cat-chips" role="group" aria-label="Filtra per categoria"></div>
       <div class="filter-row">
-        <div class="seg" id="status-seg" role="group" aria-label="Filtra per stato">
-          <button data-status="tutte" aria-pressed="true">Tutte</button>
-          <button data-status="approvata" aria-pressed="false">Approvate</button>
-          <button data-status="da_approvare" aria-pressed="false">Da approvare</button>
-        </div>
         <p class="count" id="count" aria-live="polite"></p>
       </div>
     </div>
@@ -746,7 +736,6 @@ const store = {
     try{ localStorage.setItem("ricettario." + key, JSON.stringify(value)); }catch(e){}
   }
 };
-let statusOverride = store.get("statusOverride", {});   // {id: "approvata"|"da_approvare"}
 let personalNotes  = store.get("personalNotes", {});    // {id: testo}
 let cooked         = store.get("cooked", {});           // {id: {count, last}}
 let checkedIngs    = store.get("checked", {});          // {id: [indici]}
@@ -755,7 +744,7 @@ let fridge         = store.get("fridge", []);           // [{name, expiring}]
 if(!Array.isArray(fridge)) fridge = [];
 fridge = fridge.filter(f => f && f.name).map(f => ({name:String(f.name), expiring:!!f.expiring}));
 
-const state = {tab:"home", query:"", category:"tutte", status:"tutte",
+const state = {tab:"home", query:"", category:"tutte",
                detailId:null, servings:null, cookStep:0, showAllFar:false};
 RECIPES.forEach(r => {
   if(String(r.id) !== "118") return;
@@ -781,9 +770,6 @@ RECIPES.forEach(r => {
 let returnTab = "home";
 const pushed = {detail:false, cook:false};
 
-function effectiveStatus(recipe){
-  return statusOverride[recipe.id] || recipe.status || "da_approvare";
-}
 function recipeById(id){ return RECIPES.find(r => String(r.id) === String(id)); }
 function imageFor(recipe){
   try{
@@ -812,11 +798,7 @@ function toast(msg){
 const clockSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
 const usersSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>';
 function badgesHtml(recipe){
-  const st = effectiveStatus(recipe);
   let h = '<span class="badge cat">' + esc(CAT_LABEL[recipe.category] || recipe.category || "") + "</span>";
-  h += st === "approvata"
-    ? '<span class="badge ok">✓ Approvata</span>'
-    : '<span class="badge todo">Da approvare</span>';
   if(recipe.pressureMinutes)
     h += '<span class="badge pressure">♨ Pentola a pressione · ' + esc(recipe.pressureMinutes) + " min</span>";
   return h;
@@ -834,7 +816,6 @@ function filteredRecipes(){
   const q = normalize(state.query);
   return RECIPES.filter(r => {
     if(state.category !== "tutte" && r.category !== state.category) return false;
-    if(state.status !== "tutte" && effectiveStatus(r) !== state.status) return false;
     if(!q) return true;
     const hay = normalize(r.title + " " + (r.description || "") + " " +
       (r.tags || []).join(" ") + " " + (r.ingredients || []).map(i => i.name).join(" "));
@@ -892,13 +873,6 @@ $("clear-search").addEventListener("click", () => {
   state.query = ""; $("search").value = "";
   $("clear-search").classList.remove("on"); renderHome(); $("search").focus();
 });
-$("status-seg").querySelectorAll("[data-status]").forEach(btn =>
-  btn.addEventListener("click", () => {
-    state.status = btn.dataset.status;
-    $("status-seg").querySelectorAll("[data-status]").forEach(b =>
-      b.setAttribute("aria-pressed", String(b === btn)));
-    renderHome();
-  }));
 /* ---------- Timer (dettaglio + modalità cucina) ---------- */
 let audioCtx = null;
 function beep(){
@@ -1190,7 +1164,6 @@ function ingredientsHtml(recipe){
   return html;
 }
 function renderDetail(recipe){
-  const st = effectiveStatus(recipe);
   const info = cookedInfo(recipe);
   const lastDate = info.last ? new Date(info.last).toLocaleDateString("it-IT",
     {day:"numeric", month:"long", year:"numeric"}) : null;
@@ -1201,7 +1174,7 @@ function renderDetail(recipe){
       (recipe.tags || []).join(" · ")],
     recipe.pressureMinutes
       ? ["Pentola a pressione", esc(recipe.pressureMinutes) + " min", recipe.pressureNote || ""]
-      : ["Stato", st === "approvata" ? "Approvata ✓" : "Da approvare", ""]
+      : ["Ingredienti", effectiveIngredients(recipe).length + " voci", "checklist qui sotto"]
   ];
   $("view-detail").innerHTML =
     '<div class="detail-hero"><img src="' + imageFor(recipe) + '" alt="">' +
@@ -1258,9 +1231,7 @@ function renderDetail(recipe){
           (info.count ? "Fatta <strong>" + info.count + (info.count === 1 ? " volta" : " volte") + "</strong>" +
             (lastDate ? " · ultima il " + esc(lastDate) : "") : "Non l'hai ancora segnata come fatta.") +
         "</span></div>" +
-      '<div class="btn-row"><button class="btn ghost" id="toggle-status">' +
-        (st === "approvata" ? "Riporta a «da approvare»" : "✓ Approva questa ricetta") +
-      "</button></div></section>";
+      "</section>";
 
   $("detail-back").addEventListener("click", () => { if(pushed.detail) history.back(); else closeDetail(); });
   $("start-cook").addEventListener("click", () => openCook(recipe));
@@ -1327,13 +1298,6 @@ function renderDetail(recipe){
     cooked[recipe.id] = {count:(cur.count || 0) + 1, last:new Date().toISOString()};
     store.set("cooked", cooked);
     toast("🎉 Segnata! Fatta " + cooked[recipe.id].count + (cooked[recipe.id].count === 1 ? " volta" : " volte") + ".");
-    renderDetail(recipe);
-  });
-  $("toggle-status").addEventListener("click", () => {
-    const next = effectiveStatus(recipe) === "approvata" ? "da_approvare" : "approvata";
-    statusOverride[recipe.id] = next;
-    store.set("statusOverride", statusOverride);
-    toast(next === "approvata" ? "✓ Ricetta approvata" : "Ricetta riportata a «da approvare»");
     renderDetail(recipe);
   });
 }

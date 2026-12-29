@@ -1,5 +1,5 @@
 /* 124 ricette esportate da "Il nostro ricettario" (Spazio Muse) il 2026-12-29.
-   Contenuti non modificati. L'utente le ha approvate tutte e 124.
+   Contenuti non modificati.
    Per aggiornare le ricette in futuro basta rigenerare questo file dall'export. */
 window.RECIPES = [
  {

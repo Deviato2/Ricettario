@@ -5,14 +5,13 @@ App Android personale, **offline**, con **124 ricette** italiane e la funzione
 scadenza) e l'app ti propone le ricette che puoi fare, ordinate da quelle
 fattibili subito a quelle a cui manca poco.
 
-Nata dallo Spazio Muse "Il nostro ricettario": le ricette sono le stesse
-(tutte approvate dall'utente), incorporate nell'app, nessun server.
+Nata dallo Spazio Muse "Il nostro ricettario": le ricette sono le stesse,
+incorporate nell'app, nessun server.
 
 ## Funzioni
 
 - **Home con foto** appetitose su ogni card, ricerca per nome o ingrediente
 - **Categorie**: antipasti, primi, secondi, contorni, dolci, piatti unici
-- **Filtro** approvate / da approvare
 - **Scheda ricetta** con foto grande, **dosi scalabili** cambiando il numero
   di persone, checklist ingredienti, **lista della spesa copiabile**
 - **Pizza in teglia** in una sola scheda con selettore di condimento
@@ -25,8 +24,8 @@ Nata dallo Spazio Muse "Il nostro ricettario": le ricette sono le stesse
   **calcolatore staglio**: lato × lato ÷ 2 = grammi di impasto per teglia
   (+50-100 g per farla più alta), con ingredienti proporzionati per teglia
 - **Modalità cucina** passo-passo con timer per i passi che lo prevedono
-- **Note personali**, pulsante **"L'ho fatta!"** e **approvazione** delle
-  ricette, salvati sul telefono
+- **Note personali** e pulsante **"L'ho fatta!"** (registro personale delle
+  volte che hai cucinato una ricetta), salvati sul telefono
 - **Svuota-frigo**: chip ingredienti con suggerimenti, marcatura "in
   scadenza", lista salvata, risultati ordinati per copertura con cosa manca;
   matching in italiano con sinonimi (pollo → cosce/pollo a pezzi, pomodoro →
@@ -40,7 +39,7 @@ Nata dallo Spazio Muse "Il nostro ricettario": le ricette sono le stesse
 3. Installalo (Android potrebbe chiedere di consentire l'installazione da
    questa fonte).
 4. Le versioni successive si installano sopra la precedente: note,
-   approvazioni, conteggi e lista svuota-frigo restano sul telefono.
+   conteggi e lista svuota-frigo restano sul telefono.
 
 Ogni push su `main` compila automaticamente un nuovo APK con GitHub Actions
 e aggiorna la release `apk-latest`.

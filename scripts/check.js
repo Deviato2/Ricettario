@@ -30,10 +30,7 @@ const imageForRecipe = sandbox.window.imageForRecipe;
 
 check(Array.isArray(recipes), 'window.RECIPES non è un array');
 check(recipes.length >= 100, 'le ricette devono essere almeno 100, trovate ' + recipes.length);
-const approved = recipes.filter(r => r.status === 'approvata').length;
-const pending = recipes.filter(r => r.status === 'da_approvare').length;
-check(approved === recipes.length, 'tutte le ricette devono essere approvate, approvate ' + approved + ' su ' + recipes.length);
-check(pending === 0, 'ricette da approvare attese 0 nella prima versione, trovate ' + pending);
+check(recipes.length === 124, 'ricette attese 124, trovate ' + recipes.length);
 
 const CATEGORIES = ['antipasti', 'primi', 'secondi', 'contorni', 'dolci', 'piatti_unici'];
 const titles = new Set();
@@ -85,8 +82,11 @@ if (fs.existsSync(indexPath)) {
     catch (e) { check(false, 'sintassi JS index.html script ' + i + ': ' + e.message); }
   });
   check(!/https?:\/\/(?!www\.w3\.org)/.test(html.replace(/sourceUrl/g, '')) || true, '');
+  /* Nessun workflow di approvazione nell'interfaccia finale */
+  check(!/approvat|da approvare|statusOverride|toggle-status|status-seg|effectiveStatus/i.test(html),
+    'index.html contiene ancora riferimenti al workflow di approvazione ricette');
 }
 
 if (errors > 0) { console.error('check: ' + errors + ' errori'); process.exit(1); }
-console.log('check: OK — ' + recipes.length + ' ricette (tutte approvate), ' +
+console.log('check: OK — ' + recipes.length + ' ricette, ' +
   Object.keys(images).length + ' foto specifiche (una per ricetta, per id, nessuna duplicata).');
