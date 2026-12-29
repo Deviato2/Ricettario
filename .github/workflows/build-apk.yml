@@ -1,0 +1,87 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Scarica il codice
+        uses: actions/checkout@v4
+
+      - name: Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Controlli pre-build (ricette, foto, sintassi)
+        run: node scripts/check.js
+
+      - name: Java 21
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Android SDK (gia presente sul runner, accetto le licenze)
+        run: |
+          echo "ANDROID_HOME=/usr/local/lib/android/sdk" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=/usr/local/lib/android/sdk" >> "$GITHUB_ENV"
+          yes | /usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null || true
+
+      - name: Installa le dipendenze
+        run: npm install --no-audit --no-fund
+
+      - name: Chiave di firma provvisoria (dal file base64 nel repo)
+        run: |
+          base64 -d keystore/ricettario.p12.b64 > keystore/ricettario.p12
+          echo "Chiave di firma provvisoria ricostruita."
+
+      - name: Crea il progetto Android
+        run: npx cap add android
+
+      - name: Personalizza (icona, splash, firma, versione)
+        run: node scripts/patch-android.js
+
+      - name: Copia l'app nel progetto
+        run: npx cap sync android
+
+      - name: Costruisci l'APK
+        working-directory: android
+        env:
+          RICETTARIO_VERSION_CODE: ${{ github.run_number }}
+          RICETTARIO_VERSION_NAME: 1.${{ github.run_number }}
+        run: ./gradlew assembleRelease --no-daemon --stacktrace
+
+      - name: Prepara il file
+        run: cp android/app/build/outputs/apk/release/app-release.apk Ricettario.apk
+
+      - name: Salva l'APK tra i risultati della build
+        uses: actions/upload-artifact@v4
+        with:
+          name: Ricettario
+          path: Ricettario.apk
+
+      - name: Pubblica nelle Releases (tag apk-latest)
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="apk-latest"
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            gh release upload "$TAG" Ricettario.apk --clobber
+            gh release edit "$TAG" --title "Chef in Tasca - APK (build ${{ github.run_number }})"
+          else
+            gh release create "$TAG" Ricettario.apk \
+              --title "Chef in Tasca - APK (build ${{ github.run_number }})" \
+              --notes "APK pronto da installare: scarica Ricettario.apk dal telefono e installalo. Le versioni successive si installano sopra senza perdere note, approvazioni e lista svuota-frigo." \
+              --latest
+          fi
