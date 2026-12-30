@@ -58,6 +58,16 @@ incorporate nell'app, nessun server.
 Ogni push su `main` compila automaticamente un nuovo APK con GitHub Actions
 e aggiorna la release `apk-latest`.
 
+### Aggiornamenti dentro l'app
+
+L'app controlla da sola, all'avvio e con il pulsante **Controlla
+aggiornamenti** in fondo alla home, se nella release `apk-latest` c'è una
+build più nuova di quella installata. Se sì, compare un avviso in home:
+**Aggiorna ora** scarica `Ricettario.apk` e apre l'installer di Android
+(la prima volta Android chiede di consentire a Chef in Tasca di installare
+app: è un permesso da dare una volta sola). Senza connessione il controllo
+resta in silenzio e l'app funziona offline come sempre.
+
 ## Note tecniche
 
 - App **Capacitor** (come Outfit Creator): interfaccia web in `www/`
@@ -69,10 +79,18 @@ e aggiorna la release `apk-latest`.
   personalizzato da `scripts/patch-android.js` (icona, splash, firma,
   versione). `scripts/check.js` verifica prima della build che le ricette
   siano tutte presenti e che ogni scheda abbia una foto.
-- **Firma provvisoria**: la prima versione è firmata con una chiave
-  provvisoria stabile tra le build (`keystore/ricettario.p12.b64`), così gli
-  aggiornamenti si installano sopra senza disinstallare. Quando si decide la
-  chiave definitiva, va spostata nei GitHub Secrets e rimossa dal repository.
+- **Firma**: la chiave di firma è la stessa fin dalla prima versione, così
+  gli aggiornamenti si installano sopra senza disinstallare e senza perdere
+  i dati. Non sta nel repository: in CI il workflow la ricostruisce dai
+  GitHub Secrets `SIGNING_KEYSTORE_B64` e `SIGNING_KEYSTORE_PASSWORD`
+  (la password la legge Gradle dall'ambiente, non viene mai scritta in un
+  file). Per buildare in locale servono `keystore/ricettario.p12` e la
+  variabile d'ambiente `SIGNING_KEYSTORE_PASSWORD`.
+- **Aggiornamenti in-app**: la parte web (`www/index.html`) interroga l'API
+  pubblica GitHub della release `apk-latest`, legge la build dal titolo
+  ("build N") e la confronta con quella installata; il plugin nativo
+  `Update` (generato da `scripts/patch-android.js`) gestisce permesso di
+  installazione, download con DownloadManager e apertura dell'installer.
 - Le foto sono **specifiche per ciascuna ricetta** (una per scheda, 217 in
   tutto, mappate per id ricetta in `www/images-1.js`…`www/images-8.js`
   (con crediti e `imageForRecipe` in `www/images.js`), incorporate in base64

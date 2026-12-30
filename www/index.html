@@ -352,6 +352,43 @@ ul.shop .nm{flex:1;min-width:0}
 .cook-step p{font-size:clamp(20px,5.2vw,26px)}
 .cook-hint{text-align:center;color:var(--muted);font-size:13.5px;font-weight:600;margin:14px 0 0}
 .voice-row{display:flex;justify-content:center;margin-top:12px}
+
+/* ---------- Aggiornamenti app ---------- */
+.update-banner{display:flex;gap:14px;align-items:flex-start;margin:18px 0 4px;padding:18px;
+  background:linear-gradient(135deg,var(--olive-soft),#F7F3E2);border:1.5px solid #D8E2B8;
+  border-radius:var(--radius);box-shadow:var(--shadow-sm);animation:rise .45s ease both;max-width:100%}
+.update-banner[hidden]{display:none}
+.update-ico{flex:none;width:48px;height:48px;border-radius:50%;background:var(--olive);color:#F4F8E6;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px rgba(95,114,51,.35)}
+.update-body{flex:1;min-width:0}
+.update-body h2{font-family:var(--serif);font-size:21px;line-height:1.2;margin:2px 0 4px;overflow-wrap:break-word}
+.update-body p{margin:0;color:var(--muted);font-size:14.5px;overflow-wrap:break-word}
+.update-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.update-actions .btn{min-height:48px;padding:10px 20px;font-size:15px;flex:1 1 auto}
+.update-actions .btn[hidden]{display:none}
+.update-dismiss{flex:none;border:0;background:none;color:var(--muted);width:44px;height:44px;border-radius:50%;
+  font-size:19px;line-height:1;display:flex;align-items:center;justify-content:center}
+.update-dismiss:hover{background:rgba(95,114,51,.12)}
+.update-progress{height:9px;border-radius:99px;background:rgba(95,114,51,.18);margin-top:14px;overflow:hidden}
+.update-progress[hidden]{display:none}
+.update-progress i{display:block;height:100%;width:0;border-radius:99px;background:var(--olive);transition:width .35s ease}
+.update-box{margin:34px 0 6px;padding:20px;background:var(--card);border:1px solid #F6E9D8;
+  border-radius:var(--radius);box-shadow:var(--shadow-sm);text-align:center}
+.update-box h2{font-family:var(--serif);font-size:21px;margin:0 0 4px}
+.update-box p{margin:0 auto 14px;color:var(--muted);font-size:14.5px;max-width:440px}
+.update-box .btn{min-height:50px;padding:11px 24px;font-size:15.5px}
+.update-modal{position:fixed;inset:0;z-index:140;background:rgba(46,33,24,.52);display:none;
+  align-items:flex-end;justify-content:center;padding:16px}
+.update-modal.on{display:flex}
+.update-sheet{background:var(--bg);border-radius:24px;box-shadow:var(--shadow);width:100%;max-width:480px;
+  max-height:calc(100dvh - 32px);overflow:auto;padding:24px 22px calc(22px + env(safe-area-inset-bottom));
+  animation:rise .35s ease both}
+.update-sheet h2{font-family:var(--serif);font-size:24px;line-height:1.2;margin:0 0 10px}
+.update-sheet p{margin:0 0 12px;color:var(--muted);font-size:15.5px}
+.update-sheet ol{margin:0 0 6px;padding-left:22px;color:var(--ink);font-size:15.5px}
+.update-sheet ol li{margin:7px 0}
+.update-sheet .btn-row{margin-top:18px}
+@media(max-width:420px){.update-banner{padding:16px 14px;gap:11px}.update-ico{width:42px;height:42px}}
 </style>
 </head>
 <body>
@@ -365,6 +402,22 @@ ul.shop .nm{flex:1;min-width:0}
       <p class="sub">Le ricette che ci piacciono davvero, con dosi che si scalano, timer e modalità cucina. Funziona anche senza connessione.</p>
       <div class="rule" aria-hidden="true"><span>✦</span></div>
     </header>
+
+    <section class="update-banner" id="update-banner" hidden aria-live="polite">
+      <div class="update-ico" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg>
+      </div>
+      <div class="update-body">
+        <h2 id="update-title">Aggiornamento disponibile</h2>
+        <p id="update-text"></p>
+        <div class="update-progress" id="update-progress" hidden><i id="update-progress-bar"></i></div>
+        <div class="update-actions">
+          <button class="btn olive" id="update-now">Aggiorna ora</button>
+          <button class="btn ghost" id="update-later">Più tardi</button>
+        </div>
+      </div>
+      <button class="update-dismiss" id="update-dismiss" aria-label="Nascondi avviso aggiornamento">×</button>
+    </section>
 
     <div class="searchbar">
       <div class="searchbox">
@@ -396,6 +449,12 @@ ul.shop .nm{flex:1;min-width:0}
       <p class="big">Nessuna ricetta trovata</p>
       <p>Prova con un altro nome o ingrediente, oppure togli qualche filtro.</p>
     </div>
+
+    <section class="update-box" aria-label="Aggiornamenti dell'app">
+      <h2>Aggiornamenti</h2>
+      <p id="update-version">Controllo la versione installata…</p>
+      <button class="btn ghost" id="update-check">↻ Controlla aggiornamenti</button>
+    </section>
   </main>
 
   <!-- ============ SVUOTA-FRIGO ============ -->
@@ -524,6 +583,24 @@ ul.shop .nm{flex:1;min-width:0}
     </button>
   </div>
 </nav>
+
+<div class="update-modal" id="update-perm-modal" role="dialog" aria-modal="true" aria-labelledby="update-perm-title">
+  <div class="update-sheet">
+    <h2 id="update-perm-title">Un permesso da Android</h2>
+    <p>Per installare l'aggiornamento, Android deve permettere a Chef in Tasca di installare app.
+       È una cosa da fare una volta sola, e serve solo per i suoi aggiornamenti.</p>
+    <ol>
+      <li>Tocca <b>Apri le impostazioni</b> qui sotto.</li>
+      <li>Attiva <b>Consenti da questa sorgente</b> (o «Installa app sconosciute»).</li>
+      <li>Torna in Chef in Tasca e tocca di nuovo <b>Aggiorna ora</b>.</li>
+    </ol>
+    <p>I tuoi dati (note, menù, svuota-frigo) restano al loro posto: l'aggiornamento si installa sopra.</p>
+    <div class="btn-row">
+      <button class="btn primary" id="update-perm-open">Apri le impostazioni</button>
+      <button class="btn ghost" id="update-perm-close">Non ora</button>
+    </div>
+  </div>
+</div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -2219,6 +2296,184 @@ $("fridge-clear").addEventListener("click", () => {
   fridge = []; state.showAllFar = false; saveFridge(); renderFridge();
   toast("Frigo svuotato");
 });
+
+/* ---------- Aggiornamenti in-app ----------
+   All'avvio (in silenzio) e dal pulsante in fondo alla home interroga la
+   release pubblica apk-latest su GitHub, confronta la build con quella
+   installata e, se c'e' di meglio, mostra il banner. Il tap scarica
+   Ricettario.apk e apre l'installer Android (plugin nativo "Update",
+   generato da scripts/patch-android.js). Offline o errore: nessun blocco,
+   al massimo un toast se il controllo era manuale. */
+const UPDATE_API = "https://api.github.com/repos/Deviato2/Ricettario/releases/tags/apk-latest";
+const updateState = {installedBuild:null, installedVersion:null, latest:null,
+                     checking:false, downloading:false};
+function capPlugin(name){
+  try{ return (root.Capacitor && root.Capacitor.Plugins && root.Capacitor.Plugins[name]) || null; }
+  catch(e){ return null; }
+}
+function renderVersionLabel(){
+  const el = $("update-version"); if(!el) return;
+  el.textContent = updateState.installedBuild != null
+    ? "Hai la build " + updateState.installedBuild +
+      (updateState.installedVersion ? " (versione " + updateState.installedVersion + ")" : "") +
+      ". Gli aggiornamenti si installano sopra, senza perdere note, menù e svuota-frigo."
+    : "Gli aggiornamenti automatici funzionano nell'app Android installata.";
+}
+async function loadInstalledVersion(){
+  const app = capPlugin("App");
+  if(app && app.getInfo){
+    try{
+      const info = await app.getInfo();
+      updateState.installedVersion = info.version || null;
+      const b = parseInt(info.build, 10);
+      updateState.installedBuild = isNaN(b) ? null : b;
+    }catch(e){}
+  }
+  renderVersionLabel();
+}
+function parseReleaseBuild(rel){
+  const m = /build\s*(\d+)/i.exec((rel && rel.name) || "") ||
+            /build[:\s]*(\d+)/i.exec((rel && rel.body) || "");
+  return m ? parseInt(m[1], 10) : null;
+}
+function showUpdateBanner(){
+  const latest = updateState.latest; if(!latest) return;
+  const mb = latest.size ? " (" + (latest.size / 1048576).toFixed(1).replace(".", ",") + " MB)" : "";
+  $("update-title").textContent = "Aggiornamento disponibile";
+  $("update-text").textContent = "È pronta la build " + latest.build + mb +
+    (updateState.installedBuild != null ? ", hai la " + updateState.installedBuild : "") +
+    ". Tocca Aggiorna ora: scarica e apre l'installer di Android. I tuoi dati restano.";
+  $("update-progress").hidden = true;
+  const now = $("update-now");
+  now.disabled = false; now.textContent = "Aggiorna ora";
+  $("update-later").hidden = false;
+  $("update-banner").hidden = false;
+}
+function hideUpdateBanner(){ $("update-banner").hidden = true; }
+async function checkForUpdate(manual){
+  if(updateState.checking || updateState.downloading) return;
+  updateState.checking = true;
+  const btn = $("update-check");
+  if(manual && btn){ btn.disabled = true; btn.textContent = "Controllo in corso…"; }
+  try{
+    if(updateState.installedBuild == null) await loadInstalledVersion();
+    const ctrl = ("AbortController" in root) ? new AbortController() : null;
+    const timer = ctrl ? setTimeout(() => ctrl.abort(), 9000) : null;
+    const res = await fetch(UPDATE_API, {
+      headers:{Accept:"application/vnd.github+json"},
+      signal: ctrl ? ctrl.signal : undefined, cache:"no-store"});
+    if(timer) clearTimeout(timer);
+    if(!res.ok) throw new Error("http " + res.status);
+    const rel = await res.json();
+    const build = parseReleaseBuild(rel);
+    const asset = (rel.assets || []).find(a => a.name === "Ricettario.apk");
+    if(build == null || !asset || !asset.browser_download_url)
+      throw new Error("release incompleta");
+    updateState.latest = {build:build, url:asset.browser_download_url, size:asset.size || 0};
+    const installed = updateState.installedBuild;
+    if(installed != null && build > installed){
+      if(manual || store.get("updateDismissedBuild", 0) !== build) showUpdateBanner();
+      if(manual) toast("Aggiornamento disponibile: build " + build);
+    }else{
+      hideUpdateBanner();
+      if(manual) toast(installed == null
+        ? "Ultima build disponibile: " + build
+        : "Sei già alla versione più recente ✓");
+    }
+  }catch(e){
+    if(manual) toast("Controllo non riuscito: verifica la connessione e riprova");
+  }finally{
+    updateState.checking = false;
+    if(btn){ btn.disabled = false; btn.textContent = "↻ Controlla aggiornamenti"; }
+  }
+}
+function setUpdateProgress(percent, text){
+  const bar = $("update-progress"), fill = $("update-progress-bar");
+  bar.hidden = false;
+  fill.style.width = Math.max(0, Math.min(100, percent || 0)) + "%";
+  if(text) $("update-text").textContent = text;
+}
+function updateFailed(msg){
+  updateState.downloading = false;
+  $("update-progress").hidden = true;
+  $("update-text").textContent = msg || "Download non riuscito. Controlla la connessione e riprova.";
+  const now = $("update-now");
+  now.disabled = false; now.textContent = "Riprova";
+  $("update-later").hidden = false;
+}
+async function startUpdate(){
+  if(updateState.downloading) return;
+  if(!updateState.latest){
+    await checkForUpdate(true);
+    if(!updateState.latest) return;
+  }
+  const upd = capPlugin("Update");
+  if(!upd || !upd.downloadAndInstall){
+    root.open(updateState.latest.url, "_blank");
+    toast("Download avviato nel browser: apri il file scaricato per installare");
+    return;
+  }
+  try{
+    const perm = await upd.canInstall();
+    if(perm && perm.allowed === false){
+      $("update-perm-modal").classList.add("on");
+      return;
+    }
+  }catch(e){}
+  updateState.downloading = true;
+  const now = $("update-now");
+  now.disabled = true; now.textContent = "Download in corso…";
+  $("update-later").hidden = true;
+  setUpdateProgress(0, "Scarico la build " + updateState.latest.build + "…");
+  try{
+    await upd.downloadAndInstall({url:updateState.latest.url, size:updateState.latest.size || 0});
+  }catch(e){
+    updateFailed("Download non riuscito. Controlla la connessione e riprova.");
+  }
+}
+(function initUpdate(){
+  const upd = capPlugin("Update");
+  if(upd && upd.addListener){
+    try{
+      upd.addListener("downloadProgress", ev => {
+        if(!updateState.downloading) return;
+        const pct = ev && typeof ev.percent === "number" ? ev.percent : 0;
+        setUpdateProgress(pct, "Scarico l'aggiornamento… " + Math.round(pct) + "%");
+      });
+      upd.addListener("downloadState", ev => {
+        if(!ev) return;
+        if(ev.state === "installing"){
+          updateState.downloading = false;
+          setUpdateProgress(100, "Download finito: si apre l'installer di Android. Tocca Installa per completare; i tuoi dati restano.");
+          const now = $("update-now");
+          now.disabled = false; now.textContent = "Riapri l'installer";
+          $("update-later").hidden = false;
+        }else if(ev.state === "error"){
+          updateFailed(ev.message || undefined);
+        }
+      });
+    }catch(e){}
+  }
+  $("update-now").addEventListener("click", startUpdate);
+  const dismiss = () => {
+    if(updateState.latest) store.set("updateDismissedBuild", updateState.latest.build);
+    hideUpdateBanner();
+  };
+  $("update-later").addEventListener("click", dismiss);
+  $("update-dismiss").addEventListener("click", dismiss);
+  $("update-check").addEventListener("click", () => checkForUpdate(true));
+  $("update-perm-close").addEventListener("click", () =>
+    $("update-perm-modal").classList.remove("on"));
+  $("update-perm-open").addEventListener("click", async () => {
+    $("update-perm-modal").classList.remove("on");
+    const u = capPlugin("Update");
+    try{ if(u && u.openInstallSettings) await u.openInstallSettings(); }catch(e){}
+    toast("Attiva il permesso, poi torna qui e tocca Aggiorna ora");
+  });
+  loadInstalledVersion();
+  setTimeout(() => checkForUpdate(false), 1600);
+  root.ChefUpdate = {check:() => checkForUpdate(true), state:updateState, show:showUpdateBanner};
+})();
 
 /* ---------- Tasto indietro (browser + Android/Capacitor) ---------- */
 window.addEventListener("popstate", () => {

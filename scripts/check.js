@@ -139,6 +139,34 @@ if (fs.existsSync(indexPath)) {
     check(search(q).length > 0, 'ricerca "' + q + '": nessun risultato');
 }
 
+/* Aggiornamenti in-app e firma dai Secrets: se qualcuno rompe questi
+   collegamenti, meglio saperlo qui che sul telefono. */
+{
+  const index = fs.readFileSync(path.join(WWW, 'index.html'), 'utf8');
+  for (const id of ['update-banner', 'update-now', 'update-later', 'update-check',
+                    'update-version', 'update-perm-modal'])
+    check(index.includes('id="' + id + '"'), 'index.html: manca #' + id + ' (aggiornamenti)');
+  check(index.includes('api.github.com/repos/Deviato2/Ricettario/releases/tags/apk-latest'),
+    'index.html: URL API aggiornamenti mancante o cambiato');
+  check(index.includes('Ricettario.apk'), 'index.html: asset Ricettario.apk non cercato');
+
+  const patch = fs.readFileSync(path.join(ROOT, 'scripts', 'patch-android.js'), 'utf8');
+  check(patch.includes('class UpdatePlugin'), 'patch-android: plugin Update mancante');
+  check(patch.includes('REQUEST_INSTALL_PACKAGES'), 'patch-android: permesso installazione mancante');
+  check(patch.includes('System.getenv') && patch.includes('SIGNING_KEYSTORE_PASSWORD'),
+    'patch-android: password firma non letta dall ambiente');
+  check(!/KS_PASSWORD\s*=/.test(patch), 'patch-android: password di firma scritta nel codice!');
+
+  const workflow = fs.readFileSync(
+    path.join(ROOT, '.github', 'workflows', 'build-apk.yml'), 'utf8');
+  check(workflow.includes('secrets.SIGNING_KEYSTORE_B64'),
+    'workflow: Secret SIGNING_KEYSTORE_B64 non usato');
+  check(workflow.includes('secrets.SIGNING_KEYSTORE_PASSWORD'),
+    'workflow: Secret SIGNING_KEYSTORE_PASSWORD non usato');
+  check(!workflow.includes('ricettario.p12.b64'),
+    'workflow: la chiave viene ancora letta dal file nel repo!');
+}
+
 if (errors > 0) { console.error('check: ' + errors + ' errori'); process.exit(1); }
 console.log('check: OK — ' + recipes.length + ' ricette, ' +
   Object.keys(images).length + ' foto specifiche (una per ricetta, per id, nessuna duplicata).');

@@ -1,19 +1,20 @@
 /* Personalizza il progetto Android generato da "npx cap add android":
-   icona, splash, nome app, firma e versione.
+   icona, splash, nome app, firma, versione e plugin aggiornamenti in-app.
    Ogni passo controlla che il testo da modificare esista: se Capacitor cambia
    qualcosa, la build si ferma con un messaggio chiaro invece di produrre un APK sbagliato.
 
-   FIRMA PROVVISORIA (prima versione): la chiave in keystore/ricettario.p12.b64
-   e' stabile tra una build e l'altra, cosi' gli aggiornamenti si installano
-   sopra la versione precedente senza perdere i dati. Quando si decide la
-   chiave definitiva, va messa nei GitHub Secrets e questa rimossa dal repo. */
+   FIRMA: la chiave NON sta nel repo. In CI il workflow la ricostruisce dai
+   GitHub Secrets (SIGNING_KEYSTORE_B64) in keystore/ricettario.p12 e passa la
+   password via variabile d'ambiente SIGNING_KEYSTORE_PASSWORD (letta da Gradle,
+   mai scritta in un file). E' la stessa chiave di sempre: gli aggiornamenti si
+   installano sopra senza perdere i dati. In locale servono le stesse due cose:
+   keystore/ricettario.p12 presente e SIGNING_KEYSTORE_PASSWORD impostata. */
 const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const A = path.join(ROOT, 'android');
 const RES = path.join(A, 'app', 'src', 'main', 'res');
-const KS_PASSWORD = process.env.RICETTARIO_KEYSTORE_PASSWORD || '***REMOVED***';
 
 function fail(msg) { console.error('ERRORE patch-android: ' + msg); process.exit(1); }
 function must(cond, msg) { if (!cond) fail(msg); }
@@ -4730,9 +4731,9 @@ if (!g.includes('signingConfigs')) {
     '        release {\n' +
     '            storeFile file("${rootDir}/../keystore/ricettario.p12")\n' +
     '            storeType "pkcs12"\n' +
-    '            storePassword "' + KS_PASSWORD + '"\n' +
+    '            storePassword System.getenv(\"SIGNING_KEYSTORE_PASSWORD\")\n' +
     '            keyAlias "ricettario"\n' +
-    '            keyPassword "' + KS_PASSWORD + '"\n' +
+    '            keyPassword System.getenv(\"SIGNING_KEYSTORE_PASSWORD\")\n' +
     '        }\n' +
     '    }\n' +
     '    lint {\n' +
@@ -4743,5 +4744,251 @@ if (!g.includes('signingConfigs')) {
   g = g.replace('minifyEnabled false', 'signingConfig signingConfigs.release\n            minifyEnabled false');
   fs.writeFileSync(gpath, g);
 }
+
+/* 4. Aggiornamenti in-app: plugin nativo "Update" + permesso installazione.
+   Scarica Ricettario.apk con DownloadManager nella cartella esterna dell'app
+   e apre l'installer Android via FileProvider (gia' nel template Capacitor).
+   La parte web (banner, confronto build) sta in www/index.html. */
+const JAVA_DIR = path.join(A, 'app', 'src', 'main', 'java', 'com', 'deviato2', 'ricettario');
+must(fs.existsSync(JAVA_DIR), 'cartella Java com.deviato2.ricettario non trovata');
+
+const mainPath = path.join(JAVA_DIR, 'MainActivity.java');
+must(fs.existsSync(mainPath), 'MainActivity.java non trovata');
+let main = fs.readFileSync(mainPath, 'utf8');
+if (!main.includes('UpdatePlugin')) {
+  const replaced = main.replace(
+    /public class MainActivity extends BridgeActivity\s*\{\s*\}/,
+    'public class MainActivity extends BridgeActivity {\n' +
+    '    @Override\n' +
+    '    public void onCreate(android.os.Bundle savedInstanceState) {\n' +
+    '        registerPlugin(UpdatePlugin.class);\n' +
+    '        super.onCreate(savedInstanceState);\n' +
+    '    }\n' +
+    '}');
+  must(replaced !== main, 'MainActivity.java: forma inattesa, plugin Update non registrato');
+  fs.writeFileSync(mainPath, replaced);
+}
+
+const UPDATE_PLUGIN_JAVA = `package com.deviato2.ricettario;
+
+import android.app.DownloadManager;
+import android.content.BroadcastReceiver;
+import android.content.Context;
+import android.content.Intent;
+import android.content.IntentFilter;
+import android.database.Cursor;
+import android.net.Uri;
+import android.os.Build;
+import android.os.Handler;
+import android.os.Looper;
+import android.provider.Settings;
+
+import androidx.core.content.ContextCompat;
+import androidx.core.content.FileProvider;
+
+import com.getcapacitor.JSObject;
+import com.getcapacitor.Plugin;
+import com.getcapacitor.PluginCall;
+import com.getcapacitor.PluginMethod;
+import com.getcapacitor.annotation.CapacitorPlugin;
+
+import java.io.File;
+
+/* Aggiornamenti in-app: permesso installazione, download APK, installer. */
+@CapacitorPlugin(name = "Update")
+public class UpdatePlugin extends Plugin {
+
+    private long downloadId = -1;
+    private BroadcastReceiver receiver;
+    private final Handler handler = new Handler(Looper.getMainLooper());
+    private Runnable progressTask;
+
+    @PluginMethod
+    public void canInstall(PluginCall call) {
+        boolean allowed = true;
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            allowed = getContext().getPackageManager().canRequestPackageInstalls();
+        }
+        JSObject ret = new JSObject();
+        ret.put("allowed", allowed);
+        call.resolve(ret);
+    }
+
+    @PluginMethod
+    public void openInstallSettings(PluginCall call) {
+        Context ctx = getContext();
+        try {
+            Intent intent;
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                intent = new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
+                        Uri.parse("package:" + ctx.getPackageName()));
+            } else {
+                intent = new Intent(Settings.ACTION_SECURITY_SETTINGS);
+            }
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            ctx.startActivity(intent);
+            call.resolve();
+        } catch (Exception e) {
+            call.reject("Impostazioni non apribili");
+        }
+    }
+
+    private File apkFile() {
+        File dir = getContext().getExternalFilesDir(null);
+        if (dir == null) dir = getContext().getFilesDir();
+        return new File(dir, "Ricettario.apk");
+    }
+
+    private void emitState(String state, String message) {
+        JSObject data = new JSObject();
+        data.put("state", state);
+        if (message != null) data.put("message", message);
+        notifyListeners("downloadState", data);
+    }
+
+    private void launchInstaller() {
+        Context ctx = getContext();
+        File apk = apkFile();
+        if (!apk.exists() || apk.length() == 0) {
+            emitState("error", "File scaricato non trovato. Riprova.");
+            return;
+        }
+        try {
+            Uri uri = FileProvider.getUriForFile(ctx, ctx.getPackageName() + ".fileprovider", apk);
+            Intent intent = new Intent(Intent.ACTION_VIEW);
+            intent.setDataAndType(uri, "application/vnd.android.package-archive");
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_GRANT_READ_URI_PERMISSION);
+            ctx.startActivity(intent);
+            emitState("installing", null);
+        } catch (Exception e) {
+            emitState("error", "Installer non apribile. Riprova.");
+        }
+    }
+
+    private void stopWatching() {
+        if (progressTask != null) {
+            handler.removeCallbacks(progressTask);
+            progressTask = null;
+        }
+        if (receiver != null) {
+            try { getContext().unregisterReceiver(receiver); } catch (Exception ignored) {}
+            receiver = null;
+        }
+    }
+
+    @PluginMethod
+    public void downloadAndInstall(PluginCall call) {
+        final Context ctx = getContext();
+        String url = call.getString("url");
+        long expectedSize = call.getData().optLong("size", 0L);
+        if (url == null || !url.startsWith("https://")) {
+            call.reject("URL di download non valido");
+            return;
+        }
+        File apk = apkFile();
+        /* Gia' scaricato per intero (es. installer chiuso per sbaglio): riusa. */
+        if (expectedSize > 0 && apk.exists() && apk.length() == expectedSize) {
+            launchInstaller();
+            call.resolve();
+            return;
+        }
+        if (apk.exists() && !apk.delete()) {
+            call.reject("Impossibile preparare il download");
+            return;
+        }
+        stopWatching();
+        final DownloadManager dm = (DownloadManager) ctx.getSystemService(Context.DOWNLOAD_SERVICE);
+        if (dm == null) {
+            call.reject("Servizio di download non disponibile");
+            return;
+        }
+        DownloadManager.Request request = new DownloadManager.Request(Uri.parse(url));
+        request.setTitle("Chef in Tasca - aggiornamento");
+        request.setDescription("Download della nuova versione");
+        request.setMimeType("application/vnd.android.package-archive");
+        request.setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE);
+        request.setDestinationInExternalFilesDir(ctx, null, "Ricettario.apk");
+        try {
+            downloadId = dm.enqueue(request);
+        } catch (Exception e) {
+            call.reject("Download non avviabile");
+            return;
+        }
+
+        receiver = new BroadcastReceiver() {
+            @Override
+            public void onReceive(Context context, Intent intent) {
+                long id = intent.getLongExtra(DownloadManager.EXTRA_DOWNLOAD_ID, -1);
+                if (id != downloadId) return;
+                stopWatching();
+                int status = -1;
+                Cursor c = dm.query(new DownloadManager.Query().setFilterById(downloadId));
+                if (c != null) {
+                    if (c.moveToFirst()) {
+                        status = c.getInt(c.getColumnIndexOrThrow(DownloadManager.COLUMN_STATUS));
+                    }
+                    c.close();
+                }
+                if (status == DownloadManager.STATUS_SUCCESSFUL) {
+                    launchInstaller();
+                } else {
+                    emitState("error", "Download non riuscito. Controlla la connessione e riprova.");
+                }
+            }
+        };
+        ContextCompat.registerReceiver(ctx, receiver,
+                new IntentFilter(DownloadManager.ACTION_DOWNLOAD_COMPLETE),
+                ContextCompat.RECEIVER_EXPORTED);
+
+        progressTask = new Runnable() {
+            @Override
+            public void run() {
+                Cursor c = dm.query(new DownloadManager.Query().setFilterById(downloadId));
+                if (c != null) {
+                    if (c.moveToFirst()) {
+                        long done = c.getLong(c.getColumnIndexOrThrow(
+                                DownloadManager.COLUMN_BYTES_DOWNLOADED_SO_FAR));
+                        long total = c.getLong(c.getColumnIndexOrThrow(
+                                DownloadManager.COLUMN_TOTAL_SIZE_BYTES));
+                        if (total > 0) {
+                            JSObject data = new JSObject();
+                            data.put("percent", (done * 100.0) / total);
+                            notifyListeners("downloadProgress", data);
+                        }
+                    }
+                    c.close();
+                }
+                handler.postDelayed(this, 500);
+            }
+        };
+        handler.post(progressTask);
+        call.resolve();
+    }
+}
+`;
+fs.writeFileSync(path.join(JAVA_DIR, 'UpdatePlugin.java'), UPDATE_PLUGIN_JAVA);
+
+/* Permesso per installare l'APK scaricato (Android chiede conferma all'utente) */
+const manifestPath = path.join(A, 'app', 'src', 'main', 'AndroidManifest.xml');
+must(fs.existsSync(manifestPath), 'AndroidManifest.xml non trovato');
+let manifest = fs.readFileSync(manifestPath, 'utf8');
+if (!manifest.includes('REQUEST_INSTALL_PACKAGES')) {
+  must(manifest.includes('</manifest>'), 'AndroidManifest.xml: chiusura non trovata');
+  manifest = manifest.replace('</manifest>',
+    '    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />\n</manifest>');
+  fs.writeFileSync(manifestPath, manifest);
+}
+
+/* FileProvider: l'APK scaricato sta nella cartella esterna dell'app */
+const filePathsPath = path.join(RES, 'xml', 'file_paths.xml');
+must(fs.existsSync(filePathsPath), 'res/xml/file_paths.xml non trovato');
+let filePaths = fs.readFileSync(filePathsPath, 'utf8');
+if (!filePaths.includes('external-files-path')) {
+  must(filePaths.includes('</paths>'), 'file_paths.xml: chiusura non trovata');
+  filePaths = filePaths.replace('</paths>',
+    '    <external-files-path name="updates" path="." />\n</paths>');
+  fs.writeFileSync(filePathsPath, filePaths);
+}
+console.log('patch-android: plugin aggiornamenti registrato');
 
 console.log('patch-android: OK');
