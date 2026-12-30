@@ -23,6 +23,14 @@ jobs:
       - name: Scarica il codice
         uses: actions/checkout@v4
 
+      # Offset +100: il repository e' stato ricreato pulito e run_number
+      # riparte da 1, ma build e versionCode Android devono restare sopra
+      # la build 11 gia' installata (aggiornamento in-app e installazione
+      # sopra). BUILD_NUMBER = run_number + 100 e' usato ovunque: titolo
+      # release ("build N", letto dall'app), versionCode e versionName.
+      - name: Numero build (offset +100)
+        run: echo "BUILD_NUMBER=$(( ${{ github.run_number }} + 100 ))" >> "$GITHUB_ENV"
+
       - name: Node
         uses: actions/setup-node@v4
         with:
@@ -84,10 +92,8 @@ jobs:
       - name: Costruisci l'APK
         working-directory: android
         env:
-          RICETTARIO_VERSION_CODE: ${{ github.run_number }}
-          RICETTARIO_VERSION_NAME: 1.${{ github.run_number }}
           SIGNING_KEYSTORE_PASSWORD: ${{ secrets.SIGNING_KEYSTORE_PASSWORD }}
-        run: ./gradlew assembleRelease --no-daemon --stacktrace
+        run: RICETTARIO_VERSION_CODE="$BUILD_NUMBER" RICETTARIO_VERSION_NAME="1.$BUILD_NUMBER" ./gradlew assembleRelease --no-daemon --stacktrace
 
       - name: Prepara il file
         run: cp android/app/build/outputs/apk/release/app-release.apk Ricettario.apk
@@ -114,8 +120,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG="apk-latest"
-          TITLE="Chef in Tasca - APK (build ${{ github.run_number }})"
-          NOTES="build: ${{ github.run_number }}
+          TITLE="Chef in Tasca - APK (build $BUILD_NUMBER)"
+          NOTES="build: $BUILD_NUMBER
 
           APK pronto da installare: scarica Ricettario.apk dal telefono e installalo. Le versioni successive si installano sopra senza perdere note, menu e lista svuota-frigo. Dalla build con gli aggiornamenti in-app, le nuove versioni arrivano con un avviso dentro l'app."
           if gh release view "$TAG" > /dev/null 2>&1; then
