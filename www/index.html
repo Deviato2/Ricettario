@@ -993,7 +993,8 @@ RECIPES.forEach(r => {
   if(String(r.id) !== "118") return;
   r.title = "Pizza in teglia";
   r.baseServings = 1;
-  r.description = "La tua pizza in teglia, impasto no-knead senza olio: 500 g di farina forte, 375 ml di acqua, 10 g di sale, 3 g di lievito secco (oppure 7 g di lievito di birra fresco) — circa 888 g di impasto per 1 teglia grande. Scegli il condimento qui sotto; l'olio serve solo per ungere la teglia, non va nell'impasto.";
+  r.description = "La tua pizza in teglia, impasto no-knead senza olio: 500 g di farina forte, 375 ml di acqua, 10 g di sale, 3 g di lievito secco (oppure 7 g di lievito di birra fresco) — circa 888 g di impasto per 1 teglia grande. Scegli il condimento qui sotto; l'olio serve solo per ungere la teglia, non va nell'impasto. Condimento in due tempi: prima la base nella parte bassa del forno, mozzarella e condimenti delicati solo negli ultimi 5 minuti nella parte alta.";
+  r.notes = "Sgocciola il fiordilatte almeno un'ora prima, anche in frigo su carta assorbente: niente pizza annacquata. La mozzarella va messa solo negli ultimi 5 minuti, con la teglia nella parte alta del forno: se la metti subito con il sugo, nella lunga cottura del forno di casa si rovina.";
   r.ingredients = [
     {group:"Per l'impasto (1 teglia grande, circa 888 g)", name:"Farina forte", note:"", qty:500, unit:"g"},
     {group:"Per l'impasto (1 teglia grande, circa 888 g)", name:"Acqua a temperatura ambiente", note:"idratazione 75%", qty:375, unit:"ml"},
@@ -1006,8 +1007,9 @@ RECIPES.forEach(r => {
     {title:"Riposi e pieghe", text:"Copri e lascia riposare 15-20 minuti, poi fai un giro di pieghe tirando l'impasto dai bordi verso il centro con la mano bagnata. Ripeti riposo e pieghe per 2-3 volte in tutto: a ogni giro l'impasto diventa più liscio e teso.", timerMinutes:20},
     {title:"Fermentazione", text:"Lascia fermentare a temperatura ambiente fino al raddoppio, circa 2-3 ore. Poi metti in frigo per 8-12 ore (8, 10 o 12: quando ti torna comodo).", timerMinutes:null},
     {title:"Staglio e appretto", text:"Staglia secondo la teglia: grammi di impasto = lato × lato ÷ 2 (30×40 = 600 g, 40×40 = 800 g), più 50-100 g se la vuoi più alta. Forma il paniello e lascialo fermentare 2-3 ore a temperatura ambiente; gli ultimi 30 minuti mettilo in frigo: si stende meglio.", timerMinutes:null},
-    {title:"Stesura e condimento", text:"Ungi bene la teglia con olio (l'olio va solo qui, non nell'impasto). Stendi il paniello in teglia con le mani, dal centro verso gli angoli, senza schiacciare troppo i bordi, e condisci con la variante scelta.", timerMinutes:null},
-    {title:"Forno al massimo", text:"Cuoci in forno al massimo della temperatura finché il fondo è croccante e dorato e il formaggio fonde. Riposo di qualche minuto e taglio a quadrotti.", timerMinutes:null}
+    {title:"Stesura in teglia", text:"Ungi bene la teglia con olio (l'olio va solo qui, non nell'impasto). Stendi il paniello in teglia con le mani, dal centro verso gli angoli, senza schiacciare troppo i bordi.", timerMinutes:null},
+    {title:"Primo tempo — parte bassa (5-7 minuti)", text:"Forno al massimo, teglia nella parte bassa per circa 5-7 minuti con la sola base del condimento scelto: niente mozzarella adesso.", timerMinutes:6},
+    {title:"Secondo tempo — ultimi 5 minuti in alto", text:"Aggiungi mozzarella e condimenti delicati e rimetti la teglia nella parte alta del forno per gli ultimi circa 5 minuti. Riposo di qualche minuto e taglio a quadrotti.", timerMinutes:5}
   ];
 });
 let returnTab = "home";
@@ -1309,65 +1311,326 @@ function closeDetail(){
 }
 
 /* ---------- Pizza: una ricetta, tanti condimenti ---------- */
+/* PIZZA-BAKING-START: varianti + step di cottura in due tempi.
+   Blocco puro (niente DOM): scripts/check.js lo estrae e lo testa. */
 const PIZZA_VARIANTS = [
-  {name:"Margherita", ingredients:[
+  {name:"Margherita",
+    baking:{first:"Metti solo il sugo, distribuito fino ai bordi: niente mozzarella adesso, in una cottura lunga nel forno di casa si rovinerebbe.",
+      second:"aggiungi la mozzarella (fiordilatte a cubetti, ben sgocciolato) in modo uniforme.",
+      finish:"completa con basilico fresco e un filo d'olio a crudo"}, ingredients:[
     {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:300, unit:"g"},
     {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:300, unit:"g"},
     {name:"Basilico fresco", note:"", qty:null, unit:"q.b."},
     {name:"Olio extravergine d'oliva", note:"a crudo", qty:20, unit:"g"}]},
-  {name:"Marinara", ingredients:[
+  {name:"Marinara",
+    baking:{first:"Metti il sugo, l'aglio a fettine sottili e una spolverata di origano. Nessun formaggio in questa variante.",
+      second:"non aggiungere formaggio: controlla che il fondo sia croccante e dorato.",
+      finish:"completa con un filo d'olio a crudo",
+      secondDone:"finché il sugo si è asciugato bene e i bordi sono dorati"}, ingredients:[
     {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:350, unit:"g"},
     {name:"Aglio", note:"a fettine sottili", qty:2, unit:"spicchi"},
     {name:"Origano secco", note:"", qty:null, unit:"q.b."},
     {name:"Olio extravergine d'oliva", note:"a crudo", qty:20, unit:"g"}]},
-  {name:"Napoli", ingredients:[
+  {name:"Napoli",
+    baking:{first:"Metti solo il sugo: niente mozzarella, acciughe, capperi e olive adesso, vanno aggiunti alla fine.",
+      second:"aggiungi la mozzarella (fiordilatte a cubetti, ben sgocciolato), le acciughe, i capperi sciacquati, le olive nere e una spolverata di origano."}, ingredients:[
     {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:300, unit:"g"},
     {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:200, unit:"g"},
     {name:"Acciughe sott'olio", note:"filetti", qty:8, unit:""},
     {name:"Capperi", note:"sciacquati", qty:20, unit:"g"},
     {name:"Olive nere", note:"denocciolate", qty:50, unit:"g"},
     {name:"Origano secco", note:"", qty:null, unit:"q.b."}]},
-  {name:"Tonno e cipolla", ingredients:[
+  {name:"Tonno e cipolla",
+    baking:{first:"Metti il sugo e la cipolla rossa affettata fine, così cuoce e si ammorbidisce. Niente mozzarella e tonno adesso.",
+      second:"aggiungi la mozzarella (fiordilatte a cubetti, ben sgocciolato) e il tonno sgocciolato, distribuito a pezzetti."}, ingredients:[
     {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:200, unit:"g"},
     {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:200, unit:"g"},
     {name:"Tonno sott'olio", note:"sgocciolato", qty:200, unit:"g"},
     {name:"Cipolla rossa", note:"affettata fine", qty:120, unit:"g"}]},
-  {name:"Diavola", ingredients:[
+  {name:"Diavola",
+    baking:{first:"Metti solo il sugo: niente mozzarella e salame piccante adesso, vanno aggiunti alla fine.",
+      second:"aggiungi la mozzarella (fiordilatte a cubetti, ben sgocciolato) e il salame piccante a fette; peperoncino solo se lo vuoi."}, ingredients:[
     {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:300, unit:"g"},
     {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:300, unit:"g"},
     {name:"Salame piccante", note:"a fette", qty:100, unit:"g"},
     {name:"Peperoncino", note:"facoltativo, per i temerari", qty:null, unit:"q.b."}]},
-  {name:"Capricciosa", ingredients:[
+  {name:"Capricciosa",
+    baking:{first:"Metti solo il sugo: mozzarella, prosciutto, funghi, carciofini e olive vanno aggiunti alla fine.",
+      second:"aggiungi la mozzarella (fiordilatte a cubetti, ben sgocciolato), il prosciutto cotto a striscioline, i funghi già saltati in padella, i carciofini sgocciolati e le olive nere."}, ingredients:[
     {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:300, unit:"g"},
     {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:300, unit:"g"},
     {name:"Prosciutto cotto", note:"a striscioline", qty:120, unit:"g"},
     {name:"Funghi champignon", note:"a fettine, saltati prima", qty:120, unit:"g"},
     {name:"Carciofini sott'olio", note:"sgocciolati e a spicchi", qty:100, unit:"g"},
     {name:"Olive nere", note:"denocciolate", qty:50, unit:"g"}]},
-  {name:"Quattro formaggi", note:"bianca", ingredients:[
+  {name:"Quattro formaggi",
+    baking:{first:"Base bianca: stendi solo un filo d'olio sulla pasta, senza formaggi, così il fondo cuoce bene senza annacquarsi.",
+      second:"aggiungi tutti i formaggi: fiordilatte ben sgocciolato, gorgonzola a pezzetti, scamorza a cubetti e parmigiano grattugiato."}, note:"bianca", ingredients:[
     {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:200, unit:"g"},
     {name:"Gorgonzola", note:"a pezzetti", qty:100, unit:"g"},
     {name:"Scamorza", note:"a cubetti", qty:100, unit:"g"},
     {name:"Parmigiano grattugiato", note:"", qty:50, unit:"g"}]},
-  {name:"Ortolana", ingredients:[
+  {name:"Ortolana",
+    baking:{first:"Metti solo il sugo: mozzarella e verdure grigliate vanno aggiunte alla fine, ben asciutte.",
+      second:"aggiungi la mozzarella (fiordilatte a cubetti, ben sgocciolato) e le verdure grigliate ben asciutte."}, ingredients:[
     {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:200, unit:"g"},
     {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:200, unit:"g"},
     {name:"Verdure grigliate miste", note:"zucchine, melanzane, peperoni, già grigliate e asciutte", qty:350, unit:"g"}]},
-  {name:"Prosciutto e funghi", ingredients:[
+  {name:"Prosciutto e funghi",
+    baking:{first:"Metti solo il sugo: mozzarella, prosciutto e funghi vanno aggiunti alla fine.",
+      second:"aggiungi la mozzarella (fiordilatte a cubetti, ben sgocciolato), il prosciutto cotto a striscioline e i funghi già saltati in padella."}, ingredients:[
     {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:300, unit:"g"},
     {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:300, unit:"g"},
     {name:"Prosciutto cotto", note:"a striscioline", qty:120, unit:"g"},
     {name:"Funghi champignon", note:"a fettine, saltati prima", qty:200, unit:"g"}]},
-  {name:"Salsiccia e friarielli", note:"bianca", ingredients:[
+  {name:"Salsiccia e friarielli",
+    baking:{first:"Base bianca: distribuisci la salsiccia spellata e sbriciolata e i friarielli già saltati e ben strizzati: la salsiccia deve cuocere bene fin dal primo tempo. Niente provola adesso.",
+      second:"aggiungi la provola a cubetti, ben sgocciolata (oppure il fiordilatte), sopra salsiccia e friarielli."}, note:"bianca", ingredients:[
     {name:"Provola o fiordilatte", note:"a cubetti, ben sgocciolata", qty:300, unit:"g"},
     {name:"Salsiccia", note:"spellata e sbriciolata", qty:250, unit:"g"},
     {name:"Friarielli", note:"saltati con aglio e peperoncino, ben strizzati", qty:250, unit:"g"}]},
-  {name:"Patate e rosmarino", note:"bianca", ingredients:[
+  {name:"Patate e rosmarino",
+    baking:{first:"Base bianca: copri con le patate a fette sottilissime, già condite con olio e sale, e gli aghi di rosmarino: le patate devono cuocere fin dal primo tempo. Niente fiordilatte adesso.",
+      second:"se lo usi, aggiungi il fiordilatte a cubetti; senza fiordilatte, lascia dorare bene le patate.",
+      finish:"completa con un filo d'olio a crudo",
+      secondDone:"finché le patate sono dorate ai bordi e il fiordilatte, se c'è, è fuso"}, note:"bianca", ingredients:[
     {name:"Patate", note:"a fette sottilissime, condite con olio e sale", qty:500, unit:"g"},
     {name:"Fiordilatte", note:"facoltativo, a cubetti", qty:150, unit:"g"},
     {name:"Rosmarino", note:"aghi tritati", qty:null, unit:"q.b."},
-    {name:"Olio extravergine d'oliva", note:"a crudo", qty:20, unit:"g"}]}
+    {name:"Olio extravergine d'oliva", note:"a crudo", qty:20, unit:"g"}]},
+  {name:"Gorgonzola e pere",
+    baking:{first:"Base bianca: stendi un filo d'olio sulla pasta e distribuisci le pere a fettine sottili, così si ammorbidiscono in cottura. Niente gorgonzola e noci adesso.",
+      second:"aggiungi il gorgonzola a pezzetti e le noci tritate grossolanamente.",
+      secondDone:"finché il gorgonzola è fuso e i bordi dorano"}, note:"bianca", ingredients:[
+    {name:"Pere", note:"mature ma sode, a fettine sottili", qty:350, unit:"g"},
+    {name:"Gorgonzola", note:"a pezzetti", qty:220, unit:"g"},
+    {name:"Noci sgusciate", note:"tritate grossolanamente", qty:50, unit:"g"}]},
+  {name:"Mortadella, burrata e pistacchio",
+    baking:{first:"Base bianca: stendi solo un filo d'olio sulla pasta, senza burrata, mortadella e pistacchio, così il fondo cuoce bene senza annacquarsi.",
+      second:"aggiungi la burrata a pezzi, ben sgocciolata.",
+      finish:"completa a crudo con la mortadella a fette morbide, la granella di pistacchio e un filo d'olio",
+      secondDone:"finché la burrata si è appena ammorbidita e i bordi dorano"}, note:"bianca", ingredients:[
+    {name:"Burrata", note:"a pezzi, ben sgocciolata", qty:250, unit:"g"},
+    {name:"Mortadella", note:"a fette sottili, da mettere a crudo fuori dal forno", qty:180, unit:"g"},
+    {name:"Granella di pistacchio", note:"a crudo, fuori dal forno", qty:40, unit:"g"},
+    {name:"Olio extravergine d'oliva", note:"a crudo", qty:20, unit:"g"}]},
+  {name:"Speck e brie",
+    baking:{first:"Base bianca: stendi solo un filo d'olio sulla pasta, senza brie e speck, così il fondo cuoce bene.",
+      second:"aggiungi il brie a fette o a pezzetti.",
+      finish:"completa a crudo con lo speck a fette sottili, che si scalda con il calore della pizza senza seccarsi",
+      secondDone:"finché il brie è fuso e i bordi dorano"}, note:"bianca", ingredients:[
+    {name:"Brie", note:"a fette o a pezzetti", qty:250, unit:"g"},
+    {name:"Speck", note:"a fette sottili, da mettere a crudo fuori dal forno", qty:150, unit:"g"}]},
+  {name:"Zucca, taleggio e salvia",
+    baking:{first:"Base bianca: stendi un filo d'olio sulla pasta e distribuisci la zucca a fettine sottili, già condita con olio e sale: deve cuocere fin dal primo tempo. Niente taleggio adesso.",
+      second:"aggiungi il taleggio a pezzetti e le foglie di salvia.",
+      secondDone:"finché il taleggio è fuso e la zucca è tenera e dorata ai bordi"}, note:"bianca", ingredients:[
+    {name:"Zucca", note:"a fettine sottili, condite con olio e sale", qty:450, unit:"g"},
+    {name:"Taleggio", note:"a pezzetti", qty:250, unit:"g"},
+    {name:"Salvia fresca", note:"foglie intere", qty:null, unit:"q.b."}]},
+  {name:"Patate, salsiccia e provola",
+    baking:{first:"Base bianca: copri con le patate a fette sottilissime già condite con olio e sale, la salsiccia spellata e sbriciolata e gli aghi di rosmarino: patate e salsiccia devono cuocere fin dal primo tempo. Niente provola adesso.",
+      second:"aggiungi la provola a cubetti, ben sgocciolata, sopra patate e salsiccia.",
+      secondDone:"finché la provola è fusa e patate e salsiccia sono dorate"}, note:"bianca", ingredients:[
+    {name:"Patate", note:"a fette sottilissime, condite con olio e sale", qty:400, unit:"g"},
+    {name:"Salsiccia", note:"spellata e sbriciolata", qty:250, unit:"g"},
+    {name:"Provola", note:"a cubetti, ben sgocciolata", qty:250, unit:"g"},
+    {name:"Rosmarino", note:"aghi tritati", qty:null, unit:"q.b."}]},
+  {name:"Carbonara in teglia",
+    baking:{first:"Base bianca: stendi un filo d'olio sulla pasta e distribuisci il guanciale a listarelle, così in cottura diventa dorato e croccante. Niente formaggi e niente crema d'uovo adesso.",
+      second:"aggiungi il fiordilatte a cubetti ben sgocciolato e metà del pecorino grattugiato.",
+      finish:"versa a filo sulla pizza calda la crema di tuorli, restante pecorino e pepe nero abbondante, preparata a parte: il calore la rende cremosa senza strapazzarla, e non rimettere la pizza in forno",
+      secondDone:"finché il fiordilatte è fuso e il guanciale è ben dorato"}, note:"bianca", ingredients:[
+    {name:"Guanciale", note:"a listarelle", qty:200, unit:"g"},
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:200, unit:"g"},
+    {name:"Pecorino romano grattugiato", note:"metà in cottura, metà nella crema d'uovo", qty:80, unit:"g"},
+    {name:"Tuorli d'uovo", note:"per la crema, solo fuori dal forno sulla pizza calda", qty:3, unit:""},
+    {name:"Pepe nero", note:"macinato fresco, abbondante", qty:null, unit:"q.b."}]},
+  {name:"Porchetta e patate",
+    baking:{first:"Base bianca: copri con le patate a fette sottilissime già condite con olio e sale e gli aghi di rosmarino: le patate devono cuocere fin dal primo tempo. Niente porchetta adesso, si seccherebbe.",
+      second:"aggiungi la porchetta a fette sottili sopra le patate: deve solo scaldarsi e dorare ai bordi.",
+      secondDone:"finché le patate sono dorate e la porchetta è calda e appena croccante ai bordi"}, note:"bianca", ingredients:[
+    {name:"Patate", note:"a fette sottilissime, condite con olio e sale", qty:450, unit:"g"},
+    {name:"Porchetta", note:"a fette sottili", qty:250, unit:"g"},
+    {name:"Rosmarino", note:"aghi tritati", qty:null, unit:"q.b."}]},
+  {name:"Funghi porcini e taleggio",
+    baking:{first:"Base bianca: stendi solo un filo d'olio sulla pasta, senza taleggio e porcini, così il fondo cuoce bene senza annacquarsi.",
+      second:"aggiungi il taleggio a pezzetti e i funghi porcini già saltati in padella e ben asciutti.",
+      finish:"completa con prezzemolo tritato a crudo",
+      secondDone:"finché il taleggio è fuso e i porcini sono ben caldi"}, note:"bianca", ingredients:[
+    {name:"Funghi porcini", note:"a fettine, saltati prima e ben asciutti", qty:350, unit:"g"},
+    {name:"Taleggio", note:"a pezzetti", qty:250, unit:"g"},
+    {name:"Prezzemolo fresco", note:"tritato, a crudo", qty:null, unit:"q.b."}]},
+  {name:"Carciofi, guanciale e pecorino",
+    baking:{first:"Base bianca: stendi un filo d'olio sulla pasta e distribuisci i carciofi a spicchi già saltati e ben asciutti. Niente guanciale e formaggi adesso.",
+      second:"aggiungi il fiordilatte a cubetti ben sgocciolato, il guanciale a listarelle sottili e il pecorino grattugiato.",
+      secondDone:"finché il formaggio è fuso e il guanciale è dorato"}, note:"bianca", ingredients:[
+    {name:"Carciofi", note:"a spicchi, già saltati e ben asciutti", qty:350, unit:"g"},
+    {name:"Guanciale", note:"a listarelle sottili", qty:150, unit:"g"},
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:200, unit:"g"},
+    {name:"Pecorino romano grattugiato", note:"", qty:60, unit:"g"}]},
+  {name:"Pomodorini, burrata e basilico",
+    baking:{first:"Stendi un filo d'olio sulla pasta e distribuisci i pomodorini tagliati a metà, conditi con sale e olio: devono appassire in cottura. Niente burrata e basilico adesso.",
+      second:"non aggiungere ancora burrata e basilico: controlla che il fondo sia croccante e dorato.",
+      finish:"completa a crudo con la burrata a pezzi ben sgocciolata, il basilico fresco e un filo d'olio",
+      secondDone:"finché i pomodorini sono appassiti e i bordi dorati"}, ingredients:[
+    {name:"Pomodorini", note:"tagliati a metà, conditi con sale e olio", qty:500, unit:"g"},
+    {name:"Burrata", note:"a pezzi, ben sgocciolata, da mettere a crudo fuori dal forno", qty:250, unit:"g"},
+    {name:"Basilico fresco", note:"a crudo, fuori dal forno", qty:null, unit:"q.b."},
+    {name:"Olio extravergine d'oliva", note:"a crudo", qty:20, unit:"g"}]},
+  {name:"Tonno, cipolla e olive taggiasche",
+    baking:{first:"Metti il sugo e la cipolla rossa affettata fine, così cuoce e si ammorbidisce. Niente tonno e olive adesso, e nessun formaggio in questa variante.",
+      second:"aggiungi il tonno sgocciolato a pezzetti, le olive taggiasche denocciolate e una spolverata di origano.",
+      finish:"completa con un filo d'olio a crudo",
+      secondDone:"finché il tonno è ben caldo e il sugo si è asciugato"}, note:"senza mozzarella", ingredients:[
+    {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:250, unit:"g"},
+    {name:"Tonno sott'olio", note:"sgocciolato", qty:200, unit:"g"},
+    {name:"Cipolla rossa", note:"affettata fine", qty:120, unit:"g"},
+    {name:"Olive taggiasche", note:"denocciolate", qty:80, unit:"g"},
+    {name:"Origano secco", note:"", qty:null, unit:"q.b."},
+    {name:"Olio extravergine d'oliva", note:"a crudo", qty:20, unit:"g"}]},
+  {name:"Verdure e scamorza affumicata",
+    baking:{first:"Metti solo il sugo: verdure grigliate e scamorza affumicata vanno aggiunte alla fine.",
+      second:"aggiungi le verdure grigliate ben asciutte e la scamorza affumicata a cubetti.",
+      secondDone:"finché la scamorza è fusa e i bordi dorano"}, ingredients:[
+    {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:250, unit:"g"},
+    {name:"Verdure grigliate miste", note:"zucchine, melanzane, peperoni, già grigliate e asciutte", qty:350, unit:"g"},
+    {name:"Scamorza affumicata", note:"a cubetti", qty:250, unit:"g"}]},
+  {name:"'Nduja e stracciatella",
+    baking:{first:"Metti solo il sugo: niente 'nduja e stracciatella adesso, vanno aggiunte alla fine.",
+      second:"aggiungi la 'nduja a ciuffetti, distribuita in modo uniforme.",
+      finish:"completa a crudo con la stracciatella a cucchiaiate, ben sgocciolata",
+      secondDone:"finché la 'nduja si è sciolta e ha colorato il sugo"}, ingredients:[
+    {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:250, unit:"g"},
+    {name:"'Nduja", note:"a ciuffetti", qty:80, unit:"g"},
+    {name:"Stracciatella", note:"ben sgocciolata, da mettere a crudo fuori dal forno", qty:250, unit:"g"}]},
+  {name:"Cipolla caramellata, taleggio e timo",
+    baking:{first:"Base bianca: stendi un filo d'olio sulla pasta e distribuisci le cipolle già caramellate in padella, ben asciutte. Niente taleggio adesso.",
+      second:"aggiungi il taleggio a pezzetti e le foglioline di timo.",
+      secondDone:"finché il taleggio è fuso e le cipolle sono dorate ai bordi"}, note:"bianca", ingredients:[
+    {name:"Cipolle", note:"a fette, già caramellate lentamente in padella e ben asciutte", qty:600, unit:"g"},
+    {name:"Taleggio", note:"a pezzetti", qty:250, unit:"g"},
+    {name:"Timo fresco", note:"foglioline", qty:null, unit:"q.b."}]},
+  {name:"Radicchio, gorgonzola e noci",
+    baking:{first:"Base bianca: stendi un filo d'olio sulla pasta e distribuisci il radicchio a striscioline, condito con olio e sale: deve appassire in cottura. Niente gorgonzola e noci adesso.",
+      second:"aggiungi il gorgonzola a pezzetti e le noci tritate grossolanamente.",
+      finish:"se ti piace, completa con un filo di miele a crudo",
+      secondDone:"finché il gorgonzola è fuso e il radicchio è appassito"}, note:"bianca", ingredients:[
+    {name:"Radicchio", note:"a striscioline, condito con olio e sale", qty:300, unit:"g"},
+    {name:"Gorgonzola", note:"a pezzetti", qty:200, unit:"g"},
+    {name:"Noci sgusciate", note:"tritate grossolanamente", qty:50, unit:"g"},
+    {name:"Miele", note:"facoltativo, a crudo fuori dal forno", qty:null, unit:"q.b."}]},
+  {name:"Asparagi, uovo e parmigiano",
+    baking:{first:"Base bianca: stendi un filo d'olio sulla pasta e distribuisci gli asparagi a pezzetti, sbollentati e ben asciutti. Niente uova e formaggi adesso.",
+      second:"aggiungi il fiordilatte a cubetti ben sgocciolato, sguscia le uova negli spazi liberi e spolvera con il parmigiano grattugiato.",
+      finish:"completa con pepe nero macinato fresco",
+      secondDone:"finché gli albumi sono rappresi, i tuorli ancora morbidi e il fiordilatte è fuso"}, note:"bianca", ingredients:[
+    {name:"Asparagi", note:"a pezzetti, sbollentati 2 minuti e ben asciutti", qty:400, unit:"g"},
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:150, unit:"g"},
+    {name:"Uova", note:"intere, da sgusciare sulla pizza negli ultimi 5 minuti", qty:4, unit:""},
+    {name:"Parmigiano grattugiato", note:"", qty:60, unit:"g"},
+    {name:"Pepe nero", note:"macinato fresco, a crudo", qty:null, unit:"q.b."}]},
+  {name:"Melanzane, provola e basilico",
+    baking:{first:"Metti solo il sugo: melanzane grigliate e provola vanno aggiunte alla fine.",
+      second:"aggiungi le melanzane grigliate ben asciutte e la provola a cubetti, ben sgocciolata.",
+      finish:"completa con basilico fresco a crudo",
+      secondDone:"finché la provola è fusa e i bordi dorano"}, ingredients:[
+    {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:250, unit:"g"},
+    {name:"Melanzane grigliate", note:"a fette, già grigliate e ben asciutte", qty:350, unit:"g"},
+    {name:"Provola", note:"a cubetti, ben sgocciolata", qty:250, unit:"g"},
+    {name:"Basilico fresco", note:"a crudo, fuori dal forno", qty:null, unit:"q.b."}]},
+  {name:"Zucchine, menta e ricotta salata",
+    baking:{first:"Base bianca: stendi un filo d'olio sulla pasta e distribuisci le zucchine a rondelle sottili, condite con olio e sale e ben asciutte: devono cuocere fin dal primo tempo. Niente formaggi adesso.",
+      second:"aggiungi il fiordilatte a cubetti, ben sgocciolato.",
+      finish:"completa a crudo con la ricotta salata grattugiata e le foglioline di menta",
+      secondDone:"finché il fiordilatte è fuso e le zucchine sono dorate ai bordi"}, note:"bianca", ingredients:[
+    {name:"Zucchine", note:"a rondelle sottili, condite con olio e sale e ben asciutte", qty:500, unit:"g"},
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:200, unit:"g"},
+    {name:"Ricotta salata", note:"da grattugiare a crudo fuori dal forno", qty:80, unit:"g"},
+    {name:"Menta fresca", note:"foglioline, a crudo fuori dal forno", qty:null, unit:"q.b."}]},
+  {name:"Salmone affumicato, robiola e limone",
+    baking:{first:"Base bianca: stendi solo un filo d'olio sulla pasta, senza robiola e salmone: il salmone affumicato non va in forno.",
+      second:"aggiungi la robiola a ciuffetti.",
+      finish:"completa a crudo con il salmone affumicato a fette, la scorza di limone grattugiata, qualche goccia di limone e l'aneto",
+      secondDone:"finché la robiola si è appena ammorbidita e i bordi dorano"}, note:"bianca", ingredients:[
+    {name:"Robiola", note:"a ciuffetti", qty:250, unit:"g"},
+    {name:"Salmone affumicato", note:"a fette, da mettere a crudo fuori dal forno (mai in forno)", qty:200, unit:"g"},
+    {name:"Limone", note:"scorza grattugiata e qualche goccia, a crudo", qty:1, unit:""},
+    {name:"Aneto fresco", note:"a crudo, fuori dal forno", qty:null, unit:"q.b."}]},
+  {name:"Gamberi, zucchine e limone",
+    baking:{first:"Base bianca: stendi un filo d'olio sulla pasta e distribuisci le zucchine a rondelle sottili, condite con olio e sale e ben asciutte. Niente gamberi adesso, cuociono in pochi minuti.",
+      second:"aggiungi i gamberi sgusciati e ben asciutti e il fiordilatte a cubetti, ben sgocciolato.",
+      finish:"completa a crudo con scorza di limone grattugiata e qualche goccia di limone",
+      secondDone:"finché i gamberi sono rosa e appena cotti e il fiordilatte è fuso, senza cuocerli oltre"}, note:"bianca", ingredients:[
+    {name:"Zucchine", note:"a rondelle sottili, condite con olio e sale e ben asciutte", qty:350, unit:"g"},
+    {name:"Gamberi sgusciati", note:"ben asciutti", qty:300, unit:"g"},
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:150, unit:"g"},
+    {name:"Limone", note:"scorza grattugiata e qualche goccia, a crudo fuori dal forno", qty:1, unit:""}]},
+  {name:"Bresaola, rucola e grana",
+    baking:{first:"Base bianca: stendi solo un filo d'olio sulla pasta, senza mozzarella, bresaola, rucola e grana, così il fondo cuoce bene.",
+      second:"aggiungi la mozzarella (fiordilatte a cubetti, ben sgocciolato).",
+      finish:"completa a crudo con la bresaola a fette, la rucola, le scaglie di grana e un filo d'olio",
+      secondDone:"finché la mozzarella è fusa e i bordi dorano"}, note:"bianca", ingredients:[
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato", qty:250, unit:"g"},
+    {name:"Bresaola", note:"a fette, da mettere a crudo fuori dal forno", qty:150, unit:"g"},
+    {name:"Rucola", note:"a crudo, fuori dal forno", qty:80, unit:"g"},
+    {name:"Grana", note:"a scaglie, a crudo fuori dal forno", qty:60, unit:"g"},
+    {name:"Olio extravergine d'oliva", note:"a crudo", qty:20, unit:"g"}]},
+  {name:"Fichi, crudo e gorgonzola",
+    baking:{first:"Base bianca: stendi solo un filo d'olio sulla pasta, senza gorgonzola, fichi e prosciutto crudo.",
+      second:"aggiungi il gorgonzola a pezzetti.",
+      finish:"completa a crudo con i fichi freschi a spicchi (solo in stagione) e il prosciutto crudo a fette morbide",
+      secondDone:"finché il gorgonzola è fuso e i bordi dorano"}, note:"bianca, stagionale", ingredients:[
+    {name:"Gorgonzola", note:"a pezzetti", qty:200, unit:"g"},
+    {name:"Fichi freschi", note:"a spicchi, solo in stagione, da mettere a crudo fuori dal forno", qty:8, unit:""},
+    {name:"Prosciutto crudo", note:"a fette, da mettere a crudo fuori dal forno", qty:150, unit:"g"}]},
+  {name:"Peperoni, salsiccia e cipolla",
+    baking:{first:"Metti il sugo, i peperoni a striscioline, la cipolla affettata fine e la salsiccia spellata e sbriciolata: devono cuocere fin dal primo tempo. Niente mozzarella adesso.",
+      second:"se la usi, aggiungi la mozzarella (fiordilatte a cubetti, ben sgocciolato); senza mozzarella, lascia dorare bene salsiccia e peperoni.",
+      secondDone:"finché salsiccia e peperoni sono dorati e la mozzarella, se c'è, è fusa"}, ingredients:[
+    {name:"Passata di pomodoro", note:"condita con sale e un filo d'olio", qty:250, unit:"g"},
+    {name:"Peperoni", note:"a striscioline", qty:300, unit:"g"},
+    {name:"Salsiccia", note:"spellata e sbriciolata", qty:250, unit:"g"},
+    {name:"Cipolla rossa", note:"affettata fine", qty:120, unit:"g"},
+    {name:"Fiordilatte", note:"facoltativo, a cubetti ben sgocciolato", qty:200, unit:"g"}]},
+  {name:"Cacio e pepe in teglia",
+    baking:{first:"Base bianca: stendi solo un filo d'olio sulla pasta, senza formaggi e pepe, così il fondo cuoce bene senza annacquarsi.",
+      second:"aggiungi una mozzarella leggera (fiordilatte a cubetti, ben sgocciolato, senza esagerare).",
+      finish:"completa a crudo con pecorino romano grattugiato abbondante e pepe nero macinato fresco, fuori dal forno così il pecorino non si secca",
+      secondDone:"finché la mozzarella è appena fusa e i bordi dorano"}, note:"bianca", ingredients:[
+    {name:"Fiordilatte", note:"a cubetti, ben sgocciolato, dose leggera", qty:200, unit:"g"},
+    {name:"Pecorino romano grattugiato", note:"abbondante, a crudo fuori dal forno", qty:100, unit:"g"},
+    {name:"Pepe nero", note:"macinato fresco, abbondante, a crudo fuori dal forno", qty:null, unit:"q.b."}]}
 ];
+/* Step di cottura della variante scelta, in due tempi espliciti:
+   stesura separata, primo tempo nella parte bassa con la sola base,
+   mozzarella/condimenti delicati solo negli ultimi 5 minuti in alto. */
+function pizzaStepsForVariant(variant){
+  const b = (variant && variant.baking) || {};
+  const name = (variant && variant.name) || "Margherita";
+  return [
+    {title:"Stesura in teglia",
+     text:"Ungi bene la teglia con olio (l'olio va solo qui, non nell'impasto). " +
+       "Stendi il paniello in teglia con le mani, dal centro verso gli angoli, " +
+       "senza schiacciare troppo i bordi. Condimento scelto: " + name + ". " +
+       "Tieni già pronti vicino al forno gli ingredienti dei due tempi.",
+     timerMinutes:null},
+    {title:"Primo tempo — parte bassa (5-7 minuti)",
+     text:"Forno al massimo, teglia nella parte bassa per circa 5-7 minuti, " +
+       "finché il fondo prende colore e si rassoda. " +
+       (b.first || "Metti solo la base del condimento: niente mozzarella adesso."),
+     timerMinutes:6},
+    {title:"Secondo tempo — ultimi 5 minuti in alto",
+     text:"Tira fuori la teglia: " +
+       (b.second || "aggiungi la mozzarella e i condimenti delicati.") +
+       " Rimettila nella parte alta del forno per gli ultimi circa 5 minuti, " +
+       (b.secondDone || "finché il formaggio fonde e i bordi dorano") +
+       ". Sforna, lascia riposare qualche minuto" +
+       (b.finish ? " e " + b.finish : "") + ". Taglia a quadrotti.",
+     timerMinutes:5}
+  ];
+}
+/* PIZZA-BAKING-END */
 let pizzaVariantName = store.get("pizzaVariant", "Margherita");
 function isPizzaRecipe(recipe){
   return String(recipe.id) === "118";
@@ -1411,14 +1674,12 @@ function effectiveIngredients(recipe){
 function effectiveSteps(recipe){
   const steps = recipe.steps || [];
   if(!isPizzaRecipe(recipe)) return steps;
-  const variant = selectedVariant(recipe);
-  return steps.map(step => {
-    if(/condisci/i.test(step.title || ""))
-      return Object.assign({}, step, {text: step.text +
-        " Condimento scelto: " + variant.name + (variant.note ? " (" + variant.note + ")" : "") +
-        " — distribuisci gli ingredienti del condimento in modo uniforme, senza esagerare con quelli umidi."});
-    return step;
-  });
+  /* Pizza: gli step dell'impasto restano, stesura e cottura diventano
+     quelli in due tempi della variante scelta (scheda e modalità cucina
+     leggono entrambi da qui, quindi restano coerenti). */
+  const doughSteps = steps.filter(step =>
+    !/stesura|primo tempo|secondo tempo|forno al massimo/i.test(step.title || ""));
+  return doughSteps.concat(pizzaStepsForVariant(selectedVariant(recipe)));
 }
 function variantSelectorHtml(recipe){
   if(!hasVariants(recipe)) return "";
@@ -1427,7 +1688,7 @@ function variantSelectorHtml(recipe){
   return '<div class="variant-box"><p class="lab">' +
     (pizza ? "🍕 Scegli il condimento" : "🍝 Scegli la variante") + "</p>" +
     '<p class="hint">' + (pizza
-      ? "L'impasto è sempre lo stesso: cambiando variante cambiano solo gli ingredienti del condimento, anche in checklist e lista della spesa. Condimenti dosati per 1 teglia grande, scalabili qui sotto cambiando il numero di teglie."
+      ? "L'impasto è sempre lo stesso: cambiando variante cambiano gli ingredienti del condimento (anche in checklist e lista della spesa) e i due tempi di cottura nel procedimento qui sotto: base prima nella parte bassa del forno, mozzarella e condimenti delicati solo negli ultimi 5 minuti nella parte alta. Condimenti dosati per 1 teglia grande, scalabili qui sotto cambiando il numero di teglie."
       : "Cambiando variante cambiano gli ingredienti qui sotto, anche in checklist e lista della spesa. Le dosi sono per le porzioni base della scheda.") +
     '</p><div class="variant-chips" role="group" aria-label="Variante">' +
     pizzaVariants(recipe).map(v =>

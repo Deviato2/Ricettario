@@ -167,6 +167,174 @@ if (fs.existsSync(indexPath)) {
     'workflow: la chiave viene ancora letta dal file nel repo!');
 }
 
+
+/* Regressione pizza in teglia (2026-12-31): il condimento va in due tempi
+   espliciti per ogni variante — base prima nella parte bassa del forno
+   (circa 5-7 minuti), mozzarella e condimenti delicati solo negli ultimi
+   5 minuti nella parte alta. Estrae il blocco puro PIZZA-BAKING da
+   index.html e verifica gli step generati, ingredienti nel tempo giusto. */
+{
+  const index = fs.readFileSync(path.join(WWW, 'index.html'), 'utf8');
+  const start = index.indexOf('/* PIZZA-BAKING-START');
+  const end = index.indexOf('/* PIZZA-BAKING-END */');
+  check(start !== -1 && end > start, 'pizza: marcatori PIZZA-BAKING mancanti in index.html');
+  check(/function effectiveSteps\(recipe\)[\s\S]*?pizzaStepsForVariant\(selectedVariant\(recipe\)\)/.test(index),
+    'pizza: effectiveSteps non usa gli step dinamici della variante');
+  check((index.match(/effectiveSteps\(recipe\)/g) || []).length >= 2,
+    'pizza: scheda e modalità cucina devono leggere entrambe effectiveSteps');
+  if (start !== -1 && end > start) {
+    const code = index.slice(index.indexOf('const PIZZA_VARIANTS', start), end);
+    const pizzaSandbox = { console };
+    vm.createContext(pizzaSandbox);
+    const { PIZZA_VARIANTS, pizzaStepsForVariant } = vm.runInContext(
+      code + '\n;({ PIZZA_VARIANTS, pizzaStepsForVariant });', pizzaSandbox,
+      { filename: 'pizza-baking.js' });
+    check(Array.isArray(PIZZA_VARIANTS) && PIZZA_VARIANTS.length === 35,
+      'pizza: attese 35 varianti (11 originali + 24 nuove), trovate ' + (PIZZA_VARIANTS || []).length);
+    const stepsOf = name => {
+      const v = (PIZZA_VARIANTS || []).find(x => x.name === name);
+      check(!!v, 'pizza: variante mancante ' + name);
+      return v ? pizzaStepsForVariant(v) : [];
+    };
+    const all = st => st.map(x => (x.title || '') + ' ' + (x.text || '')).join('\n');
+    /* Tutte le varianti: stesura separata, primo tempo in basso 5-7 min
+       con timer, secondo tempo ultimi 5 minuti in alto con timer. */
+    for (const v of PIZZA_VARIANTS || []) {
+      const st = pizzaStepsForVariant(v);
+      const txt = all(st);
+      check(st.length === 3, 'pizza ' + v.name + ': attesi 3 step (stesura, primo, secondo), trovati ' + st.length);
+      check(/stesura in teglia/i.test(st[0].title) && /ungi bene la teglia/i.test(st[0].text),
+        'pizza ' + v.name + ': manca la stesura in teglia unta separata');
+      check(/primo tempo/i.test(st[1].title) && /parte bassa/i.test(txt) && /5-7 minuti/.test(txt),
+        'pizza ' + v.name + ': primo tempo (parte bassa, 5-7 minuti) non esplicito');
+      check(/secondo tempo/i.test(st[2].title) && /ultimi (circa )?5 minuti/.test(txt) && /parte alta/i.test(st[2].text),
+        'pizza ' + v.name + ': secondo tempo (ultimi 5 minuti, parte alta) non esplicito');
+      check(st[1].timerMinutes >= 5 && st[1].timerMinutes <= 7,
+        'pizza ' + v.name + ': timer primo tempo fuori da 5-7 minuti: ' + st[1].timerMinutes);
+      check(st[2].timerMinutes === 5,
+        'pizza ' + v.name + ': timer secondo tempo atteso 5 minuti, trovato ' + st[2].timerMinutes);
+      check(txt.includes(v.name), 'pizza ' + v.name + ': nome variante assente negli step');
+    }
+    /* Ingredienti nel tempo giusto, varianti chiave. */
+    const marg = stepsOf('Margherita');
+    check(/solo il sugo/i.test(marg[1].text) && /niente mozzarella adesso/i.test(marg[1].text),
+      'pizza Margherita: primo tempo deve avere solo il sugo, niente mozzarella');
+    check(/aggiungi la mozzarella/i.test(marg[2].text) && /basilico/i.test(marg[2].text) &&
+          /olio a crudo/i.test(marg[2].text),
+      'pizza Margherita: mozzarella nel secondo tempo, basilico e olio a crudo fuori dal forno');
+    const diav = stepsOf('Diavola');
+    check(/solo il sugo/i.test(diav[1].text) && !/aggiungi[^.]*salame/i.test(diav[1].text),
+      'pizza Diavola: primo tempo solo sugo, salame non subito');
+    check(/aggiungi la mozzarella/i.test(diav[2].text) && /salame piccante/i.test(diav[2].text),
+      'pizza Diavola: mozzarella e salame piccante nel secondo tempo');
+    const pat = stepsOf('Patate e rosmarino');
+    check(/patate a fette sottilissime/i.test(pat[1].text) && /rosmarino/i.test(pat[1].text) &&
+          /niente fiordilatte adesso/i.test(pat[1].text),
+      'pizza Patate: patate sottilissime e rosmarino dal primo tempo, niente fiordilatte subito');
+    check(/se lo usi, aggiungi il fiordilatte/i.test(pat[2].text) && /olio a crudo/i.test(pat[2].text),
+      'pizza Patate: fiordilatte facoltativo nel secondo tempo, olio a crudo fuori');
+    const sals = stepsOf('Salsiccia e friarielli');
+    check(/salsiccia spellata e sbriciolata/i.test(sals[1].text) && /friarielli/i.test(sals[1].text) &&
+          /strizzati/i.test(sals[1].text) && /niente provola adesso/i.test(sals[1].text),
+      'pizza Salsiccia: salsiccia sbriciolata e friarielli strizzati dal primo tempo, niente provola subito');
+    check(/aggiungi la provola/i.test(sals[2].text),
+      'pizza Salsiccia: provola nel secondo tempo');
+    const mari = stepsOf('Marinara');
+    check(/sugo/i.test(mari[1].text) && /aglio/i.test(mari[1].text) && /origano/i.test(mari[1].text),
+      'pizza Marinara: sugo, aglio e origano nel primo tempo');
+    check(!/aggiungi la (mozzarella|provola)|aggiungi il fiordilatte/i.test(mari[2].text) &&
+          /olio a crudo/i.test(mari[2].text),
+      'pizza Marinara: nessun formaggio nel secondo tempo, olio a crudo fuori');
+    /* Le altre varianti delicate non devono finire nel primo tempo. */
+    const quattro = stepsOf('Quattro formaggi');
+    check(/filo d'olio/i.test(quattro[1].text) && /senza formaggi/i.test(quattro[1].text) &&
+          /tutti i formaggi/i.test(quattro[2].text),
+      'pizza Quattro formaggi: base con filo d olio senza formaggi, formaggi nel secondo tempo');
+    const tonno = stepsOf('Tonno e cipolla');
+    check(/cipolla/i.test(tonno[1].text) && /aggiungi la mozzarella/i.test(tonno[2].text) &&
+          /tonno sgocciolato/i.test(tonno[2].text),
+      'pizza Tonno e cipolla: cipolla nel primo tempo, mozzarella e tonno nel secondo');
+
+    /* Le 12 varianti nuove (2026-12-31, approvate dall'utente): dosi per
+       teglia grande e ingredienti delicati/a crudo nel tempo giusto. */
+    for (const v of PIZZA_VARIANTS || []) {
+      check(Array.isArray(v.ingredients) && v.ingredients.length >= 2,
+        'pizza ' + v.name + ': ingredienti del condimento mancanti');
+      for (const ing of v.ingredients || [])
+        check(ing.qty == null || (typeof ing.qty === 'number' && ing.qty > 0),
+          'pizza ' + v.name + ': dose non valida per ' + ing.name);
+    }
+    const expectSteps = [
+      // [variante, primo tempo deve contenere, secondo tempo deve contenere]
+      ['Gorgonzola e pere', /pere a fettine/i, /aggiungi il gorgonzola/i],
+      ['Mortadella, burrata e pistacchio', /senza burrata, mortadella e pistacchio/i,
+        /aggiungi la burrata[\s\S]*a crudo con la mortadella[\s\S]*pistacchio/i],
+      ['Speck e brie', /senza brie e speck/i, /aggiungi il brie[\s\S]*a crudo con lo speck/i],
+      ['Zucca, taleggio e salvia', /zucca a fettine sottili/i, /aggiungi il taleggio[\s\S]*salvia/i],
+      ['Patate, salsiccia e provola', /patate a fette sottilissime[\s\S]*salsiccia/i,
+        /aggiungi la provola/i],
+      ['Carbonara in teglia', /guanciale a listarelle/i,
+        /pecorino[\s\S]*crema di tuorli[\s\S]*non rimettere la pizza in forno/i],
+      ['Porchetta e patate', /patate a fette sottilissime[\s\S]*niente porchetta adesso/i,
+        /aggiungi la porchetta/i],
+      ['Funghi porcini e taleggio', /senza taleggio e porcini/i,
+        /aggiungi il taleggio[\s\S]*porcini già saltati/i],
+      ['Carciofi, guanciale e pecorino', /carciofi a spicchi già saltati/i,
+        /guanciale a listarelle sottili e il pecorino/i],
+      ['Pomodorini, burrata e basilico', /pomodorini tagliati a metà[\s\S]*niente burrata/i,
+        /non aggiungere ancora burrata[\s\S]*a crudo con la burrata[\s\S]*basilico/i],
+      ['Tonno, cipolla e olive taggiasche', /sugo e la cipolla[\s\S]*nessun formaggio/i,
+        /aggiungi il tonno[\s\S]*olive taggiasche/i],
+      ['Verdure e scamorza affumicata', /solo il sugo/i,
+        /verdure grigliate ben asciutte e la scamorza affumicata/i],
+      // Secondo giro di 12 varianti (2026-12-31, "aggiungi tutto")
+      ["'Nduja e stracciatella", /solo il sugo/i,
+        /aggiungi la 'nduja[\s\S]*a crudo con la stracciatella/i],
+      ['Cipolla caramellata, taleggio e timo', /cipolle già caramellate/i,
+        /aggiungi il taleggio[\s\S]*timo/i],
+      ['Radicchio, gorgonzola e noci', /radicchio a striscioline/i,
+        /aggiungi il gorgonzola[\s\S]*noci[\s\S]*miele a crudo/i],
+      ['Asparagi, uovo e parmigiano', /asparagi a pezzetti/i,
+        /sguscia le uova[\s\S]*parmigiano[\s\S]*pepe nero/i],
+      ['Melanzane, provola e basilico', /solo il sugo/i,
+        /melanzane grigliate[\s\S]*provola[\s\S]*basilico fresco a crudo/i],
+      ['Zucchine, menta e ricotta salata', /zucchine a rondelle sottili/i,
+        /aggiungi il fiordilatte[\s\S]*ricotta salata grattugiata[\s\S]*menta/i],
+      ['Salmone affumicato, robiola e limone', /salmone affumicato non va in forno/i,
+        /aggiungi la robiola[\s\S]*a crudo con il salmone affumicato[\s\S]*limone[\s\S]*aneto/i],
+      ['Gamberi, zucchine e limone', /zucchine a rondelle sottili[\s\S]*niente gamberi adesso/i,
+        /aggiungi i gamberi[\s\S]*limone/i],
+      ['Bresaola, rucola e grana', /senza mozzarella, bresaola, rucola e grana/i,
+        /aggiungi la mozzarella[\s\S]*a crudo con la bresaola[\s\S]*rucola[\s\S]*grana/i],
+      ['Fichi, crudo e gorgonzola', /senza gorgonzola, fichi e prosciutto crudo/i,
+        /aggiungi il gorgonzola[\s\S]*a crudo con i fichi freschi[\s\S]*solo in stagione[\s\S]*prosciutto crudo/i],
+      ['Peperoni, salsiccia e cipolla',
+        /sugo, i peperoni[\s\S]*cipolla[\s\S]*salsiccia/i,
+        /se la usi, aggiungi la mozzarella/i],
+      ['Cacio e pepe in teglia', /senza formaggi e pepe/i,
+        /mozzarella leggera[\s\S]*a crudo con pecorino[\s\S]*pepe nero/i],
+    ];
+    for (const [name, firstRe, secondRe] of expectSteps) {
+      const st = stepsOf(name);
+      check(firstRe.test(st[1].text), 'pizza ' + name + ': primo tempo inatteso: ' + st[1].text);
+      check(secondRe.test(st[2].text), 'pizza ' + name + ': secondo tempo inatteso: ' + st[2].text);
+    }
+    /* Ricerca: i nuovi condimenti devono essere trovabili dalla home.
+       variantSearchText indicizza nome variante + ingredienti. */
+    check(index.includes('variantSearchText') && /PIZZA_VARIANTS/.test(index),
+      'pizza: ricerca varianti non collegata a PIZZA_VARIANTS');
+    const variantHay = (PIZZA_VARIANTS || []).map(v =>
+      (v.name + ' ' + (v.ingredients || []).map(i => i.name).join(' ')).toLowerCase()).join('\n');
+    for (const term of ['pistacchio', 'burrata', 'mortadella', 'porchetta', 'porcini',
+                        'taggiasche', 'carbonara', 'guanciale', 'gorgonzola', 'taleggio',
+                        'scamorza affumicata', 'speck', 'nduja', 'stracciatella', 'radicchio',
+                        'asparagi', 'robiola', 'gamberi', 'bresaola', 'fichi',
+                        'cacio e pepe', 'melanzane', 'ricotta salata'])
+      check(variantHay.includes(term), 'pizza: ricerca "' + term + '" non trova nessuna variante');
+
+  }
+}
+
 if (errors > 0) { console.error('check: ' + errors + ' errori'); process.exit(1); }
 console.log('check: OK — ' + recipes.length + ' ricette, ' +
   Object.keys(images).length + ' foto specifiche (una per ricetta, per id, nessuna duplicata).');
