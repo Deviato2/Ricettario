@@ -1,5 +1,8 @@
 name: Build APK
 
+# Push su main: build + pubblicazione nella release rolling apk-latest.
+# workflow_dispatch su un branch: build di prova, solo artifact, la release
+# buona non viene toccata (pubblicazione attiva solo da main).
 on:
   push:
     branches: [main]
@@ -7,6 +10,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: build-apk
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -22,7 +29,7 @@ jobs:
           node-version: 22
           cache: npm
 
-      - name: Controlli pre-build (ricette, foto, sintassi)
+      - name: Controlli pre-build (ricette, foto, sintassi, aggiornamenti)
         run: node scripts/check.js
 
       - name: Java 21
@@ -40,15 +47,35 @@ jobs:
       - name: Installa le dipendenze
         run: npm install --no-audit --no-fund
 
-      - name: Chiave di firma provvisoria (dal file base64 nel repo)
+      # La chiave di firma NON sta nel repo: viene ricostruita dai Secrets.
+      # I valori non vengono mai stampati; se mancano, la build si ferma qui.
+      - name: Chiave di firma dai GitHub Secrets
+        env:
+          SIGNING_KEYSTORE_B64: ${{ secrets.SIGNING_KEYSTORE_B64 }}
+          SIGNING_KEYSTORE_PASSWORD: ${{ secrets.SIGNING_KEYSTORE_PASSWORD }}
         run: |
-          base64 -d keystore/ricettario.p12.b64 > keystore/ricettario.p12
-          echo "Chiave di firma provvisoria ricostruita."
+          if [ -z "$SIGNING_KEYSTORE_B64" ] || [ -z "$SIGNING_KEYSTORE_PASSWORD" ]; then
+            echo "ERRORE: mancano i Secrets SIGNING_KEYSTORE_B64 / SIGNING_KEYSTORE_PASSWORD (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+          mkdir -p keystore
+          printf '%s' "$SIGNING_KEYSTORE_B64" | tr -d ' \t\r\n' | base64 -d > keystore/ricettario.p12
+          chmod 600 keystore/ricettario.p12
+          if [ ! -s keystore/ricettario.p12 ]; then
+            echo "ERRORE: keystore ricostruito vuoto (Secret SIGNING_KEYSTORE_B64 non valido?)."
+            exit 1
+          fi
+          if ! keytool -list -keystore keystore/ricettario.p12 -storetype PKCS12 \
+                -storepass "$SIGNING_KEYSTORE_PASSWORD" > /dev/null 2>&1; then
+            echo "ERRORE: la password in SIGNING_KEYSTORE_PASSWORD non apre la chiave in SIGNING_KEYSTORE_B64."
+            exit 1
+          fi
+          echo "Chiave di firma ricostruita dai Secrets e verificata (stessa chiave di sempre)."
 
       - name: Crea il progetto Android
         run: npx cap add android
 
-      - name: Personalizza (icona, splash, firma, versione)
+      - name: Personalizza (icona, splash, firma, versione, aggiornamenti)
         run: node scripts/patch-android.js
 
       - name: Copia l'app nel progetto
@@ -59,10 +86,19 @@ jobs:
         env:
           RICETTARIO_VERSION_CODE: ${{ github.run_number }}
           RICETTARIO_VERSION_NAME: 1.${{ github.run_number }}
+          SIGNING_KEYSTORE_PASSWORD: ${{ secrets.SIGNING_KEYSTORE_PASSWORD }}
         run: ./gradlew assembleRelease --no-daemon --stacktrace
 
       - name: Prepara il file
         run: cp android/app/build/outputs/apk/release/app-release.apk Ricettario.apk
+
+      # Impronta pubblica del certificato di firma: deve restare identica tra
+      # una build e l'altra, cosi' gli aggiornamenti si installano sopra.
+      - name: Verifica firma APK
+        run: |
+          APKSIGNER=$(ls /usr/local/lib/android/sdk/build-tools/*/apksigner | sort -V | tail -1)
+          "$APKSIGNER" verify --print-certs Ricettario.apk | grep -i "SHA-256" || true
+          ls -lh Ricettario.apk
 
       - name: Salva l'APK tra i risultati della build
         uses: actions/upload-artifact@v4
@@ -70,18 +106,24 @@ jobs:
           name: Ricettario
           path: Ricettario.apk
 
+      # Il titolo contiene "build N": l'app lo legge per capire se c'e' un
+      # aggiornamento (confronto con la build installata).
       - name: Pubblica nelle Releases (tag apk-latest)
         if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG="apk-latest"
+          TITLE="Chef in Tasca - APK (build ${{ github.run_number }})"
+          NOTES="build: ${{ github.run_number }}
+
+          APK pronto da installare: scarica Ricettario.apk dal telefono e installalo. Le versioni successive si installano sopra senza perdere note, menu e lista svuota-frigo. Dalla build con gli aggiornamenti in-app, le nuove versioni arrivano con un avviso dentro l'app."
           if gh release view "$TAG" > /dev/null 2>&1; then
             gh release upload "$TAG" Ricettario.apk --clobber
-            gh release edit "$TAG" --title "Chef in Tasca - APK (build ${{ github.run_number }})"
+            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES"
           else
             gh release create "$TAG" Ricettario.apk \
-              --title "Chef in Tasca - APK (build ${{ github.run_number }})" \
-              --notes "APK pronto da installare: scarica Ricettario.apk dal telefono e installalo. Le versioni successive si installano sopra senza perdere note, approvazioni e lista svuota-frigo." \
+              --title "$TITLE" \
+              --notes "$NOTES" \
               --latest
           fi
