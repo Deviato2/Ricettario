@@ -985,16 +985,63 @@ function renderCatChips(){
   $("cat-chips").querySelectorAll("[data-cat]").forEach(btn =>
     btn.addEventListener("click", () => { state.category = btn.dataset.cat; renderCatChips(); renderHome(); }));
 }
+/* I tag nei dati sono un array; se una futura ricetta li avesse come
+   stringa "a, b, c" la ricerca (e la scheda) non devono rompersi. */
+function tagsList(recipe){
+  if(Array.isArray(recipe.tags)) return recipe.tags;
+  if(typeof recipe.tags === "string")
+    return recipe.tags.split(",").map(s => s.trim()).filter(Boolean);
+  return [];
+}
+/* Testo cercabile delle varianti: condimenti pizza e varianti generiche
+   (nome variante + suoi ingredienti), così "tonno" trova anche la pizza. */
+function variantSearchText(recipe){
+  const vars = Array.isArray(recipe.variants) && recipe.variants.length
+    ? recipe.variants
+    : (String(recipe.id) === "118" ? PIZZA_VARIANTS : []);
+  return vars.map(v => (v.name || "") + " " +
+    (v.ingredients || []).map(i => i.name).join(" ")).join(" ");
+}
+function searchFields(recipe){
+  return {
+    title: normalize(recipe.title),
+    tags: normalize(tagsList(recipe).join(" ")),
+    ingredients: normalize((recipe.ingredients || []).map(i => i.name).join(" ") +
+      " " + variantSearchText(recipe)),
+    description: normalize(recipe.description || "")
+  };
+}
 function filteredRecipes(){
   const q = normalize(state.query);
-  const list = RECIPES.filter(r => {
-    if(state.category !== "tutte" && r.category !== state.category) return false;
-    if(state.vegOnly && !r.vegetarian) return false;
-    if(!q) return true;
-    const hay = normalize(r.title + " " + (r.description || "") + " " +
-      (r.tags || []).join(" ") + " " + (r.ingredients || []).map(i => i.name).join(" "));
-    return q.split(" ").every(word => hay.indexOf(word) !== -1);
+  const words = q ? q.split(" ") : [];
+  const scored = [];
+  RECIPES.forEach((r, idx) => {
+    if(state.category !== "tutte" && r.category !== state.category) return;
+    if(state.vegOnly && !r.vegetarian) return;
+    if(!q){ scored.push({r: r, idx: idx, score: 0}); return; }
+    const f = searchFields(r);
+    const hay = f.title + " " + f.description + " " + f.tags + " " + f.ingredients;
+    if(!words.every(word => hay.indexOf(word) !== -1)) return;
+    /* Rilevanza: titolo (parola intera > sottostringa) > tag > ingredienti
+       > descrizione; a parità resta l'ordine originale delle ricette. */
+    let score = 0;
+    if(f.title === q) score += 1000;
+    else if(f.title.indexOf(q) === 0) score += 500;
+    else if(f.title.indexOf(q) !== -1) score += 250;
+    const titleWords = f.title.split(" ");
+    words.forEach(word => {
+      if(titleWords.indexOf(word) !== -1) score += 150;
+      else if(titleWords.some(w => w.indexOf(word) === 0)) score += 80;
+      else if(f.title.indexOf(word) !== -1) score += 40;
+      if(f.tags.indexOf(word) !== -1) score += 30;
+      if(f.ingredients.indexOf(word) !== -1) score += 20;
+      if(f.description.indexOf(word) !== -1) score += 5;
+    });
+    scored.push({r: r, idx: idx, score: score});
   });
+  const list = (q && state.sort === "default"
+    ? scored.slice().sort((a, b) => b.score - a.score || a.idx - b.idx)
+    : scored).map(x => x.r);
   // Pizza: valori per teglia intera; per ordinare usa il quarto di teglia
   const pk = r => String(r.id) === "118" ? (r.kcalPerServing||0)/4 : (r.kcalPerServing??9999);
   const pp = r => String(r.id) === "118" ? (r.proteinPerServing||0)/4 : (r.proteinPerServing||0);
@@ -1394,7 +1441,7 @@ function renderDetail(recipe){
     ["Tempo totale", esc(recipe.totalMinutes || "—") + " min", ""],
     ["Dosi base", esc(recipe.baseServings || "—") + (isPizzaRecipe(recipe) ? " teglia grande" : " persone"), "scalabili qui sotto"],
     ["Categoria", esc(CAT_LABEL[recipe.category] || recipe.category || "—"),
-      (recipe.tags || []).join(" · ")],
+      tagsList(recipe).join(" · ")],
     recipe.pressureMinutes
       ? ["Pentola a pressione", esc(recipe.pressureMinutes) + " min", recipe.pressureNote || ""]
       : ["Ingredienti", effectiveIngredients(recipe).length + " voci", "checklist qui sotto"],

@@ -45,6 +45,10 @@ for (const r of recipes) {
   check(typeof r.kcalPerServing === 'number' && r.kcalPerServing > 0, 'kcal mancanti: ' + r.title);
   check(typeof r.proteinPerServing === 'number' && r.proteinPerServing >= 0, 'proteine mancanti: ' + r.title);
   check(typeof r.vegetarian === 'boolean', 'flag vegetariano mancante: ' + r.title);
+  /* Regressione ricerca 2026-12-30: 15 ricette avevano tags come stringa
+     "a, b, c" e (tags).join() rompeva ogni ricerca in home. */
+  check(Array.isArray(r.tags) && r.tags.every(t => typeof t === 'string'),
+    'tags non è un array di stringhe: ' + r.title);
   check(Array.isArray(r.substitutions) && r.substitutions.length >= 2, 'sostituzioni mancanti: ' + r.title);
   check(!('status' in r), 'status approvazione presente nei dati app: ' + r.title);
   if (typeof imageForRecipe === 'function') {
@@ -92,6 +96,47 @@ if (fs.existsSync(indexPath)) {
     check(html.includes(feat), 'funzione mancante in index.html: ' + feat);
   check(!/approvat|da approvare|statusOverride|toggle-status|status-seg|effectiveStatus/i.test(html),
     'index.html contiene ancora riferimenti al workflow di approvazione ricette');
+}
+
+/* Regressione ricerca: simula l'indice di home (titolo effettivo, descrizione,
+   tag, ingredienti) e verifica che le query chiave trovino la ricetta giusta,
+   con il match sul titolo davanti agli altri. La pizza id 118 in app si
+   chiama "Pizza in teglia" (titolo impostato in index.html). */
+{
+  const norm = s => String(s == null ? '' : s).toLowerCase()
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const effTitle = r => String(r.id) === '118' ? 'Pizza in teglia' : r.title;
+  const search = q => {
+    const words = norm(q).split(' ');
+    return recipes
+      .map((r, idx) => {
+        const title = norm(effTitle(r));
+        const hay = title + ' ' + norm(r.description || '') + ' ' +
+          norm((Array.isArray(r.tags) ? r.tags : []).join(' ')) + ' ' +
+          norm((r.ingredients || []).map(i => i.name).join(' '));
+        if (!words.every(w => hay.indexOf(w) !== -1)) return null;
+        const titleWords = title.split(' ');
+        let score = title === norm(q) ? 1000 : (title.indexOf(norm(q)) === 0 ? 500 : 0);
+        words.forEach(w => { if (titleWords.includes(w)) score += 150; });
+        return { r, idx, score };
+      })
+      .filter(Boolean)
+      .sort((a, b) => b.score - a.score || a.idx - b.idx)
+      .map(x => effTitle(x.r));
+  };
+  const expectFirst = [
+    ['pizza', 'Pizza in teglia'],
+    ['teglia', 'Pizza in teglia'],
+    ['Pizza in teglia', 'Pizza in teglia'],
+    ['carbonara', 'Carbonara'],
+    ['besciamella', 'Besciamella classica'],
+  ];
+  for (const [q, first] of expectFirst)
+    check(search(q)[0] === first,
+      'ricerca "' + q + '": primo risultato atteso "' + first + '", trovato "' + (search(q)[0] || 'nessuno') + '"');
+  for (const q of ['pollo', 'tonno', 'guanciale', 'post-turno'])
+    check(search(q).length > 0, 'ricerca "' + q + '": nessun risultato');
 }
 
 if (errors > 0) { console.error('check: ' + errors + ' errori'); process.exit(1); }

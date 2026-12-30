@@ -17664,7 +17664,12 @@ window.RECIPES = [
    }
   ],
   "notes": "Sale e pepe q.b. Se la porti al lavoro, rucola e pomodorini vanno aggiunti all'ultimo.",
-  "tags": "post-turno, veloce, proteico, senza cottura quasi",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "proteico",
+   "senza cottura quasi"
+  ],
   "kcalPerServing": 470,
   "proteinPerServing": 44,
   "vegetarian": false,
@@ -17772,7 +17777,12 @@ window.RECIPES = [
    }
   ],
   "notes": "La fiamma bassa è tutto: se le uova si asciugano, diventano gomma. Sale e pepe q.b.",
-  "tags": "post-turno, veloce, proteico, vegetariano",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "proteico",
+   "vegetariano"
+  ],
   "kcalPerServing": 500,
   "proteinPerServing": 32,
   "vegetarian": true,
@@ -17880,7 +17890,13 @@ window.RECIPES = [
    }
   ],
   "notes": "Se il sugo si asciuga troppo, aggiungi acqua calda a cucchiaiate: deve restare cremoso, non asciutto. Sale e pepe q.b.",
-  "tags": "post-turno, veloce, vegetariano, legumi, piatto unico",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "vegetariano",
+   "legumi",
+   "piatto unico"
+  ],
   "kcalPerServing": 580,
   "proteinPerServing": 28,
   "vegetarian": true,
@@ -17988,7 +18004,12 @@ window.RECIPES = [
    }
   ],
   "notes": "Gli gnocchi nel sugo assorbono sapore e sporchi una pentola sola. Se si attaccano, un goccio d'acqua in più. Sale e pepe q.b.",
-  "tags": "post-turno, veloce, proteico, una pentola",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "proteico",
+   "una pentola"
+  ],
   "kcalPerServing": 615,
   "proteinPerServing": 40,
   "vegetarian": false,
@@ -18096,7 +18117,12 @@ window.RECIPES = [
    }
   ],
   "notes": "Lo yogurt va sempre fuori dal fuoco e a padella non bollente. Sale, pepe e peperoncino q.b.",
-  "tags": "post-turno, veloce, proteico, curry",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "proteico",
+   "curry"
+  ],
   "kcalPerServing": 555,
   "proteinPerServing": 54,
   "vegetarian": false,
@@ -18204,7 +18230,13 @@ window.RECIPES = [
    }
   ],
   "notes": "La platessa cuoce in un attimo: meglio un minuto in meno che in più. Sale e pepe q.b.",
-  "tags": "post-turno, veloce, proteico, leggero, pesce",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "proteico",
+   "leggero",
+   "pesce"
+  ],
   "kcalPerServing": 420,
   "proteinPerServing": 40,
   "vegetarian": false,
@@ -18314,7 +18346,13 @@ window.RECIPES = [
    }
   ],
   "notes": "Il contrasto ceci caldi e rucola fresca è il punto della ricetta: non prepararla troppo in anticipo. Sale e pepe q.b.",
-  "tags": "post-turno, veloce, proteico, legumi, senza quasi cottura",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "proteico",
+   "legumi",
+   "senza quasi cottura"
+  ],
   "kcalPerServing": 420,
   "proteinPerServing": 36,
   "vegetarian": false,
@@ -18422,7 +18460,12 @@ window.RECIPES = [
    }
   ],
   "notes": "Non girarla: coperta e a fuoco basso viene alta e morbida senza rompersi. Sale e pepe q.b.",
-  "tags": "post-turno, veloce, proteico, vegetariano",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "proteico",
+   "vegetariano"
+  ],
   "kcalPerServing": 490,
   "proteinPerServing": 37,
   "vegetarian": true,
@@ -18525,7 +18568,12 @@ window.RECIPES = [
    }
   ],
   "notes": "I gamberi vanno tolti appena cambiano colore: un minuto in più e diventano gommosi. Sale e pepe q.b.",
-  "tags": "post-turno, veloce, proteico, pesce",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "proteico",
+   "pesce"
+  ],
   "kcalPerServing": 500,
   "proteinPerServing": 38,
   "vegetarian": false,
@@ -18640,7 +18688,11 @@ window.RECIPES = [
    }
   ],
   "notes": "Se l'impasto è troppo morbido, aggiungi un cucchiaio di pangrattato e aspetta 2 minuti. Sale e pepe q.b.",
-  "tags": "post-turno, veloce, proteico",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "proteico"
+  ],
   "kcalPerServing": 460,
   "proteinPerServing": 43,
   "vegetarian": false,
@@ -18748,7 +18800,12 @@ window.RECIPES = [
    }
   ],
   "notes": "Il tofu croccante vuole superficie asciutta e padella calda: se è bagnato, si lessa invece di rosolare. Sale con cautela, la soia è già salata.",
-  "tags": "post-turno, veloce, vegetariano, proteico",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "vegetariano",
+   "proteico"
+  ],
   "kcalPerServing": 515,
   "proteinPerServing": 31,
   "vegetarian": true,
@@ -18856,7 +18913,13 @@ window.RECIPES = [
    }
   ],
   "notes": "La pelle croccante si fa non toccando il filetto: padella calda, pelle asciutta, pazienza. Sale e pepe q.b.",
-  "tags": "post-turno, veloce, proteico, pesce, senza forno",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "proteico",
+   "pesce",
+   "senza forno"
+  ],
   "kcalPerServing": 570,
   "proteinPerServing": 40,
   "vegetarian": false,
@@ -18971,7 +19034,13 @@ window.RECIPES = [
    }
   ],
   "notes": "Controlla le uova dal minuto 5: il tuorlo morbido è metà del piatto. Sale e pepe q.b.",
-  "tags": "post-turno, veloce, vegetariano, una padella, legumi",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "vegetariano",
+   "una padella",
+   "legumi"
+  ],
   "kcalPerServing": 615,
   "proteinPerServing": 33,
   "vegetarian": true,
@@ -19081,7 +19150,13 @@ window.RECIPES = [
    }
   ],
   "notes": "Sciacquare la quinoa toglie il retrogusto amaro: non saltare il passaggio. Sale e pepe q.b.",
-  "tags": "post-turno, veloce, vegetariano, legumi, schiscetta",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "vegetariano",
+   "legumi",
+   "schiscetta"
+  ],
   "kcalPerServing": 600,
   "proteinPerServing": 24,
   "vegetarian": true,
@@ -19170,7 +19245,14 @@ window.RECIPES = [
    }
   ],
   "notes": "Con i frutti di bosco surgelati scongelati viene anche più cremosa, e costa meno.",
-  "tags": "post-turno, veloce, proteico, vegetariano, colazione, senza cottura",
+  "tags": [
+   "post-turno",
+   "veloce",
+   "proteico",
+   "vegetariano",
+   "colazione",
+   "senza cottura"
+  ],
   "kcalPerServing": 370,
   "proteinPerServing": 30,
   "vegetarian": true,
