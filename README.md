@@ -14,14 +14,27 @@ incorporate nell'app, nessun server.
 
 - **Home con foto** appetitose su ogni card, ricerca per nome o ingrediente
 - **Categorie**: antipasti, primi, secondi, contorni, piatti unici, colazioni,
-  dolci, basi, analcolici; filtro **solo vegetariane** e ordinamento per
-  proteine, kcal, rapporto proteine/kcal o tempo
+  dolci, basi, analcolici; ordinamento per proteine, kcal, rapporto
+  proteine/kcal o tempo
+- **Filtri rapidi combinabili** (AND tra loro, con ricerca e categoria):
+  più di 30 g di proteine, meno di 500 kcal, meno di 20 minuti, pentola a
+  pressione, vegetariane; conteggio risultati, **Azzera filtri** e stato
+  salvato sul telefono
+- **Di stagione**: badge sulle card e filtro per mese (corrente o scelto)
+  con gli ingredienti principali freschi del periodo in Italia — zucca,
+  funghi e radicchio in autunno/inverno, pomodori, zucchine e melanzane in
+  estate; passata, surgelati e dispensa non contano, le ricette neutre non
+  hanno badge. Per la pizza contano i condimenti delle varianti
 - **Scheda ricetta** con foto grande, **dosi scalabili** cambiando il numero
-  di persone, checklist ingredienti, **lista della spesa copiabile**
+  di persone, checklist ingredienti, **lista della spesa copiabile** e
+  **Condividi / Copia ricetta / Stampa-PDF**: scheda pulita con ingredienti
+  scalati per le persone scelte (variante pizza inclusa) e procedimento,
+  via condivisione di sistema quando disponibile
 - **Pizza in teglia** in una sola scheda con selettore di condimento
-  (Margherita, Marinara, Napoli, Tonno e cipolla, Diavola, Capricciosa,
-  Quattro formaggi, Ortolana, Prosciutto e funghi, Salsiccia e friarielli,
-  Patate e rosmarino): impasto unico, cambiano solo gli ingredienti del
+  (**35 condimenti**, dalla Margherita alla Carbonara in teglia, con
+  cottura in due tempi: base prima nella parte bassa del forno, mozzarella
+  e condimenti delicati solo negli ultimi 5 minuti nella parte alta):
+  impasto unico, cambiano solo gli ingredienti del
   condimento, anche in checklist e lista della spesa. Impasto no-knead
   senza olio (farina forte 500 g, acqua 375 ml, lievito secco 3 g oppure
   fresco 7 g, sale 10 g; circa 888 g per 1 teglia grande) con
@@ -40,6 +53,12 @@ incorporate nell'app, nessun server.
   funzionano sempre, anche offline)
 - **Note personali** e pulsante **"L'ho fatta!"** (registro personale delle
   volte che hai cucinato una ricetta), salvati sul telefono
+- **Backup dei tuoi dati** in fondo alla home: esporta un file JSON
+  (scaricabile o condivisibile) con note personali, «L'ho fatta», checklist,
+  porzioni salvate, menù settimanale, svuota-frigo, variante pizza e
+  impostazioni; l'import da file valida il backup, mostra un riepilogo e
+  chiede conferma, con scelta **Unisci** (non perde niente) o
+  **Sostituisci**
 - **Svuota-frigo**: chip ingredienti con suggerimenti, marcatura "in
   scadenza", lista salvata, risultati ordinati per copertura con cosa manca;
   matching in italiano con sinonimi (pollo → cosce/pollo a pezzi, pomodoro →
@@ -75,6 +94,11 @@ resta in silenzio e l'app funziona offline come sempre.
   `images-1.js`…`images-8.js` con le foto incorporate in base64, così
   funziona tutto offline; le foto sono divise in più file perché un unico
   file era troppo grande da pubblicare sul repository).
+- **Novità nel banner di aggiornamento**: oltre al numero di build, l'app
+  mostra i punti elenco in parole semplici dalle note della release o,
+  in mancanza, dalla prima sezione di `CHANGELOG.md` nel repo (letto via
+  raw GitHub); offline o senza changelog il banner resta quello classico.
+  A ogni nuova build va aggiornata la prima sezione di `CHANGELOG.md`.
 - Il progetto Android viene generato in CI con `npx cap add android` e
   personalizzato da `scripts/patch-android.js` (icona, splash, firma,
   versione). `scripts/check.js` verifica prima della build che le ricette

@@ -335,6 +335,172 @@ if (fs.existsSync(indexPath)) {
   }
 }
 
+/* Regressioni lavori 2, 9, 10, 11, 12 (2026-12-31): backup/ripristino,
+   condividi ricetta, filtri rapidi, stagionalita, novita aggiornamento.
+   Esegue la logica pura del primo script inline in un contesto finto. */
+{
+  const index = fs.readFileSync(path.join(WWW, 'index.html'), 'utf8');
+  for (const id of ['backup-export', 'backup-share', 'backup-import', 'backup-file',
+                    'backup-modal', 'backup-merge', 'backup-replace',
+                    'quick-filters', 'season-toggle', 'season-month', 'season-hint',
+                    'reset-filters', 'update-news', 'print-sheet'])
+    check(index.includes('id="' + id + '"'), 'index.html: manca #' + id);
+  for (const q of ['protein', 'kcal', 'time', 'pressure', 'veg'])
+    check(index.includes('data-quick="' + q + '"'),
+      'index.html: manca il filtro rapido ' + q);
+  for (const id of ['share-recipe', 'copy-recipe', 'print-recipe'])
+    check(index.includes('id="' + id + '"') || index.includes('id=\\"' + id + '\\"') ||
+          index.includes(id), 'index.html: manca pulsante ' + id);
+  check(index.includes('CHANGELOG.md'), 'index.html: changelog repo non letto');
+  const changelogPath = path.join(ROOT, 'CHANGELOG.md');
+  check(fs.existsSync(changelogPath), 'manca CHANGELOG.md nel repo');
+
+  const scripts = [...index.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)]
+    .map(m => m[1]);
+  const logicSandbox = { window: {}, console };
+  vm.createContext(logicSandbox);
+  vm.runInContext(scripts[0], logicSandbox, { filename: 'logic.js' });
+  const L = logicSandbox.window.RicettarioLogic;
+  check(!!L, 'RicettarioLogic non esportata');
+  const byTitle = t => recipes.find(r => r.title === t);
+
+  /* 10 Filtri rapidi: AND, soglie strette, pizza per quarto di teglia */
+  const protVeg = recipes.filter(r => L.quickFilterMatch(r, ['protein', 'veg']));
+  check(protVeg.length > 0 && protVeg.every(r => r.vegetarian &&
+        (String(r.id) === '118' ? r.proteinPerServing / 4 : r.proteinPerServing) > 30),
+    'filtri: proteine+vegetariane non in AND o soglia sbagliata');
+  check(recipes.filter(r => L.quickFilterMatch(r, ['pressure'])).length >= 20,
+    'filtri: pentola a pressione trova troppo poco');
+  check(recipes.filter(r => L.quickFilterMatch(r, ['time']))
+        .every(r => r.totalMinutes < 20),
+    'filtri: <20 minuti include ricette piu lunghe');
+  check(recipes.filter(r => L.quickFilterMatch(r, ['kcal']))
+        .every(r => (String(r.id) === '118' ? r.kcalPerServing / 4 : r.kcalPerServing) < 500),
+    'filtri: <500 kcal include ricette sopra soglia');
+  const combo = recipes.filter(r =>
+    L.quickFilterMatch(r, ['protein', 'kcal', 'time', 'veg']));
+  check(combo.every(r => L.quickFilterMatch(r, ['protein']) &&
+        L.quickFilterMatch(r, ['kcal']) && L.quickFilterMatch(r, ['time'])),
+    'filtri: la combinazione deve restringere, non allargare');
+
+  /* 11 Stagionalita: mese giusto, conservati esclusi, neutre senza badge */
+  const risottoZucca = byTitle('Risotto zucca e funghi in pentola a pressione');
+  check(L.seasonalIngredients(risottoZucca.ingredients, risottoZucca.title, 12)
+        .includes('zucca'),
+    'stagione: zucca deve essere di stagione a dicembre');
+  check(L.seasonalIngredients(risottoZucca.ingredients, risottoZucca.title, 10)
+        .includes('funghi'),
+    'stagione: funghi devono essere di stagione a ottobre');
+  check(!L.seasonalIngredients(risottoZucca.ingredients, risottoZucca.title, 7).length,
+    'stagione: risotto zucca/funghi non e estivo');
+  const panzanella = byTitle('Panzanella');
+  check(L.seasonalIngredients(panzanella.ingredients, panzanella.title, 7)
+        .includes('pomodori'),
+    'stagione: pomodori freschi di stagione a luglio');
+  check(!L.seasonalIngredients(panzanella.ingredients, panzanella.title, 12)
+        .includes('pomodori'),
+    'stagione: pomodori freschi non di stagione a dicembre');
+  check(!L.seasonalIngredients(
+        [{ name: 'Passata di pomodoro', qty: 400, unit: 'g' }], 'Sugo', 7).length,
+    'stagione: la passata non deve dare il badge');
+  check(!L.seasonalIngredients(
+        [{ name: 'Piselli surgelati', qty: 300, unit: 'g' }], 'Piselli', 5).length,
+    'stagione: i surgelati non devono dare il badge');
+  check(!L.seasonalIngredients(
+        [{ name: 'Basilico fresco', qty: null, unit: 'q.b.' }], 'Pasta al sugo', 7).length,
+    'stagione: basilico q.b. fuori titolo non e ingrediente principale');
+  const carbonara = byTitle('Carbonara');
+  check([1, 4, 7, 10].every(m =>
+        !L.seasonalIngredients(carbonara.ingredients, carbonara.title, m).length),
+    'stagione: la carbonara e neutra, niente badge');
+  const decCount = recipes.filter(r =>
+    L.seasonalIngredients(r.ingredients, r.title, 12).length).length;
+  check(decCount >= 15 && decCount <= 80,
+    'stagione: conteggio dicembre fuori range sensato: ' + decCount);
+
+  /* 2 Backup: export -> modifica -> import, unione senza perdite */
+  const exported = {
+    app: 'chef-in-tasca', version: 1, exportedAt: '2026-12-31T00:00:00.000Z',
+    data: {
+      personalNotes: { '1': 'meno sale', '118': 'teglia 30x40' },
+      cooked: { '1': { count: 3, last: '2026-12-20T00:00:00.000Z' } },
+      checked: { '1': [0, 2] }, servings: { '1': 6 },
+      menu: [{ id: 1, servings: 2, day: 'Lunedì' }],
+      fridge: [{ name: 'zucca', expiring: true }],
+      pizzaVariant: 'Diavola',
+      tonight: { time: 30, protein: 30, kcal: 0, veg: true, expiring: false },
+      homeFilters: { quick: ['protein', 'veg', 'bogus'], category: 'primi',
+                     sort: 'protein', seasonOn: true, seasonMonth: 12 },
+      extra: { futureSetting: { x: 1 }, updateDismissedBuild: 999 }
+    }
+  };
+  const validated = L.validateBackup(JSON.parse(JSON.stringify(exported)));
+  check(validated.ok, 'backup: export valido rifiutato');
+  check(validated.data.homeFilters.quick.join(',') === 'protein,veg',
+    'backup: filtri non validi non scartati');
+  check(!('updateDismissedBuild' in (validated.data.extra || {})),
+    'backup: extra non deve portare updateDismissedBuild');
+  const current = {
+    personalNotes: { '2': 'nota da tenere' },
+    cooked: { '1': { count: 5, last: '2026-12-28T00:00:00.000Z' } },
+    menu: [{ id: 2, servings: 4, day: 'Libera' }],
+    fridge: [{ name: 'Zucca', expiring: false }, { name: 'uova', expiring: false }]
+  };
+  const merged = L.mergeBackupData(current, validated.data, 'merge');
+  check(merged.personalNotes['2'] === 'nota da tenere' &&
+        merged.personalNotes['1'] === 'meno sale',
+    'backup: unione note perde dati');
+  check(merged.cooked['1'].count === 5,
+    'backup: unione L ho fatta deve tenere il conteggio piu alto');
+  check(merged.menu.length === 2, 'backup: unione menu perde voci');
+  check(merged.fridge.length === 2 &&
+        merged.fridge.find(f => /zucca/i.test(f.name)).expiring === true,
+    'backup: unione frigo deve dedurre e tenere la scadenza');
+  check(merged.pizzaVariant === 'Diavola', 'backup: variante pizza persa');
+  const replaced = L.mergeBackupData(current, validated.data, 'replace');
+  check(!('2' in replaced.personalNotes) && replaced.personalNotes['1'] === 'meno sale',
+    'backup: sostituzione note sbagliata');
+  check(!L.validateBackup({ app: 'altro', version: 1, data: {} }).ok,
+    'backup: file di altra app accettato');
+  check(!L.validateBackup({ app: 'chef-in-tasca', version: 99, data: {} }).ok,
+    'backup: versione futura accettata');
+  check(!L.validateBackup('non un oggetto').ok,
+    'backup: input non oggetto accettato');
+  const sum = L.backupSummary(validated.data);
+  check(sum.note === 2 && sum.menu === 1 && sum.frigo === 1,
+    'backup: riepilogo conteggi sbagliato');
+
+  /* 9 Condividi: dosi scalate, variante, step, niente etichette interne */
+  const pizza = recipes.find(r => String(r.id) === '118');
+  const shareText = L.recipeShareText(
+    Object.assign({}, pizza, { title: 'Pizza in teglia', baseServings: 1 }),
+    2,
+    [{ group: 'Per condire — Diavola', name: 'Salame piccante', note: '', qty: 100, unit: 'g' },
+     { group: 'Per condire — Diavola', name: 'Fiordilatte', note: 'sgocciolato', qty: 300, unit: 'g' }],
+    [{ title: 'Primo tempo', text: 'Solo il sugo, parte bassa 5-7 minuti.' },
+     { title: 'Secondo tempo', text: 'Mozzarella e salame, ultimi 5 minuti in alto.' }],
+    'Diavola');
+  check(shareText.includes('Pizza in teglia — Diavola'), 'share: variante assente');
+  check(shareText.includes('200 g Salame piccante'),
+    'share: dose non scalata per 2 teglie: ' + shareText.split('\n').slice(0, 8).join(' / '));
+  check(shareText.includes('1. Primo tempo') && shareText.includes('2. Secondo tempo'),
+    'share: step assenti o non numerati');
+  check(!/approv|status|da provare/i.test(shareText),
+    'share: etichette interne nella scheda condivisa');
+
+  /* 12 Novita: parsing changelog e note release, fallback vuoto */
+  if (fs.existsSync(changelogPath)) {
+    const news = L.parseChangelog(fs.readFileSync(changelogPath, 'utf8'));
+    check(news.length >= 3, 'changelog: prima sezione senza punti elenco');
+    check(news.every(n => n.length <= 220), 'changelog: punti troppo lunghi');
+  }
+  check(L.parseReleaseNotes('build: 103\n\nNovità:\n- Prima cosa\n- Seconda cosa')
+        .join('|') === 'Prima cosa|Seconda cosa',
+    'changelog: parsing note release sbagliato');
+  check(L.parseChangelog('').length === 0 && L.parseReleaseNotes('').length === 0,
+    'changelog: fallback vuoto non pulito');
+}
+
 if (errors > 0) { console.error('check: ' + errors + ' errori'); process.exit(1); }
 console.log('check: OK — ' + recipes.length + ' ricette, ' +
   Object.keys(images).length + ' foto specifiche (una per ricetta, per id, nessuna duplicata).');

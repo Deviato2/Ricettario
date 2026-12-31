@@ -389,6 +389,60 @@ ul.shop .nm{flex:1;min-width:0}
 .update-sheet ol li{margin:7px 0}
 .update-sheet .btn-row{margin-top:18px}
 @media(max-width:420px){.update-banner{padding:16px 14px;gap:11px}.update-ico{width:42px;height:42px}}
+.update-news{margin:10px 0 2px;padding:12px 14px 12px 32px;background:rgba(255,255,255,.55);
+  border:1px solid #D8E2B8;border-radius:14px;color:var(--ink);font-size:14.5px}
+.update-news[hidden]{display:none}
+.update-news li{margin:4px 0;overflow-wrap:break-word}
+.update-news-lab{margin:12px 0 0;font-weight:800;color:var(--olive-dark);font-size:13px;
+  letter-spacing:.08em;text-transform:uppercase}
+.update-news-lab[hidden]{display:none}
+
+/* ---------- Filtri rapidi e stagionalita ---------- */
+.quick-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;max-width:100%}
+.quick-row .chip{font-size:14px;padding:8px 13px}
+.season-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;max-width:100%}
+.season-row .sort-sel{flex:0 1 auto;min-width:0}
+.season-hint{flex:1 1 100%;margin:2px 0 0;color:var(--muted);font-size:13.5px;overflow-wrap:break-word}
+.filter-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.reset-filters{min-height:44px;border:0;background:none;color:var(--terra-dark);
+  font:inherit;font-weight:750;font-size:14.5px;padding:8px 6px;text-decoration:underline}
+.reset-filters[hidden]{display:none}
+.badge.season{background:#F3E2C7;color:#7A4A00;border:1px solid #E4C88F}
+.share-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.share-row .btn{min-height:50px;padding:10px 8px;font-size:14.5px;overflow-wrap:break-word}
+@media(min-width:620px){.share-row{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* ---------- Backup dati ---------- */
+.backup-box{margin:18px 0 6px;padding:20px;background:var(--card);border:1px solid #F6E9D8;
+  border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+.backup-box h2{font-family:var(--serif);font-size:21px;margin:0 0 4px}
+.backup-box p{margin:0 0 14px;color:var(--muted);font-size:14.5px;overflow-wrap:break-word}
+.backup-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.backup-actions .btn{min-height:50px;padding:10px 8px;font-size:14.5px;overflow-wrap:break-word}
+.backup-actions .wide{grid-column:1/-1}
+.backup-status{margin:12px 0 0!important;font-weight:650;color:var(--olive-dark)!important}
+.backup-status:empty{display:none}
+.backup-summary{margin:0 0 14px;padding:14px 16px;background:var(--bg2);border-radius:14px;
+  font-size:15px;overflow-wrap:break-word}
+.backup-summary ul{margin:6px 0 0;padding-left:20px}
+.backup-summary li{margin:3px 0}
+
+/* ---------- Scheda pulita per stampa/PDF ---------- */
+#print-sheet{display:none}
+@media print{
+  body{background:#fff!important}
+  .wrap,nav.bottom,#view-cook,.toast,.update-modal{display:none!important}
+  #print-sheet{display:block;color:#222;font-family:Georgia,serif;padding:8mm}
+  #print-sheet h1{font-size:26px;margin:0 0 4px}
+  #print-sheet h2{font-size:17px;margin:20px 0 8px;border-bottom:1px solid #ccc;padding-bottom:4px}
+  #print-sheet .p-meta{color:#555;font-family:sans-serif;font-size:13px;margin:0 0 6px}
+  #print-sheet .p-desc{color:#444;margin:0 0 8px}
+  #print-sheet ul,#print-sheet ol{margin:0;padding-left:22px}
+  #print-sheet li{margin:5px 0}
+  #print-sheet .p-group{font-family:sans-serif;font-weight:700;font-size:12px;
+    letter-spacing:.08em;text-transform:uppercase;color:#777;margin:14px 0 4px}
+  #print-sheet .p-foot{margin-top:24px;color:#888;font-family:sans-serif;font-size:11px}
+}
 </style>
 </head>
 <body>
@@ -410,6 +464,8 @@ ul.shop .nm{flex:1;min-width:0}
       <div class="update-body">
         <h2 id="update-title">Aggiornamento disponibile</h2>
         <p id="update-text"></p>
+        <p class="update-news-lab" id="update-news-lab" hidden>Novità di questa versione</p>
+        <ul class="update-news" id="update-news" hidden></ul>
         <div class="update-progress" id="update-progress" hidden><i id="update-progress-bar"></i></div>
         <div class="update-actions">
           <button class="btn olive" id="update-now">Aggiorna ora</button>
@@ -430,7 +486,6 @@ ul.shop .nm{flex:1;min-width:0}
     <div>
       <div class="chips" id="cat-chips" role="group" aria-label="Filtra per categoria"></div>
       <div class="tools-row">
-        <button class="chip olive" id="veg-toggle" aria-pressed="false">🌱 Solo vegetariane</button>
         <select class="sort-sel" id="sort-sel" aria-label="Ordina ricette">
           <option value="default">Ordine classico</option>
           <option value="protein">Più proteine</option>
@@ -439,8 +494,21 @@ ul.shop .nm{flex:1;min-width:0}
           <option value="time">Più veloci</option>
         </select>
       </div>
+      <div class="quick-row" id="quick-filters" role="group" aria-label="Filtri rapidi combinabili">
+        <button class="chip" data-quick="protein" aria-pressed="false">💪 Più di 30 g proteine</button>
+        <button class="chip" data-quick="kcal" aria-pressed="false">🔥 Meno di 500 kcal</button>
+        <button class="chip" data-quick="time" aria-pressed="false">⏱ Meno di 20 minuti</button>
+        <button class="chip" data-quick="pressure" aria-pressed="false">♨ Pentola a pressione</button>
+        <button class="chip olive" id="veg-toggle" data-quick="veg" aria-pressed="false">🌱 Vegetariane</button>
+      </div>
+      <div class="season-row">
+        <button class="chip" id="season-toggle" aria-pressed="false">🍂 Di stagione</button>
+        <select class="sort-sel" id="season-month" aria-label="Mese per il filtro di stagione"></select>
+        <p class="season-hint" id="season-hint"></p>
+      </div>
       <div class="filter-row">
         <p class="count" id="count" aria-live="polite"></p>
+        <button class="reset-filters" id="reset-filters" hidden>✕ Azzera filtri</button>
       </div>
     </div>
 
@@ -454,6 +522,21 @@ ul.shop .nm{flex:1;min-width:0}
       <h2>Aggiornamenti</h2>
       <p id="update-version">Controllo la versione installata…</p>
       <button class="btn ghost" id="update-check">↻ Controlla aggiornamenti</button>
+    </section>
+
+    <section class="backup-box" id="backup-box" aria-label="Backup dei tuoi dati">
+      <h2>💾 I tuoi dati</h2>
+      <p>Note personali, «L'ho fatta», menù settimanale, svuota-frigo, checklist,
+         variante pizza e impostazioni vivono solo su questo telefono.
+         Esporta un file di backup per tenerli al sicuro o spostarli su un altro telefono.</p>
+      <div class="backup-actions">
+        <button class="btn olive" id="backup-export">⬇ Scarica backup</button>
+        <button class="btn ghost" id="backup-share">↗ Condividi backup</button>
+        <button class="btn ghost wide" id="backup-import">⬆ Importa backup da file…</button>
+      </div>
+      <input type="file" id="backup-file" accept=".json,application/json" hidden
+             aria-label="Scegli il file di backup da importare">
+      <p class="backup-status" id="backup-status" aria-live="polite"></p>
     </section>
   </main>
 
@@ -602,6 +685,21 @@ ul.shop .nm{flex:1;min-width:0}
   </div>
 </div>
 
+<div class="update-modal" id="backup-modal" role="dialog" aria-modal="true" aria-labelledby="backup-modal-title">
+  <div class="update-sheet">
+    <h2 id="backup-modal-title">Importare questo backup?</h2>
+    <div class="backup-summary" id="backup-summary"></div>
+    <p><b>Unisci</b> tiene i dati che hai già e aggiunge/aggiorna quelli del backup (consigliato).
+       <b>Sostituisci</b> rimpiazza i dati attuali con quelli del file, per le voci presenti nel backup.</p>
+    <div class="btn-row">
+      <button class="btn olive" id="backup-merge">Unisci ai miei dati</button>
+      <button class="btn ghost" id="backup-replace">Sostituisci tutto</button>
+      <button class="btn ghost" id="backup-cancel">Annulla</button>
+    </div>
+  </div>
+</div>
+
+<div id="print-sheet" aria-hidden="true"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="recipes.js"></script>
@@ -936,13 +1034,403 @@ function matchFridge(recipes, fridgeItems){
     String(a.recipe.title).localeCompare(String(b.recipe.title), "it"));
   return results;
 }
+
+/* =====================================================================
+   FEATURES-START: logica pura filtri rapidi, stagionalita, backup,
+   condivisione ricetta e novita aggiornamento (scripts/check.js la testa)
+   ===================================================================== */
+
+/* ---------- Filtri rapidi combinabili (AND) ----------
+   Proteine/kcal sono per porzione; per la pizza (id 118, valori per
+   teglia intera) si usa il quarto di teglia, come nell'ordinamento. */
+const QUICK_FILTER_IDS = ["protein", "kcal", "time", "pressure", "veg"];
+function perServingValue(recipe, field){
+  const v = Number(recipe && recipe[field]);
+  if(!isFinite(v)) return null;
+  return String(recipe.id) === "118" ? v / 4 : v;
+}
+function quickFilterMatch(recipe, quick){
+  const active = Array.isArray(quick) ? quick : [];
+  for(const id of active){
+    if(id === "protein"){
+      const v = perServingValue(recipe, "proteinPerServing");
+      if(v == null || !(v > 30)) return false;
+    }else if(id === "kcal"){
+      const v = perServingValue(recipe, "kcalPerServing");
+      if(v == null || !(v < 500)) return false;
+    }else if(id === "time"){
+      if(!((recipe.totalMinutes || 999) < 20)) return false;
+    }else if(id === "pressure"){
+      const tagged = (Array.isArray(recipe.tags) ? recipe.tags.join(" ") : "");
+      if(!(recipe.pressureMinutes > 0) &&
+         normalize(recipe.title + " " + tagged).indexOf("pentola a pressione") === -1)
+        return false;
+    }else if(id === "veg"){
+      if(!recipe.vegetarian) return false;
+    }
+  }
+  return true;
+}
+
+/* ---------- Stagionalita (Italia, ingredienti principali) ----------
+   Mesi 1-12 in cui l'ingrediente fresco e tipicamente di stagione.
+   Conta solo se e un ingrediente principale della ricetta (dose
+   sostanziosa o nel titolo) e non in forma conservata (passata,
+   pelati, surgelati, sott'olio, marmellata...): niente badge a caso
+   su ricette neutre o da dispensa. */
+const MONTH_NAMES_IT = ["gennaio","febbraio","marzo","aprile","maggio","giugno",
+  "luglio","agosto","settembre","ottobre","novembre","dicembre"];
+const SEASONAL_INGREDIENTS = [
+  {label:"zucca",        months:[9,10,11,12,1],       re:/\bzucca\b/},
+  {label:"funghi",       months:[9,10,11],            re:/\bfunghi\b/},
+  {label:"castagne",     months:[10,11],              re:/\bcastagne\b/},
+  {label:"radicchio",    months:[11,12,1,2,3],        re:/\bradicchio\b/},
+  {label:"cavolo",       months:[11,12,1,2,3],        re:/\bcavolo\b/},
+  {label:"cavolfiore",   months:[10,11,12,1,2,3],     re:/\bcavolfiore\b/},
+  {label:"broccoli",     months:[10,11,12,1,2,3,4],   re:/\bbroccoli\b/},
+  {label:"carciofi",     months:[11,12,1,2,3,4,5],    re:/\bcarciof/},
+  {label:"finocchi",     months:[10,11,12,1,2,3],     re:/\bfinocch/},
+  {label:"porri",        months:[10,11,12,1,2,3],     re:/\bporr[io]\b/},
+  {label:"friarielli",   months:[10,11,12,1,2,3],     re:/\bfriarielli\b|\bcime di rapa\b/},
+  {label:"spinaci",      months:[10,11,12,1,2,3,4],   re:/\bspinaci\b/},
+  {label:"arance",       months:[12,1,2,3,4],         re:/\baranc/},
+  {label:"melograno",    months:[10,11,12,1],         re:/\bmelograno\b/},
+  {label:"cachi",        months:[10,11,12],           re:/\bcachi\b/},
+  {label:"asparagi",     months:[3,4,5,6],            re:/\basparagi\b/},
+  {label:"piselli",      months:[4,5,6],              re:/\bpiselli\b/},
+  {label:"fave",         months:[4,5,6],              re:/\bfave\b/},
+  {label:"fragole",      months:[4,5,6],              re:/\bfragole\b/},
+  {label:"ciliegie",     months:[5,6,7],              re:/\bciliegie\b/},
+  {label:"albicocche",   months:[6,7],                re:/\balbicocche\b/},
+  {label:"pesche",       months:[6,7,8],              re:/\bpesche\b/},
+  {label:"pomodori",     months:[6,7,8,9],            re:/\bpomodor/},
+  {label:"zucchine",     months:[5,6,7,8,9],          re:/\bzucchine?\b/},
+  {label:"melanzane",    months:[6,7,8,9,10],         re:/\bmelanzane?\b/},
+  {label:"peperoni",     months:[6,7,8,9,10],         re:/\bpeperoni?\b/},
+  {label:"cetrioli",     months:[5,6,7,8,9],          re:/\bcetriol/},
+  {label:"fagiolini",    months:[6,7,8,9],            re:/\bfagiolini\b/},
+  {label:"mais",         months:[7,8,9],              re:/^mais( dolce)?$/},
+  {label:"basilico",     months:[5,6,7,8,9],          re:/\bbasilico\b/, minGrams:30},
+  {label:"melone",       months:[6,7,8,9],            re:/\bmelone\b|\banguria\b/},
+  {label:"prugne",       months:[7,8,9],              re:/\bprugne\b|\bsusine\b/},
+  {label:"fichi",        months:[8,9,10],             re:/\bfichi\b/},
+  {label:"uva",          months:[8,9,10],             re:/\buva\b/},
+  {label:"pere",         months:[9,10,11],            re:/\bpere\b/}
+];
+function isPreservedForm(normalizedName){
+  const n = normalizedName;
+  if(/\bpassata\b|\bpelati\b|\bconcentrato\b/.test(n) &&
+     !/\bmaturi\b|\bpomodorini\b/.test(n)) return true;   // "maturi o passata" resta fresco
+  if(/\bsott olio\b|\bin scatola\b|\bmarmellata\b|\bsecchi\b|\bsecca\b|\bsecco\b/.test(n)) return true;
+  if(/\bsurgelat/.test(n) && !/\bfresch/.test(n)) return true; // "freschi o surgelati" conta
+  if(/\bcotti\b|\bcotta\b/.test(n) && /\bpiselli\b/.test(n)) return true;
+  return false;
+}
+function isMainIngredient(ing, entry, titleNorm){
+  const qty = ing.qty == null ? null : Number(ing.qty);
+  const unit = normalize(ing.unit || "");
+  if(qty != null && isFinite(qty)){
+    if(unit === "g" || unit === "ml" || unit === "gr")
+      return qty >= (entry.minGrams || 120);
+    if(unit === "kg" || unit === "l") return qty >= 0.12;
+    return qty >= 1;                       // pezzi: 1 cetriolo, 2 peperoni...
+  }
+  /* Senza dose (q.b.): principale solo se sta nel titolo del piatto. */
+  return entry.re.test(titleNorm);
+}
+/* seasonalIngredients(ingredients, title, month) -> etichette di stagione
+   nel mese dato (1-12), es. ["zucca","funghi"] a dicembre. */
+function seasonalIngredients(ingredients, title, month){
+  const m = Number(month);
+  if(!(m >= 1 && m <= 12)) return [];
+  const titleNorm = normalize(title || "");
+  const found = [];
+  (ingredients || []).forEach(ing => {
+    const name = normalize(ing && ing.name);
+    if(!name || isPreservedForm(name)) return;
+    SEASONAL_INGREDIENTS.forEach(entry => {
+      if(found.indexOf(entry.label) !== -1) return;
+      if(entry.months.indexOf(m) === -1) return;
+      if(!entry.re.test(name)) return;
+      if(entry.label === "arance" && /\bscorza\b/.test(name)) return;
+      if(isMainIngredient(ing, entry, titleNorm)) found.push(entry.label);
+    });
+  });
+  return found;
+}
+function seasonalExamples(month){
+  const m = Number(month);
+  return SEASONAL_INGREDIENTS.filter(e => e.months.indexOf(m) !== -1)
+    .map(e => e.label);
+}
+
+/* ---------- Backup: validazione, riepilogo, unione ----------
+   Formato file: {app:"chef-in-tasca", version:1, exportedAt, data:{...}}
+   sanitizeBackup accetta solo campi noti con tipi giusti e scarta il
+   resto: un file sbagliato o manomesso non puo rompere i dati. */
+const BACKUP_APP = "chef-in-tasca";
+const BACKUP_VERSION = 1;
+const BACKUP_DAYS = ["Libera","Lunedì","Martedì","Mercoledì","Giovedì","Venerdì","Sabato","Domenica"];
+function isPlainObject(v){ return !!v && typeof v === "object" && !Array.isArray(v); }
+function cleanIdMap(raw, cleanValue){
+  const out = {};
+  if(!isPlainObject(raw)) return out;
+  Object.keys(raw).slice(0, 1000).forEach(k => {
+    if(!/^\d{1,6}$/.test(k)) return;
+    const v = cleanValue(raw[k]);
+    if(v !== undefined) out[k] = v;
+  });
+  return out;
+}
+function sanitizeBackupData(raw){
+  const d = isPlainObject(raw) ? raw : {};
+  const out = {};
+  if("personalNotes" in d) out.personalNotes = cleanIdMap(d.personalNotes,
+    v => typeof v === "string" && v.trim() ? v.slice(0, 5000) : undefined);
+  if("cooked" in d) out.cooked = cleanIdMap(d.cooked, v => {
+    if(!isPlainObject(v)) return undefined;
+    const count = Math.floor(Number(v.count));
+    if(!(count >= 0 && count <= 10000)) return undefined;
+    const last = typeof v.last === "string" && !isNaN(Date.parse(v.last)) ? v.last : null;
+    return {count: count, last: last};
+  });
+  if("checked" in d) out.checked = cleanIdMap(d.checked, v =>
+    Array.isArray(v)
+      ? Array.from(new Set(v.map(Number).filter(x =>
+          Number.isInteger(x) && x >= 0 && x <= 200))).slice(0, 200)
+      : undefined);
+  if("servings" in d) out.servings = cleanIdMap(d.servings, v => {
+    const n = Math.floor(Number(v));
+    return n >= 1 && n <= 24 ? n : undefined;
+  });
+  if("favorites" in d) out.favorites = Array.isArray(d.favorites)
+    ? Array.from(new Set(d.favorites.map(String)
+        .filter(x => /^\d{1,6}$/.test(x)))).slice(0, 1000)
+    : [];
+  if("menu" in d) out.menu = (Array.isArray(d.menu) ? d.menu : [])
+    .filter(e => isPlainObject(e) && /^\d{1,6}$/.test(String(e.id)))
+    .slice(0, 200)
+    .map(e => ({id: Number(e.id),
+                servings: Math.max(1, Math.min(24, Math.floor(Number(e.servings)) || 2)),
+                day: BACKUP_DAYS.indexOf(e.day) !== -1 ? e.day : "Libera"}));
+  if("fridge" in d){
+    const seen = new Set();
+    out.fridge = (Array.isArray(d.fridge) ? d.fridge : [])
+      .map(e => typeof e === "string" ? {name: e, expiring: false} : e)
+      .filter(e => isPlainObject(e) && typeof e.name === "string" && e.name.trim())
+      .map(e => ({name: e.name.trim().replace(/\s+/g, " ").slice(0, 80),
+                  expiring: !!e.expiring}))
+      .filter(e => { const k = normalize(e.name);
+                     if(seen.has(k)) return false; seen.add(k); return true; })
+      .slice(0, 300);
+  }
+  if("tonight" in d && isPlainObject(d.tonight)) out.tonight = {
+    time: Math.max(0, Math.min(600, Number(d.tonight.time) || 0)),
+    protein: Math.max(0, Math.min(200, Number(d.tonight.protein) || 0)),
+    kcal: Math.max(0, Math.min(5000, Number(d.tonight.kcal) || 0)),
+    veg: !!d.tonight.veg, expiring: !!d.tonight.expiring};
+  if("pizzaVariant" in d && typeof d.pizzaVariant === "string" && d.pizzaVariant.trim())
+    out.pizzaVariant = d.pizzaVariant.trim().slice(0, 80);
+  if("variantByRecipe" in d) out.variantByRecipe = cleanIdMap(d.variantByRecipe,
+    v => typeof v === "string" && v.trim() ? v.slice(0, 80) : undefined);
+  if("tegliaDims" in d && isPlainObject(d.tegliaDims)){
+    const t = d.tegliaDims, num = (v, def, lo, hi) => {
+      const n = Number(v); return isFinite(n) ? Math.max(lo, Math.min(hi, n)) : def; };
+    out.tegliaDims = {forma: t.forma === "rotonda" ? "rotonda" : "rettangolare",
+      base: num(t.base, 40, 10, 80), altezza: num(t.altezza, 40, 10, 80),
+      diametro: num(t.diametro, 32, 15, 60), extra: num(t.extra, 0, 0, 200)};
+  }
+  if("homeFilters" in d && isPlainObject(d.homeFilters)){
+    const h = d.homeFilters;
+    out.homeFilters = {
+      quick: (Array.isArray(h.quick) ? h.quick : [])
+        .filter(x => QUICK_FILTER_IDS.indexOf(x) !== -1),
+      category: typeof h.category === "string" ? h.category.slice(0, 30) : "tutte",
+      sort: ["default","protein","kcal","ratio","time"].indexOf(h.sort) !== -1 ? h.sort : "default",
+      seasonOn: !!h.seasonOn,
+      seasonMonth: Math.max(0, Math.min(12, Math.floor(Number(h.seasonMonth)) || 0))};
+  }
+  if("extra" in d && isPlainObject(d.extra)){
+    const known = ["personalNotes","cooked","checked","servings","favorites","menu",
+      "fridge","tonight","pizzaVariant","variantByRecipe","tegliaDims","homeFilters",
+      "updateDismissedBuild"];
+    out.extra = {};
+    Object.keys(d.extra).slice(0, 50).forEach(k => {
+      if(!/^[a-zA-Z][a-zA-Z0-9_-]{0,40}$/.test(k) || known.indexOf(k) !== -1) return;
+      try{
+        if(JSON.stringify(d.extra[k]).length <= 20000) out.extra[k] = d.extra[k];
+      }catch(e){}
+    });
+  }
+  return out;
+}
+function validateBackup(obj){
+  if(!isPlainObject(obj)) return {ok:false, error:"Il file non contiene un backup valido."};
+  if(obj.app !== BACKUP_APP)
+    return {ok:false, error:"Questo file non è un backup di Chef in Tasca."};
+  if(Number(obj.version) > BACKUP_VERSION)
+    return {ok:false, error:"Backup creato da una versione più nuova dell'app: aggiorna Chef in Tasca e riprova."};
+  if(!isPlainObject(obj.data))
+    return {ok:false, error:"Nel backup mancano i dati."};
+  const data = sanitizeBackupData(obj.data);
+  if(!Object.keys(data).length)
+    return {ok:false, error:"Nel backup non ho trovato dati da importare."};
+  return {ok:true, data:data,
+          exportedAt: typeof obj.exportedAt === "string" ? obj.exportedAt : null};
+}
+function backupSummary(data){
+  const n = v => isPlainObject(v) ? Object.keys(v).length
+               : Array.isArray(v) ? v.length : 0;
+  return {
+    note: n(data.personalNotes), fatte: n(data.cooked),
+    checklist: n(data.checked), porzioni: n(data.servings),
+    preferiti: n(data.favorites), menu: n(data.menu), frigo: n(data.fridge),
+    variantePizza: data.pizzaVariant || null,
+    impostazioni: ["tonight","tegliaDims","homeFilters","variantByRecipe"]
+      .filter(k => k in data).length
+  };
+}
+/* Unione senza perdere niente: le mappe si fondono (il backup vince
+   sulla stessa ricetta), "L'ho fatta" tiene il conteggio piu alto,
+   menu/frigo/preferiti si uniscono senza doppioni. In modalita
+   "replace" le voci presenti nel backup rimpiazzano quelle attuali;
+   le voci assenti dal backup restano come sono. */
+function mergeBackupData(current, imported, mode){
+  const cur = sanitizeBackupData(current || {});
+  const imp = sanitizeBackupData(imported || {});
+  if(mode === "replace") return Object.assign({}, cur, imp);
+  const out = Object.assign({}, cur);
+  ["personalNotes","servings","variantByRecipe"].forEach(k => {
+    if(k in imp) out[k] = Object.assign({}, cur[k] || {}, imp[k]);
+  });
+  if("cooked" in imp){
+    out.cooked = Object.assign({}, cur.cooked || {});
+    Object.keys(imp.cooked).forEach(id => {
+      const a = out.cooked[id], b = imp.cooked[id];
+      if(!a || b.count > a.count ||
+         (b.count === a.count && String(b.last || "") > String(a.last || "")))
+        out.cooked[id] = b;
+    });
+  }
+  if("checked" in imp){
+    out.checked = Object.assign({}, cur.checked || {});
+    Object.keys(imp.checked).forEach(id => {
+      out.checked[id] = Array.from(new Set(
+        (out.checked[id] || []).concat(imp.checked[id])));
+    });
+  }
+  if("favorites" in imp)
+    out.favorites = Array.from(new Set((cur.favorites || []).concat(imp.favorites)));
+  if("menu" in imp){
+    const key = e => e.id + "|" + e.servings + "|" + e.day;
+    const seen = new Set((cur.menu || []).map(key));
+    out.menu = (cur.menu || []).concat(imp.menu.filter(e => !seen.has(key(e))));
+  }
+  if("fridge" in imp){
+    const byName = new Map((cur.fridge || []).map(e => [normalize(e.name), e]));
+    imp.fridge.forEach(e => {
+      const k = normalize(e.name);
+      if(byName.has(k)) byName.get(k).expiring = byName.get(k).expiring || e.expiring;
+      else byName.set(k, e);
+    });
+    out.fridge = Array.from(byName.values());
+  }
+  ["tonight","pizzaVariant","tegliaDims","homeFilters"].forEach(k => {
+    if(k in imp) out[k] = imp[k];
+  });
+  if("extra" in imp) out.extra = Object.assign({}, cur.extra || {}, imp.extra);
+  return out;
+}
+
+/* ---------- Condivisione ricetta: scheda pulita in testo ----------
+   Ingredienti gia effettivi (variante inclusa) scalati per le persone
+   scelte e step effettivi. Niente note personali, niente etichette
+   interne: solo la ricetta, pronta da mandare o stampare. */
+function recipeShareText(recipe, servings, ingredients, steps, variantName){
+  const pizza = String(recipe.id) === "118";
+  const lines = [];
+  lines.push("🍳 " + recipe.title + (variantName ? " — " + variantName : ""));
+  const meta = [];
+  meta.push("Per " + servings + (pizza
+    ? (servings === 1 ? " teglia grande" : " teglie grandi")
+    : (servings === 1 ? " persona" : " persone")));
+  if(recipe.totalMinutes) meta.push("⏱ " + recipe.totalMinutes + " minuti");
+  if(recipe.kcalPerServing != null)
+    meta.push("≈" + recipe.kcalPerServing + " kcal · " +
+      (recipe.proteinPerServing != null ? recipe.proteinPerServing + " g proteine" : "") +
+      (pizza ? " per teglia" : " a porzione"));
+  if(recipe.vegetarian) meta.push("🌱 vegetariana");
+  lines.push(meta.join(" · "));
+  if(recipe.description) lines.push("", recipe.description);
+  lines.push("", "INGREDIENTI");
+  let lastGroup = null;
+  (ingredients || []).forEach(ing => {
+    const group = ing.group || "";
+    if(group && group !== lastGroup){ lines.push(group + ":"); lastGroup = group; }
+    const scaled = scaleIngredient(ing, recipe.baseServings, servings);
+    lines.push("- " + scaled.formatted + " " + ing.name +
+      (ing.note ? " (" + ing.note + ")" : ""));
+  });
+  lines.push("", "PROCEDIMENTO");
+  (steps || []).forEach((step, i) => {
+    lines.push((i + 1) + ". " + (step.title ? step.title + " — " : "") +
+      String(step.text || ""));
+  });
+  if(Array.isArray(recipe.substitutions) && recipe.substitutions.length){
+    lines.push("", "SOSTITUZIONI");
+    recipe.substitutions.forEach(su =>
+      lines.push("- " + su.ingredient + " → " + su.alternative));
+  }
+  if(recipe.notes) lines.push("", "NOTE", recipe.notes);
+  lines.push("", "— da Chef in Tasca");
+  return lines.join("\n");
+}
+
+/* ---------- Novita aggiornamento: parsing changelog ----------
+   Sorgenti, in ordine: sezione "Novità" nelle note della release
+   GitHub, oppure prima sezione di CHANGELOG.md nel repo. Solo punti
+   elenco in parole semplici, massimo 6; vuoto = fallback pulito. */
+function cleanNewsLines(lines){
+  return lines
+    .map(l => l.replace(/^[-*•]\s*/, "").replace(/\*\*/g, "").trim())
+    .filter(l => l.length >= 4 && l.length <= 220)
+    .slice(0, 6);
+}
+function parseChangelog(text){
+  const src = String(text || "");
+  const sections = src.split(/^##\s+/m).slice(1);
+  if(!sections.length) return [];
+  const first = sections[0];
+  return cleanNewsLines(first.split("\n")
+    .filter(l => /^\s*[-*•]\s+/.test(l)));
+}
+function parseReleaseNotes(body){
+  const src = String(body || "");
+  const idx = src.search(/novit[àa]/i);
+  const part = idx === -1 ? src : src.slice(idx);
+  return cleanNewsLines(part.split("\n")
+    .filter(l => /^\s*[-*•]\s+/.test(l)));
+}
+/* FEATURES-END */
+
 root.RicettarioLogic = {
   normalize: normalize,
   matchFridge: matchFridge,
   formatQty: formatQty,
   scaleIngredient: scaleIngredient,
   canonicalKeys: canonicalKeys,
-  isPantryIngredient: isPantryIngredient
+  isPantryIngredient: isPantryIngredient,
+  quickFilterMatch: quickFilterMatch,
+  seasonalIngredients: seasonalIngredients,
+  seasonalExamples: seasonalExamples,
+  MONTH_NAMES_IT: MONTH_NAMES_IT,
+  validateBackup: validateBackup,
+  sanitizeBackupData: sanitizeBackupData,
+  mergeBackupData: mergeBackupData,
+  backupSummary: backupSummary,
+  recipeShareText: recipeShareText,
+  parseChangelog: parseChangelog,
+  parseReleaseNotes: parseReleaseNotes
 };
 </script>
 <script>
@@ -981,9 +1469,24 @@ let fridge         = store.get("fridge", []);           // [{name, expiring}]
 if(!Array.isArray(fridge)) fridge = [];
 fridge = fridge.filter(f => f && f.name).map(f => ({name:String(f.name), expiring:!!f.expiring}));
 
-const state = {tab:"home", query:"", category:"tutte",
+const savedHome = store.get("homeFilters", {});
+const state = {tab:"home", query:"",
+               category: typeof savedHome.category === "string" ? savedHome.category : "tutte",
                detailId:null, servings:null, cookStep:0, showAllFar:false,
-               vegOnly:false, sort:"default", fridgeVeg:false};
+               quick: (Array.isArray(savedHome.quick) ? savedHome.quick : [])
+                 .filter(x => QUICK_FILTER_IDS.indexOf(x) !== -1),
+               seasonOn: !!savedHome.seasonOn,
+               seasonMonth: Math.max(0, Math.min(12,
+                 Math.floor(Number(savedHome.seasonMonth)) || 0)),
+               sort: ["default","protein","kcal","ratio","time"].indexOf(savedHome.sort) !== -1
+                 ? savedHome.sort : "default",
+               fridgeVeg:false};
+function saveHomeFilters(){
+  store.set("homeFilters", {quick: state.quick.slice(), category: state.category,
+    sort: state.sort, seasonOn: state.seasonOn, seasonMonth: state.seasonMonth});
+}
+function currentMonth(){ return new Date().getMonth() + 1; }
+function seasonMonthResolved(){ return state.seasonMonth || currentMonth(); }
 let menu = store.get("menu", []);              // [{id, servings, day}]
 if(!Array.isArray(menu)) menu = [];
 let tonightFilters = store.get("tonight", {time:0, protein:0, kcal:0, veg:false, expiring:false});
@@ -1042,9 +1545,36 @@ function toast(msg){
 }
 const clockSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
 const usersSvg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>';
+/* Stagione di una ricetta nel mese dato: ingredienti principali freschi.
+   Per la pizza contano i condimenti delle varianti (la base e neutra). */
+function recipeSeasonal(recipe, month){
+  if(String(recipe.id) === "118"){
+    const variants = (typeof PIZZA_VARIANTS !== "undefined" ? PIZZA_VARIANTS : [])
+      .map(v => ({name: v.name,
+                  items: seasonalIngredients(v.ingredients, v.name, month)}))
+      .filter(v => v.items.length);
+    return {items: Array.from(new Set(variants.flatMap(v => v.items))),
+            variants: variants.map(v => v.name)};
+  }
+  return {items: seasonalIngredients(recipe.ingredients, recipe.title, month),
+          variants: []};
+}
+function seasonBadgeHtml(recipe){
+  const month = state.seasonOn ? seasonMonthResolved() : currentMonth();
+  const found = recipeSeasonal(recipe, month);
+  if(!found.items.length) return "";
+  const when = month === currentMonth() ? "Di stagione ora"
+    : "Di stagione a " + MONTH_NAMES_IT[month - 1];
+  const what = String(recipe.id) === "118"
+    ? "varianti: " + found.variants.slice(0, 2).join(", ") +
+      (found.variants.length > 2 ? "…" : "")
+    : found.items.slice(0, 2).join(", ");
+  return '<span class="badge season">🍂 ' + esc(when) + " · " + esc(what) + "</span>";
+}
 function badgesHtml(recipe){
   let h = '<span class="badge cat">' + esc(CAT_LABEL[recipe.category] || recipe.category || "") + "</span>";
   if(recipe.vegetarian) h += '<span class="badge veg">🌱 Vegetariana</span>';
+  h += seasonBadgeHtml(recipe);
   if(recipe.pressureMinutes)
     h += '<span class="badge pressure">♨ Pentola a pressione · ' + esc(recipe.pressureMinutes) + " min</span>";
   return h;
@@ -1062,7 +1592,10 @@ function renderCatChips(){
     '<button class="chip' + (key === "tutte" ? " olive" : "") + '" data-cat="' + key +
     '" aria-pressed="' + (state.category === key) + '">' + label + "</button>").join("");
   $("cat-chips").querySelectorAll("[data-cat]").forEach(btn =>
-    btn.addEventListener("click", () => { state.category = btn.dataset.cat; renderCatChips(); renderHome(); }));
+    btn.addEventListener("click", () => {
+      state.category = btn.dataset.cat;
+      renderCatChips(); saveHomeFilters(); renderHome();
+    }));
 }
 /* I tag nei dati sono un array; se una futura ricetta li avesse come
    stringa "a, b, c" la ricerca (e la scheda) non devono rompersi. */
@@ -1096,7 +1629,8 @@ function filteredRecipes(){
   const scored = [];
   RECIPES.forEach((r, idx) => {
     if(state.category !== "tutte" && r.category !== state.category) return;
-    if(state.vegOnly && !r.vegetarian) return;
+    if(!quickFilterMatch(r, state.quick)) return;
+    if(state.seasonOn && !recipeSeasonal(r, seasonMonthResolved()).items.length) return;
     if(!q){ scored.push({r: r, idx: idx, score: 0}); return; }
     const f = searchFields(r);
     const hay = f.title + " " + f.description + " " + f.tags + " " + f.ingredients;
@@ -1132,10 +1666,17 @@ function filteredRecipes(){
   }[state.sort];
   return by ? list.slice().sort(by) : list;
 }
+function activeFilterCount(){
+  return state.quick.length + (state.seasonOn ? 1 : 0) +
+    (state.category !== "tutte" ? 1 : 0) + (state.query ? 1 : 0);
+}
 function renderHome(){
   const list = filteredRecipes();
+  const active = activeFilterCount();
   $("count").innerHTML = "<strong>" + list.length + "</strong> " +
-    (list.length === 1 ? "ricetta" : "ricette") + " su " + RECIPES.length;
+    (list.length === 1 ? "ricetta" : "ricette") + " su " + RECIPES.length +
+    (active ? " · " + active + (active === 1 ? " filtro attivo" : " filtri attivi") : "");
+  $("reset-filters").hidden = active === 0;
   $("home-empty").hidden = list.length > 0;
   $("grid").innerHTML = list.map((r, i) =>
     '<button class="card" data-open="' + esc(r.id) + '" style="animation-delay:' + Math.min(i,12)*35 + 'ms" ' +
@@ -1180,12 +1721,56 @@ $("nav-home").addEventListener("click", () => goTab("home"));
 $("nav-fridge").addEventListener("click", () => goTab("fridge"));
 $("nav-menu").addEventListener("click", () => goTab("menu"));
 $("nav-tonight").addEventListener("click", () => goTab("tonight"));
-$("veg-toggle").addEventListener("click", () => {
-  state.vegOnly = !state.vegOnly;
-  $("veg-toggle").setAttribute("aria-pressed", state.vegOnly);
-  renderHome();
+function syncQuickChips(){
+  document.querySelectorAll("[data-quick]").forEach(chip =>
+    chip.setAttribute("aria-pressed", state.quick.indexOf(chip.dataset.quick) !== -1));
+}
+document.querySelectorAll("[data-quick]").forEach(chip =>
+  chip.addEventListener("click", () => {
+    const id = chip.dataset.quick;
+    state.quick = state.quick.indexOf(id) !== -1
+      ? state.quick.filter(x => x !== id)
+      : state.quick.concat([id]);
+    syncQuickChips(); saveHomeFilters(); renderHome();
+  }));
+function syncSeasonUi(){
+  const month = seasonMonthResolved();
+  const sel = $("season-month");
+  sel.innerHTML = '<option value="0">Mese corrente (' +
+    MONTH_NAMES_IT[currentMonth() - 1] + ")</option>" +
+    MONTH_NAMES_IT.map((name, i) =>
+      '<option value="' + (i + 1) + '">' +
+      name.charAt(0).toUpperCase() + name.slice(1) + "</option>").join("");
+  sel.value = String(state.seasonMonth);
+  $("season-toggle").setAttribute("aria-pressed", state.seasonOn);
+  const examples = seasonalExamples(month).slice(0, 6).join(", ");
+  $("season-hint").textContent = state.seasonOn
+    ? "Mostro solo ricette con ingredienti principali di stagione a " +
+      MONTH_NAMES_IT[month - 1] + " in Italia" +
+      (examples ? " (es. " + examples + ")" : "") +
+      ". Passata, surgelati e dispensa non contano."
+    : "Filtro stagione: ricette con ingredienti principali freschi del mese scelto" +
+      (examples ? " — a " + MONTH_NAMES_IT[month - 1] + ": " + examples + "…" : "") + ".";
+}
+$("season-toggle").addEventListener("click", () => {
+  state.seasonOn = !state.seasonOn;
+  syncSeasonUi(); saveHomeFilters(); renderHome();
 });
-$("sort-sel").addEventListener("change", e => { state.sort = e.target.value; renderHome(); });
+$("season-month").addEventListener("change", e => {
+  state.seasonMonth = Number(e.target.value) || 0;
+  if(state.seasonMonth) state.seasonOn = true;
+  syncSeasonUi(); saveHomeFilters(); renderHome();
+});
+$("reset-filters").addEventListener("click", () => {
+  state.quick = []; state.seasonOn = false; state.category = "tutte";
+  state.query = ""; $("search").value = "";
+  $("clear-search").classList.remove("on");
+  syncQuickChips(); syncSeasonUi(); renderCatChips();
+  saveHomeFilters(); renderHome();
+});
+$("sort-sel").addEventListener("change", e => {
+  state.sort = e.target.value; saveHomeFilters(); renderHome();
+});
 $("fridge-veg-toggle").addEventListener("click", () => {
   state.fridgeVeg = !state.fridgeVeg;
   $("fridge-veg-toggle").setAttribute("aria-pressed", state.fridgeVeg);
@@ -1801,8 +2386,12 @@ function renderDetail(recipe){
       ? '<p class="source">Fonte: ' + esc(recipe.sourceLabel || "link originale") +
         (recipe.sourceUrl ? ' · <a href="' + esc(recipe.sourceUrl) + '" target="_blank" rel="noopener">apri la fonte ↗</a>' : "") + "</p>"
       : "") +
-    '<div class="btn-row"><button class="btn primary" id="start-cook">🙌 Mani libere in cucina</button>' +
-    '<button class="btn ghost" id="detail-add-menu">📅 Aggiungi al menù</button></div>' +
+    '<div class="btn-row"><button class="btn primary" id="start-cook">🙌 Mani libere in cucina</button></div>' +
+    '<div class="share-row">' +
+    '<button class="btn ghost" id="detail-add-menu">📅 Nel menù</button>' +
+    '<button class="btn ghost" id="share-recipe">↗ Condividi</button>' +
+    '<button class="btn ghost" id="copy-recipe">📋 Copia ricetta</button>' +
+    '<button class="btn ghost" id="print-recipe">🖨 Stampa / PDF</button></div>' +
 
     '<section class="block" aria-label="Ingredienti"><h3>Ingredienti</h3>' +
       variantSelectorHtml(recipe) +
@@ -1859,6 +2448,10 @@ function renderDetail(recipe){
   $("detail-add-menu").addEventListener("click", () => {
     addToMenu(recipe.id, state.servings || recipe.baseServings || 2, "Libera");
   });
+  $("share-recipe").addEventListener("click", ev => shareRecipe(recipe, ev.currentTarget));
+  $("copy-recipe").addEventListener("click", ev =>
+    copyText(currentShareText(recipe), ev.currentTarget, "📋 Ricetta copiata"));
+  $("print-recipe").addEventListener("click", () => printRecipe(recipe));
   const rerenderIngs = () => {
     $("serv-num").textContent = state.servings;
     $("ings-wrap").innerHTML = ingredientsHtml(recipe);
@@ -1944,7 +2537,9 @@ function bindIngChecks(recipe){
 function shoppingListText(recipe){
   const pizza = isPizzaRecipe(recipe);
   const lines = ["🛒 " + recipe.title + (pizza ? " — " + selectedVariant(recipe).name : ""),
-    "Per " + state.servings + (pizza ? " teglia grande" : " persone"), ""];
+    "Per " + state.servings + (pizza
+      ? (state.servings === 1 ? " teglia grande" : " teglie grandi")
+      : (state.servings === 1 ? " persona" : " persone")), ""];
   let lastGroup = null;
   effectiveIngredients(recipe).forEach(ing => {
     const group = ing.group || "";
@@ -1978,6 +2573,65 @@ async function copyShoppingList(recipe, btn){
     setTimeout(() => { btn.innerHTML = old; }, 2200);
   } else toast("Non sono riuscito a copiare: riprova");
 }
+/* ---------- Condividi / copia / stampa ricetta ---------- */
+function currentShareText(recipe){
+  return recipeShareText(recipe, state.servings || recipe.baseServings || 1,
+    effectiveIngredients(recipe), effectiveSteps(recipe),
+    hasVariants(recipe) ? selectedVariant(recipe).name : null);
+}
+async function shareRecipe(recipe, btn){
+  const text = currentShareText(recipe);
+  const title = recipe.title +
+    (hasVariants(recipe) ? " — " + selectedVariant(recipe).name : "");
+  if(navigator.share){
+    try{ await navigator.share({title: title, text: text}); return; }
+    catch(e){ if(e && e.name === "AbortError") return; }
+  }
+  copyText(text, btn, "📋 Ricetta copiata (condivisione non disponibile)");
+}
+function printRecipe(recipe){
+  const pizza = isPizzaRecipe(recipe);
+  const servings = state.servings || recipe.baseServings || 1;
+  let lastGroup = null, ings = "";
+  effectiveIngredients(recipe).forEach(ing => {
+    const group = ing.group || "";
+    if(group && group !== lastGroup){
+      if(lastGroup !== null) ings += "</ul>";
+      ings += '<p class="p-group">' + esc(group) + '</p><ul>';
+      lastGroup = group;
+    }else if(lastGroup === null){ ings += "<ul>"; lastGroup = ""; }
+    const scaled = scaleIngredient(ing, recipe.baseServings, servings);
+    ings += "<li><strong>" + esc(scaled.formatted) + "</strong> " + esc(ing.name) +
+      (ing.note ? " (" + esc(ing.note) + ")" : "") + "</li>";
+  });
+  if(lastGroup !== null) ings += "</ul>";
+  $("print-sheet").innerHTML =
+    "<h1>" + esc(recipe.title) +
+      (hasVariants(recipe) ? " — " + esc(selectedVariant(recipe).name) : "") + "</h1>" +
+    '<p class="p-meta">Per ' + servings + (pizza
+      ? (servings === 1 ? " teglia grande" : " teglie grandi")
+      : (servings === 1 ? " persona" : " persone")) +
+      (recipe.totalMinutes ? " · " + recipe.totalMinutes + " minuti" : "") +
+      (recipe.kcalPerServing != null
+        ? " · ≈" + recipe.kcalPerServing + " kcal · " + recipe.proteinPerServing +
+          " g proteine" + (pizza ? " per teglia" : " a porzione") : "") +
+      (recipe.vegetarian ? " · vegetariana" : "") + "</p>" +
+    (recipe.description ? '<p class="p-desc">' + esc(recipe.description) + "</p>" : "") +
+    "<h2>Ingredienti</h2>" + ings +
+    "<h2>Procedimento</h2><ol>" + effectiveSteps(recipe).map(step =>
+      "<li>" + (step.title ? "<strong>" + esc(step.title) + ".</strong> " : "") +
+      esc(step.text || "") + "</li>").join("") + "</ol>" +
+    ((recipe.substitutions && recipe.substitutions.length)
+      ? "<h2>Sostituzioni</h2><ul>" + recipe.substitutions.map(su =>
+          "<li><strong>" + esc(su.ingredient) + "</strong> → " +
+          esc(su.alternative) + "</li>").join("") + "</ul>"
+      : "") +
+    (recipe.notes ? "<h2>Note</h2><p>" + esc(recipe.notes) + "</p>" : "") +
+    '<p class="p-foot">Chef in Tasca</p>';
+  try{ window.print(); }
+  catch(e){ toast("Stampa non disponibile qui: usa Copia ricetta"); }
+}
+
 /* ---------- Modalità cucina ---------- */
 let wakeLock = null;
 async function requestWakeLock(){
@@ -2558,6 +3212,195 @@ $("fridge-clear").addEventListener("click", () => {
   toast("Frigo svuotato");
 });
 
+
+/* ---------- Backup e ripristino dati ----------
+   Esporta in un file JSON note, "L'ho fatta", checklist, porzioni,
+   menù, svuota-frigo, variante pizza e impostazioni. L'import valida
+   il file, mostra un riepilogo e chiede conferma (unisci/sostituisci)
+   prima di toccare qualsiasi dato. */
+const BACKUP_KNOWN_KEYS = ["personalNotes","cooked","checked","servings","favorites",
+  "menu","fridge","tonight","pizzaVariant","variantByRecipe","tegliaDims","homeFilters"];
+function currentBackupData(){
+  const extra = {};
+  try{
+    for(let i = 0; i < localStorage.length; i++){
+      const k = localStorage.key(i);
+      if(!k || k.indexOf("ricettario.") !== 0) continue;
+      const short = k.slice("ricettario.".length);
+      if(BACKUP_KNOWN_KEYS.indexOf(short) !== -1 ||
+         short === "updateDismissedBuild") continue;
+      try{ extra[short] = JSON.parse(localStorage.getItem(k)); }catch(e){}
+    }
+  }catch(e){}
+  return sanitizeBackupData({
+    personalNotes: personalNotes, cooked: cooked, checked: checkedIngs,
+    servings: savedServings,
+    favorites: store.get("favorites", []),
+    menu: menu, fridge: fridge, tonight: tonightFilters,
+    pizzaVariant: pizzaVariantName, variantByRecipe: variantByRecipe,
+    tegliaDims: tegliaDims,
+    homeFilters: {quick: state.quick, category: state.category, sort: state.sort,
+                  seasonOn: state.seasonOn, seasonMonth: state.seasonMonth},
+    extra: extra
+  });
+}
+function backupFileName(){
+  const d = new Date();
+  const pad = n => String(n).padStart(2, "0");
+  return "chef-in-tasca-backup-" + d.getFullYear() + "-" +
+    pad(d.getMonth() + 1) + "-" + pad(d.getDate()) + ".json";
+}
+function backupJsonText(){
+  return JSON.stringify({
+    app: BACKUP_APP, version: BACKUP_VERSION,
+    exportedAt: new Date().toISOString(),
+    data: currentBackupData()
+  }, null, 2);
+}
+function backupStatus(msg){ $("backup-status").textContent = msg || ""; }
+function exportBackup(){
+  const blob = new Blob([backupJsonText()], {type: "application/json"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url; a.download = backupFileName();
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 4000);
+  backupStatus("✓ Backup scaricato: " + backupFileName());
+  toast("💾 Backup scaricato");
+}
+async function shareBackup(btn){
+  const text = backupJsonText();
+  try{
+    const file = new File([text], backupFileName(), {type: "application/json"});
+    if(navigator.canShare && navigator.canShare({files: [file]})){
+      await navigator.share({title: "Backup Chef in Tasca", files: [file]});
+      backupStatus("✓ Backup condiviso");
+      return;
+    }
+  }catch(e){ if(e && e.name === "AbortError") return; }
+  if(navigator.share){
+    try{
+      await navigator.share({title: "Backup Chef in Tasca", text: text});
+      backupStatus("✓ Backup condiviso come testo");
+      return;
+    }catch(e){ if(e && e.name === "AbortError") return; }
+  }
+  const ok = await copyText(text, btn, "💾 Backup copiato");
+  backupStatus(ok ? "✓ Backup copiato: incollalo dove vuoi conservarlo"
+                  : "Condivisione non disponibile: usa Scarica backup");
+}
+let pendingImport = null;
+function backupSummaryHtml(data, exportedAt){
+  const sum = backupSummary(data);
+  const rows = [];
+  const add = (n, one, many) => { if(n) rows.push(n + " " + (n === 1 ? one : many)); };
+  add(sum.note, "nota personale", "note personali");
+  add(sum.fatte, "ricetta segnata come fatta", "ricette segnate come fatte");
+  add(sum.menu, "ricetta nel menù", "ricette nel menù");
+  add(sum.frigo, "ingrediente nello svuota-frigo", "ingredienti nello svuota-frigo");
+  add(sum.checklist, "checklist ingredienti", "checklist ingredienti");
+  add(sum.porzioni, "dose salvata", "dosi salvate");
+  add(sum.preferiti, "preferito", "preferiti");
+  if(sum.variantePizza) rows.push("variante pizza: " + sum.variantePizza);
+  add(sum.impostazioni, "gruppo di impostazioni", "gruppi di impostazioni");
+  const when = exportedAt && !isNaN(Date.parse(exportedAt))
+    ? new Date(exportedAt).toLocaleDateString("it-IT",
+        {day:"numeric", month:"long", year:"numeric"})
+    : null;
+  return (when ? "<p style='margin:0 0 6px'>Backup del <b>" + esc(when) + "</b>, contiene:</p>" : "") +
+    (rows.length
+      ? "<ul>" + rows.map(r => "<li>" + esc(r) + "</li>").join("") + "</ul>"
+      : "<p style='margin:0'>Nessun dato riconoscibile.</p>");
+}
+function applyBackupData(data){
+  if("personalNotes" in data){ personalNotes = data.personalNotes;
+    store.set("personalNotes", personalNotes); }
+  if("cooked" in data){ cooked = data.cooked; store.set("cooked", cooked); }
+  if("checked" in data){ checkedIngs = data.checked; store.set("checked", checkedIngs); }
+  if("servings" in data){ savedServings = data.servings;
+    store.set("servings", savedServings); }
+  if("favorites" in data) store.set("favorites", data.favorites);
+  if("menu" in data){ menu = data.menu; saveMenu(); }
+  if("fridge" in data){ fridge = data.fridge; saveFridge(); }
+  if("tonight" in data){ tonightFilters = data.tonight; saveTonight(); }
+  if("pizzaVariant" in data){ pizzaVariantName = data.pizzaVariant;
+    store.set("pizzaVariant", pizzaVariantName); }
+  if("variantByRecipe" in data){ variantByRecipe = data.variantByRecipe;
+    store.set("variantByRecipe", variantByRecipe); }
+  if("tegliaDims" in data){ tegliaDims = data.tegliaDims;
+    store.set("tegliaDims", tegliaDims); }
+  if("homeFilters" in data){
+    state.quick = data.homeFilters.quick;
+    state.category = CATEGORIES.some(([k]) => k === data.homeFilters.category)
+      ? data.homeFilters.category : "tutte";
+    state.sort = data.homeFilters.sort;
+    state.seasonOn = data.homeFilters.seasonOn;
+    state.seasonMonth = data.homeFilters.seasonMonth;
+    $("sort-sel").value = state.sort;
+    syncQuickChips(); syncSeasonUi(); renderCatChips();
+    saveHomeFilters();
+  }
+  if("extra" in data)
+    Object.keys(data.extra).forEach(k => store.set(k, data.extra[k]));
+  renderHome();
+  if(state.tab === "menu") renderMenu();
+  if(state.tab === "fridge") renderFridge();
+  if(state.tab === "tonight") renderTonight(false);
+  if(state.detailId != null){
+    const r = recipeById(state.detailId);
+    if(r){ state.servings = savedServings[r.id] || r.baseServings || 4;
+           renderDetail(r); }
+  }
+}
+function confirmImport(mode){
+  if(!pendingImport) return;
+  const merged = mergeBackupData(currentBackupData(), pendingImport.data, mode);
+  pendingImport = null;
+  $("backup-modal").classList.remove("on");
+  applyBackupData(merged);
+  backupStatus(mode === "replace"
+    ? "✓ Backup importato: dati sostituiti con quelli del file"
+    : "✓ Backup importato e unito ai tuoi dati");
+  toast("💾 Backup importato");
+}
+(function initBackup(){
+  $("backup-export").addEventListener("click", exportBackup);
+  $("backup-share").addEventListener("click", ev => shareBackup(ev.currentTarget));
+  $("backup-import").addEventListener("click", () => $("backup-file").click());
+  $("backup-file").addEventListener("change", async e => {
+    const file = e.target.files && e.target.files[0];
+    e.target.value = "";
+    if(!file) return;
+    if(file.size > 2 * 1024 * 1024){
+      backupStatus("✕ File troppo grande per un backup (max 2 MB): non ho toccato niente.");
+      return;
+    }
+    let parsed;
+    try{ parsed = JSON.parse(await file.text()); }
+    catch(err){
+      backupStatus("✕ Non riesco a leggere il file: non è un backup JSON valido. Dati intatti.");
+      return;
+    }
+    const result = validateBackup(parsed);
+    if(!result.ok){
+      backupStatus("✕ " + result.error + " Dati intatti.");
+      return;
+    }
+    pendingImport = result;
+    $("backup-summary").innerHTML = backupSummaryHtml(result.data, result.exportedAt);
+    $("backup-modal").classList.add("on");
+  });
+  $("backup-merge").addEventListener("click", () => confirmImport("merge"));
+  $("backup-replace").addEventListener("click", () => confirmImport("replace"));
+  $("backup-cancel").addEventListener("click", () => {
+    pendingImport = null;
+    $("backup-modal").classList.remove("on");
+    backupStatus("Import annullato: i tuoi dati sono rimasti come prima.");
+  });
+  root.ChefBackup = {exportText: backupJsonText, current: currentBackupData,
+                     apply: applyBackupData};
+})();
+
 /* ---------- Aggiornamenti in-app ----------
    All'avvio (in silenzio) e dal pulsante in fondo alla home interroga la
    release pubblica apk-latest su GitHub, confronta la build con quella
@@ -2566,6 +3409,7 @@ $("fridge-clear").addEventListener("click", () => {
    generato da scripts/patch-android.js). Offline o errore: nessun blocco,
    al massimo un toast se il controllo era manuale. */
 const UPDATE_API = "https://api.github.com/repos/Deviato2/Ricettario/releases/tags/apk-latest";
+const CHANGELOG_URL = "https://raw.githubusercontent.com/Deviato2/Ricettario/main/CHANGELOG.md";
 const updateState = {installedBuild:null, installedVersion:null, latest:null,
                      checking:false, downloading:false};
 function capPlugin(name){
@@ -2597,6 +3441,22 @@ function parseReleaseBuild(rel){
             /build[:\s]*(\d+)/i.exec((rel && rel.body) || "");
   return m ? parseInt(m[1], 10) : null;
 }
+/* Novita in parole semplici: prima le note della release, altrimenti
+   la prima sezione di CHANGELOG.md nel repo. Offline o assenti:
+   lista vuota e banner classico, nessun blocco. */
+async function fetchUpdateNews(releaseBody){
+  const fromRelease = parseReleaseNotes(releaseBody);
+  if(fromRelease.length) return fromRelease;
+  try{
+    const ctrl = ("AbortController" in root) ? new AbortController() : null;
+    const timer = ctrl ? setTimeout(() => ctrl.abort(), 6000) : null;
+    const res = await fetch(CHANGELOG_URL, {
+      signal: ctrl ? ctrl.signal : undefined, cache: "no-store"});
+    if(timer) clearTimeout(timer);
+    if(!res.ok) return [];
+    return parseChangelog(await res.text());
+  }catch(e){ return []; }
+}
 function showUpdateBanner(){
   const latest = updateState.latest; if(!latest) return;
   const mb = latest.size ? " (" + (latest.size / 1048576).toFixed(1).replace(".", ",") + " MB)" : "";
@@ -2604,6 +3464,10 @@ function showUpdateBanner(){
   $("update-text").textContent = "È pronta la build " + latest.build + mb +
     (updateState.installedBuild != null ? ", hai la " + updateState.installedBuild : "") +
     ". Tocca Aggiorna ora: scarica e apre l'installer di Android. I tuoi dati restano.";
+  const news = Array.isArray(latest.news) ? latest.news : [];
+  $("update-news-lab").hidden = !news.length;
+  $("update-news").hidden = !news.length;
+  $("update-news").innerHTML = news.map(n => "<li>" + esc(n) + "</li>").join("");
   $("update-progress").hidden = true;
   const now = $("update-now");
   now.disabled = false; now.textContent = "Aggiorna ora";
@@ -2630,8 +3494,11 @@ async function checkForUpdate(manual){
     const asset = (rel.assets || []).find(a => a.name === "Ricettario.apk");
     if(build == null || !asset || !asset.browser_download_url)
       throw new Error("release incompleta");
-    updateState.latest = {build:build, url:asset.browser_download_url, size:asset.size || 0};
+    updateState.latest = {build:build, url:asset.browser_download_url,
+                          size:asset.size || 0, news:[]};
     const installed = updateState.installedBuild;
+    if(installed != null && build > installed)
+      updateState.latest.news = await fetchUpdateNews(rel.body);
     if(installed != null && build > installed){
       if(manual || store.get("updateDismissedBuild", 0) !== build) showUpdateBanner();
       if(manual) toast("Aggiornamento disponibile: build " + build);
@@ -2733,7 +3600,12 @@ async function startUpdate(){
   });
   loadInstalledVersion();
   setTimeout(() => checkForUpdate(false), 1600);
-  root.ChefUpdate = {check:() => checkForUpdate(true), state:updateState, show:showUpdateBanner};
+  root.ChefUpdate = {check:() => checkForUpdate(true), state:updateState, show:showUpdateBanner,
+    simulate:(build, news) => {
+      updateState.latest = {build: build || 999, url: "#", size: 0,
+                            news: Array.isArray(news) ? news : []};
+      showUpdateBanner();
+    }};
 })();
 
 /* ---------- Tasto indietro (browser + Android/Capacitor) ---------- */
@@ -2754,6 +3626,10 @@ try{
 }catch(e){}
 
 /* ---------- Avvio ---------- */
+if(!CATEGORIES.some(([key]) => key === state.category)) state.category = "tutte";
+$("sort-sel").value = state.sort;
+syncQuickChips();
+syncSeasonUi();
 renderCatChips();
 renderHome();
 if(!RECIPES.length)
