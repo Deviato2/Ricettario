@@ -1,6 +1,6 @@
 # Chef in Tasca
 
-App Android personale, **offline**, con **217 ricette** italiane, **kcal e proteine per porzione** su ogni scheda,
+App Android personale, **offline**, con **300 ricette** italiane, **kcal e proteine per porzione** su ogni scheda,
 **menù settimanale con lista della spesa aggregata**, **«Che cucino stasera?»**,
 **filtro vegetariano**, **sostituzioni ingredienti**, **modalità mani libere**
 e la funzione **Svuota-frigo**: inserisci gli ingredienti che hai in frigo (anche quelli in
@@ -90,7 +90,7 @@ resta in silenzio e l'app funziona offline come sempre.
 ## Note tecniche
 
 - App **Capacitor** (come Outfit Creator): interfaccia web in `www/`
-  (`index.html` + `recipes.js` con le 217 ricette + `images.js` e le parti
+  (`index.html` + `recipes.js` con le 300 ricette + `images.js` e le parti
   `images-1.js`…`images-8.js` con le foto incorporate in base64, così
   funziona tutto offline; le foto sono divise in più file perché un unico
   file era troppo grande da pubblicare sul repository).
@@ -115,7 +115,7 @@ resta in silenzio e l'app funziona offline come sempre.
   ("build N") e la confronta con quella installata; il plugin nativo
   `Update` (generato da `scripts/patch-android.js`) gestisce permesso di
   installazione, download con DownloadManager e apertura dell'installer.
-- Le foto sono **specifiche per ciascuna ricetta** (una per scheda, 217 in
+- Le foto sono **specifiche per ciascuna ricetta** (una per scheda, 300 in
   tutto, mappate per id ricetta in `www/images-1.js`…`www/images-8.js`
   (con crediti e `imageForRecipe` in `www/images.js`), incorporate in base64
   720×480 così l'app resta offline). La pizza (id 118, "Pizza in teglia")
@@ -123,7 +123,7 @@ resta in silenzio e l'app funziona offline come sempre.
 
 ## Crediti foto
 
-Una foto per ciascuna delle 217 ricette, scelta per rappresentare quel
+Una foto per ciascuna delle 300 ricette, scelta per rappresentare quel
 piatto specifico. Pagina di provenienza di ciascuna foto:
 
 - 1. Risotto zucca e funghi in pentola a pressione — https://www.ricetteperbimby.it/ricette/risotto-zucca-e-funghi-porcini-bimby
@@ -343,3 +343,86 @@ piatto specifico. Pagina di provenienza di ciascuna foto:
 - 217. Spritz analcolico al chinotto, arancia e rosmarino — https://www.kochleicht.de/alkoholfreier-spritz/
 - 218. Limonata allo zenzero e basilico — https://dishpulse.com/ginger-thyme-sparkling-lemonade-recipe/
 - 219. Punch analcolico al melograno, arancia e spezie — https://freshcoasteats.com/blog/page/9/
+- 220. Spaghetti alla Nerano con zucchine e provolone — https://www.ricetteregionali.net/ricette-regionali-campane-campania-primi-spaghetti-alla-nerano.html
+- 221. Trofie al pesto di rucola e noci — https://bunnyswarmoven.net/walnut-arugula-pesto/comment-page-1/
+- 222. Risotto pere e gorgonzola — https://www.ilclubdellericette.it/ricette/con/pere
+- 223. Pasta e patate alla napoletana con provola — https://passportplate.com/fr/recipes/riz-gras/
+- 224. Mezze maniche alla gricia — https://www.ricetteincucina.it/sr/ricetta/carbonara/
+- 225. Linguine al limone e ricotta salata — https://delicemeal.com/lemon-ricotta-pasta/
+- 226. Risotto barbabietola e caprino — https://theculinarycanvas.com/pages/beetroot-goat-cheese-risotto
+- 227. Orecchiette broccoli, acciughe e pangrattato — https://www.zerozucchero.it/recipes/view/28
+- 228. Gnocchi di ricotta con burro e salvia — https://recipe-deck.com/recipe/lemony-ricotta-gnocchi-with-brown-butter-sage
+- 229. Risotto al nero di seppia — https://57hours.com/adventure/croatia-running-tour/
+- 230. Pasta con crema di peperoni arrostiti e feta — https://thermokoch.de/en/pasta-with-roasted-red-pepper-feta-sauce/
+- 231. Pasta al forno melanzane e scamorza affumicata — https://www.lespatesfraichesdephanie.com/gratin-de-pates-aubergine-et-scamorza-fumee-delicieuse-recette
+- 232. Cosce di pollo al forno con limone e olive — https://colorful.eu.org/4444307965562772395/snl-season-1-cast-where-are-they-now.html
+- 233. Involtini di pollo con speck e fontina — https://www.buonissimo.it/lericette/involtino-allo-speck-268118/amp/
+- 234. Polpette di pollo e zucchine al limone — https://recipebyamelia.com/tag/meal-prep/
+- 235. Scaloppine di tacchino al marsala e funghi — https://www.canadianliving.com/food/baking-and-desserts/article/mocha-chocolate-crackles-downloadable-labels
+- 236. Braciole di manzo al sugo con pecorino — https://www.savoryexperiments.com/italian-beef-braciole-recipe/comment-page-3/
+- 237. Spezzatino di tacchino con funghi e piselli — https://urbankitchenfinds.com/turkey-a-la-king-recipe/
+- 238. Costolette di maiale alla senape e miele in padella — https://foxeslovelemons.com/honey-mustard-pork-chops/comment-page-1/
+- 239. Filetto di maiale alle mele e cipolle rosse — 
+- 240. Salsiccia al forno con patate e peperoni — https://eatpot.com/recipes/sheet-pan-sausage-peppers-and-potatoes/
+- 241. Pollo alla birra in padella con cipolle — https://recetagallega.es/recomendacion/carne-guisada
+- 242. Salmone in padella al miso e sesamo con riso — 
+- 243. Tartare di salmone, avocado e lime — https://pichcik.pl/przepisy/tatar-z-lososia-z-awokado
+- 244. Insalata tiepida di patate, salmone affumicato e yogurt all'aneto — https://www.chefit.app/recipes/potato-salad-with-hot-smoked-salmon
+- 245. Orata in padella con pomodorini, capperi e olive — https://cookery-store.ca/blogs/newsletter/food-is-our-love
+- 246. Branzino al sale con erbe e limone — https://theonionstate.com/recipes/branzino-in-salt-crust
+- 247. Triglie alla livornese — https://cookingwithewa.com/en/recipe/baccala-alla-livornese
+- 248. Polpo alla griglia con patate e paprika affumicata — https://www.elportdelaselva.cat/ca/turisme/on-menjar/restaurants/restaurant-del-monestir-sant-pere-de-rodes/
+- 249. Calamari ripieni al sugo di pomodoro — https://trueitaliantable.co.uk/sarde-a-beccafico-sicilian-stuffed-sardines/
+- 250. Cozze alla marinara con crostini — https://constantinospastabowls.com/menu
+- 251. Pesce spada alla siciliana con pomodorini e olive — https://www.gzrecipes.com/nl/cucinoperpassione/zwaardvis-met-kersentomaten/
+- 252. Zuppa di ceci e rosmarino con crostini all'aglio — https://www.giallozafferano.com/recipes/chickpea-soup.html
+- 253. Fagioli all'uccelletto con polenta morbida — https://citigrove.com/mobile/meals/italian/breakfast
+- 254. Insalata di lenticchie, feta, cetriolo e menta — https://gratefulgrazer.kit.com/posts/your-favorite-recipes-of-2025
+- 255. Polpette di lenticchie al sugo di pomodoro — https://www.drveganrecipes.net/vegan-meatballs/
+- 256. Torta salata ricotta e spinaci con pinoli — https://receptenpret.nl/spinazie-ricottataart-met-pijnboompitten/
+- 257. Parmigiana di zucchine con mozzarella e basilico — https://gourli.com/zucchini-parmesan-97081/
+- 258. Uova al curry con piselli e riso basmati — https://www.americastestkitchen.com/recipes/17089-egg-curry-with-tomato-coconut-milk-and-peas
+- 259. Cavolfiore intero speziato con yogurt e tahina — https://www.biznad.org/roasted-cauliflower/
+- 260. Farinata di ceci con cipolle e rosmarino — https://vkusnaya-kuhnya.com/italyanskaya-farinata-s-krasnym-lukom-i-rozmarinom/
+- 261. Minestra di orzo, borlotti e cavolo nero — https://apertureoncourt.com/italian-barley-vegetable-soup-recipe-for-winter/
+- 262. Manzo alla birra con cipolle in pentola a pressione — https://www.maisonvictor.fr/blogs/magazine/boeuf-braise-a-la-biere-brune-recette
+- 263. Pollo al vino bianco e olive in pentola a pressione — https://justrecipes.net/de/rezepte/pollo-alla-cacciatora-bianco/
+- 264. Lenticchie in umido con salsiccia in pentola a pressione — https://www.cucinabyelena.com/web-stories/italian-sausage-soup/
+- 265. Zuppa di farro e borlotti in pentola a pressione — https://cookingismylife.com/tuscan-farro-soup/
+- 266. Risotto salsiccia e zafferano in pentola a pressione — https://www.loghinobelfiore.it/risotto-con-porri-salamella-mantovana-e-zafferano/
+- 267. Stufato di agnello con ceci e spezie in pentola a pressione — https://zazarecipes.com/category/lamb-recipes/
+- 268. Vellutata di cavolfiore e porri in pentola a pressione — https://abeautifulmess.com/creamy-cauliflower-and-leek-soup/?ref=popsugar.com&=___psv__p_42859237__t_w_
+- 269. Polenta cremosa con funghi e taleggio in pentola a pressione — https://yummybric.com/creamy-garlic-polenta-with-mushrooms/
+- 270. Insalata di sgombro, cannellini e pomodorini post-turno — https://soulplates.app/
+- 271. Pollo saltato al limone con zucchine e couscous post-turno — https://russleemerch.com/products/recipe-lemon-herb-chicken-couscous-skillet
+- 272. Frittata di albumi con fesa di tacchino e formaggio spalmabile — https://soulspirehome.com/blog/diet-lunch-dash/
+- 273. Gamberi saltati aglio e paprika con riso veloce post-turno — https://pinrezepte.de/einfaches-one-pan-garlic-shrimp-and-rice-rezept/
+- 274. Insalata di pollo, avocado e yogurt alle erbe post-turno — https://slowcookersrecipes.com/avocado-chicken-salad/
+- 275. Pasta di ceci con tonno, pomodorini e olive post-turno — https://www.srbija.one/pasta-salata-savrsen-letnji-recept/
+- 276. Wrap di tacchino saltato, peperoni e salsa yogurt post-turno — https://primespatula.com/recipes/healthy-turkey-taco-wraps
+- 277. Insalata di uova sode, tonno e skyr con cetrioli post-turno — https://savoro.do/dietas/deficit-calorico
+- 278. Tofu saltato teriyaki con edamame post-turno — https://grilldrip.com/teriyaki-tofu-buddha-bowl-recipe/
+- 279. Ricotta montata con pomodorini, basilico e pane tostato post-turno — https://shelfmoment.com/toast-topping-ideas/
+- 280. Porridge salato con uovo in camicia e parmigiano — https://shebokusiyo.com/low-calorie-lunch-ideas/
+- 281. Yogurt greco con pere, noci e miele — https://enmicocina.com/recetas/bowl-de-yogur-con-pera-y-nuez
+- 282. Toast integrale con burro di arachidi, banana e cannella — https://cooksbloom.com/10-pre-gym-snack-ideas/
+- 283. Smoothie verde mango, spinaci e yogurt greco — https://www.cookaifood.com/recipe/mango-spinach-smoothie
+- 284. Uova alla coque con pane tostato e avocado — https://www.egginfo.co.uk/recipes/tom-daleys-boiled-egg-and-avocado-soldiers
+- 285. Barrette avena, datteri e arachidi senza cottura — https://smishapp.com/en/recipes?tag=under-500&colectie=fara-zahar
+- 286. Torta di carote e mandorle — https://www.sauton.it/category/ricette/colazione/page/2/
+- 287. Crumble di mele e cannella — https://www.gotzeplus.com/blogs/news/apple-cinnamon-crumble
+- 288. Salame di cioccolato con biscotti e nocciole — https://www.jvflex.com.br/?j=187105215
+- 289. Torta di ricotta e limone senza base — https://drsambailey.com/members-area/recipes/lemon-ricotta-cake/
+- 290. Pere cotte al vino rosso e spezie — https://coindessaveurs.com/poires-au-vin-rouge-epices/
+- 291. Gelato alla banana e burro di arachidi — https://www.gutfriendlyswaps.com/
+- 292. Biscotti avena e uvetta — https://humblerecipe.com/funfetti-cookies-recipe/
+- 293. Bibimbap di manzo, verdure e uovo — https://realmefoods.com/bibimbap-recipe/
+- 294. Pho di manzo veloce con erbe fresche — https://www.thebreslin.com/what-does-pho-taste-like/
+- 295. Tom kha gai: zuppa di pollo, cocco e lime — https://foodsadventures.com/wprm_print/thai-tom-kha-gai-coconut-chicken-soup
+- 296. Enchiladas di pollo e fagioli neri — https://www.oldelpaso.co.uk/recipes/easy-chicken-and-black-bean-enchiladas/d473b808-1116-4aba-8ec5-5a56bc74d7a9
+- 297. Okonomiyaki cavolo e gamberi — https://arise-app.com/dish/Okonomiyaki-with-Shrimp-and-Potato-Salad
+- 298. Katsudon: maiale impanato, uovo e riso — https://www.eatkoreanstyle.com/
+- 299. Paella di pesce e verdure per amici — https://staging-test.surlatable.com/cooking-class/online-global-cuisine-paella-eastern-time/CFA-7618929
+- 300. Polenta concia con funghi e salsiccia per amici — https://apertureoncourt.com/category/alpine/
+- 301. Grigliata mista con chimichurri e patate per amici — https://www.privatechefinlisbon.com/
+- 302. Fonduta valdostana con crostini e verdure per amici — https://seeat.ai/es/guide/cuisine/austrian-swiss/fondue
