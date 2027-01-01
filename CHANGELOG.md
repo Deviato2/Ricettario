@@ -6,6 +6,13 @@ aggiornata con punti elenco in parole semplici, prima di pubblicare.
 
 ## Ultima versione
 
+- 🪶 App molto più leggera: da circa 44 MB a circa 24 MB
+- Stesse 500 ricette, ognuna con la sua foto, sempre senza internet
+- Foto ottimizzate per lo schermo del telefono, stessa qualità a vista
+- Ricette, menù, note e lista svuota-frigo restano come prima
+
+## Build 108
+
 - 🍝 200 ricette nuove: ora sono 500 in tutto, ognuna con la sua foto
 - Trentino e Piemonte: canederli, spätzle, bagna cauda, agnolotti del plin
 - Primi, carne, pesce e tante vegetariane con i legumi

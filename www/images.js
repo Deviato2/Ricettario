@@ -1,4 +1,4 @@
-// Foto specifiche per ricetta — Chef in Tasca (offline, data URI JPEG 720x480).
+// Foto specifiche per ricetta — Chef in Tasca (offline, data URI WebP 600x400, alleggerite dalla build 109).
 // Una foto per ciascuna delle 500 ricette, mappata per id ricetta (niente parole chiave).
 // Fonti (pagina di provenienza per ciascuna foto; crediti anche nel README):
 // 1. Risotto zucca e funghi in pentola a pressione — https://www.ricetteperbimby.it/ricette/risotto-zucca-e-funghi-porcini-bimby

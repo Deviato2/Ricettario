@@ -118,7 +118,8 @@ resta in silenzio e l'app funziona offline come sempre.
 - Le foto sono **specifiche per ciascuna ricetta** (una per scheda, 500 in
   tutto, mappate per id ricetta in `www/images-1.js`…`www/images-21.js`
   (con crediti e `imageForRecipe` in `www/images.js`), incorporate in base64
-  720×480 così l'app resta offline). La pizza (id 118, "Pizza in teglia")
+  WebP 600×400 così l'app resta offline e leggera: dalla build 109 le
+  foto pesano circa 17 MB in tutto invece di 37 MB). La pizza (id 118, "Pizza in teglia")
   ha una foto di pizza rettangolare in teglia. Crediti/fonti in fondo.
 
 ## Crediti foto
