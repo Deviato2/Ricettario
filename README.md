@@ -1,6 +1,6 @@
 # Chef in Tasca
 
-App Android personale, **offline**, con **300 ricette** italiane, **kcal e proteine per porzione** su ogni scheda,
+App Android personale, **offline**, con **500 ricette** italiane, **kcal e proteine per porzione** su ogni scheda,
 **menù settimanale con lista della spesa aggregata**, **«Che cucino stasera?»**,
 **filtro vegetariano**, **sostituzioni ingredienti**, **modalità mani libere**
 e la funzione **Svuota-frigo**: inserisci gli ingredienti che hai in frigo (anche quelli in
@@ -90,8 +90,8 @@ resta in silenzio e l'app funziona offline come sempre.
 ## Note tecniche
 
 - App **Capacitor** (come Outfit Creator): interfaccia web in `www/`
-  (`index.html` + `recipes.js` con le 300 ricette + `images.js` e le parti
-  `images-1.js`…`images-8.js` con le foto incorporate in base64, così
+  (`index.html` + `recipes.js` con le 500 ricette + `images.js` e le parti
+  `images-1.js`…`images-21.js` con le foto incorporate in base64, così
   funziona tutto offline; le foto sono divise in più file perché un unico
   file era troppo grande da pubblicare sul repository).
 - **Novità nel banner di aggiornamento**: oltre al numero di build, l'app
@@ -115,15 +115,15 @@ resta in silenzio e l'app funziona offline come sempre.
   ("build N") e la confronta con quella installata; il plugin nativo
   `Update` (generato da `scripts/patch-android.js`) gestisce permesso di
   installazione, download con DownloadManager e apertura dell'installer.
-- Le foto sono **specifiche per ciascuna ricetta** (una per scheda, 300 in
-  tutto, mappate per id ricetta in `www/images-1.js`…`www/images-8.js`
+- Le foto sono **specifiche per ciascuna ricetta** (una per scheda, 500 in
+  tutto, mappate per id ricetta in `www/images-1.js`…`www/images-21.js`
   (con crediti e `imageForRecipe` in `www/images.js`), incorporate in base64
   720×480 così l'app resta offline). La pizza (id 118, "Pizza in teglia")
   ha una foto di pizza rettangolare in teglia. Crediti/fonti in fondo.
 
 ## Crediti foto
 
-Una foto per ciascuna delle 300 ricette, scelta per rappresentare quel
+Una foto per ciascuna delle 500 ricette, scelta per rappresentare quel
 piatto specifico. Pagina di provenienza di ciascuna foto:
 
 - 1. Risotto zucca e funghi in pentola a pressione — https://www.ricetteperbimby.it/ricette/risotto-zucca-e-funghi-porcini-bimby
@@ -426,3 +426,203 @@ piatto specifico. Pagina di provenienza di ciascuna foto:
 - 300. Polenta concia con funghi e salsiccia per amici — https://apertureoncourt.com/category/alpine/
 - 301. Grigliata mista con chimichurri e patate per amici — https://www.privatechefinlisbon.com/
 - 302. Fonduta valdostana con crostini e verdure per amici — https://seeat.ai/es/guide/cuisine/austrian-swiss/fondue
+- 303. Canederli in brodo — https://www.ricettacucina.com/canederli-alto-adige/
+- 304. Canederli asciutti con burro e salvia — https://www.vinoqualitaprezzo.com/aromi-sentori-vini/erba-fieno/
+- 305. Spätzle agli spinaci con speck e panna — https://www.reteriservealpiledrensi.tn.it/spatzle-di-spinaci-la-ricetta-semplice-che-sembra-piu-complessa-di-quello-che-e/
+- 306. Tortel di patate con cavolo cappuccio — https://www.nonnogino.it/ricette/tortel-di-patate/
+- 307. Zuppa d'orzo e speck — https://www.reteriservealpiledrensi.tn.it/minestra-di-orzo-alla-tirolese-il-comfort-food-di-montagna-che-conquista-al-primo-cucchiaio/
+- 308. Carne salada con fagioli borlotti — https://www.italiamagnifica.com/it/regioni/cosa-vedere-in-trentino-alto-adige
+- 309. Schlutzkrapfen ricotta e spinaci — https://www.rezepte-platz.de/oesterreichische-rezepte
+- 310. Tosella in padella con polenta morbida — https://rossiwrites.com/italy/day-trips-italy/paneveggio-violins-forest-dolomites-italy/
+- 311. Smacafam trentino — https://lovojo.it/ricette-della-dispensa/smacafam-trentino/
+- 312. Strudel di mele — https://cucinare.meglio.it/ricetta-della-settimana.htm
+- 313. Torta di grano saraceno con confettura di mirtilli — https://www.lachiona.it/ricetta/ricetta-torta-grano-saraceno-mirtilli-rossi/
+- 314. Crauti stufati con costine e patate — https://recipverse.blogspot.com/2021/04/country-style-ribs-with-sauerkraut-and.html
+- 315. Trota in padella con burro, salvia e polenta — https://stays.dogfriendlyretreats.com/hotel/lunca/casa-pescarilor/
+- 316. Gnocchi di pane con speck e formaggio di malga — https://www.buttalapasta.it/articolo/ricetta-del-giorno-22-giugno-2024/198031/
+- 317. Orzotto allo speck e formaggio — https://cucinadirosa.net/orzotto-alla-pusterese-con-speck-e-formaggio-di-malga-trentino-alto-adige/
+- 318. Agnolotti del plin al sugo d'arrosto — https://lericettediunavolta.it/category/ricette/primi-di-una-volta/
+- 319. Bagna cauda con verdure crude e cotte — https://www.ricetteregionali.net/ricette-regionali-piemontesi-piemonte.html
+- 320. Fritto misto alla piemontese — https://soschmecktitalien.tahayhub.com/recipes/?sites=5&categories=1b3c865a-b20c-5f73-9bf0-2a84e914424c
+- 321. Tajarin burro e salvia — https://ricette.trucosdelabuela.com/tajarin-piemontesi-al-burro-e-salvia-taglio-sottile-a-coltello/
+- 322. Risotto al Barolo — https://www.italianstylecooking.net/die-besten-risotto-rezepte/
+- 323. Bollito misto con salsa verde — https://ricettalab.com/bagnetto-verde/
+- 324. Acciughe al verde — https://www.ricettacucina.com/acciughe-al-verde/
+- 325. Insalata russa — https://www.ilclubdellericette.it/ricetta/insalata-russa
+- 326. Tomini elettrici — https://www.agrodolce.it/ricette-tomini-freschi
+- 327. Gnocchi al Castelmagno — https://www.ilclubdellericette.it/ricetta/gnocchi-al-castelmagno
+- 328. Panissa vercellese — https://www.aziendabiologicalesca.it/ricette/risotti/Panissa-vercellese.html
+- 329. Torta di nocciole — https://fooby.ch/it/ricette/17894/torta-di-nocciole-piemontese
+- 330. Paste di meliga — https://www.soniaperonaci.it/paste-di-meliga/
+- 331. Zabaione caldo — https://www.soniaperonaci.it/ricette/festivita/natale/page/2/
+- 332. Capunet di verza ripieni — https://www.buttalapasta.it/page/967/
+- 333. Spaghetti alla chitarra con pomodorini e basilico — https://glovoapp.com/it/en/varese/trattoria-dal-marietto-mxp/
+- 334. Bucatini cacio, pepe e guanciale croccante — https://iosemplicementeincucina.altervista.org/bucatini-cacio-pepe-e-guanciale/
+- 335. Rigatoni alla vaccinara — https://www.ricetteregionali.net/ricette-regionali-laziali-lazio-salse-ragu-di-coda-alla-vaccinara.html
+- 336. Penne all'arrabbiata — https://www.dueamicheincucina.it/2016/07/penne-allarrabbiata.html
+- 337. Fusilli con crema di zucchine e menta — https://thestovediaries.com/2021/05/13/fusilli-con-crema-di-zucchine-e-menta-pasta-with-courgettes-and-mint-cream/comment-page-1/
+- 338. Tagliatelle al ragù bianco di vitello — https://www.bauer.it/recipe_type/primi/?_page=2
+- 339. Pappardelle ai porcini e timo — https://cucinadirosa.net/category/primi-piatti/page/4/
+- 340. Lasagna verde alla bolognese — https://www.ricetteregionali.net/ricette-ricerca-risultati.asp?ingredienti=olio+di+semi
+- 341. Cannelloni ricotta e spinaci — https://www.dolcienonsolo.it/cannelloni-con-ricotta-e-spinaci/
+- 342. Ravioli ricotta e limone con burro e salvia — https://imperialpdx.com/author/imperial/page/74/
+- 343. Tortellini in brodo — https://linasaporiedelizie.it/de/blogs/ricette/tortellini-in-brodo-ricetta-ufficiale-della-tradizione-bolognese
+- 344. Passatelli in brodo — https://lericettediunavolta.it/category/ricette/primi-di-una-volta/page/2/
+- 345. Risotto alla parmigiana — https://www.ilclubdellericette.it/ricetta/risotto-alla-parmigiana
+- 346. Risotto zucca e amaretti — https://www.pentolamatta.com/risotto-zucca-e-amaretti/
+- 347. Risotto radicchio e taleggio — https://www.gzrecipes.com/de/gustoamoreefantasie/risotto-mit-rotem-radicchio-und-taleggio/
+- 348. Risotto gamberi e zucchine — https://www.sicucina.it/ricetta/risotto-con-zucchine-e-gamberetti/
+- 349. Risotto pomodoro e burrata — https://www.mrcook.app/fr/profile/tamaracor
+- 350. Orzotto verdure e pecorino — https://www.buttalapasta.it/ricette/ricetta-orzotto-con-verdure/20508/
+- 351. Gnocchi alla romana — https://yummymeals.app/fr/recettes/gnocchi-alla-romana
+- 352. Gnocchi di zucca con burro e salvia — https://ilcalabresedelnord.com/en/blogs/ricette/gnocchi-zucca-burrino-salvia
+- 353. Zuppa di ceci e castagne — https://www.ilclubdellericette.it/ricetta/zuppa-ceci-castagne
+- 354. Zuppa di fagioli e cavolo nero — https://www.ricettemagiche.it/zuppa-di-cavolo-nero-toscana/
+- 355. Minestra di lenticchie e pasta corta — https://www.gzrecipes.com/es/clapfood/minestron-rustico-con-lentejas/
+- 356. Crema di broccoli con crostini e acciughe — https://www.pinterest.jp/diananjesusr/soups/
+- 357. Vellutata di zucca e zenzero — https://www.portamidamangiare.it/ricette/vegana/vellutata-di-zucca-e-zenzero
+- 358. Zuppa di cipolle e patate con gruviera — https://www.nonsolopiccante.it/2026/12/23/zuppa-di-cipolle/
+- 359. Pasta con sarde e finocchietto — https://www.cucinalo.com/ricette/pasta-con-le-sarde
+- 360. Linguine con bottarga e limone — https://www.agrodolce.it/ricette/linguine-bottarga-e-limone
+- 361. Spaghetti con tonno fresco e pomodorini — https://claudiaandjulia.com/it/blogs/generale/spaghetti-di-semola-con-pomodori-ciliegia-e-tonno-fresco-marinato
+- 362. Pasta fredda con pesto, patate e fagiolini — https://donvincenzo.eu/blogs/news/le-ricette-di-don-vincenzo
+- 363. Pollo ruspante al forno con erbe e limone — https://it.vihaad.com/petto-pollo-intero-ricette-pollo-arrosto-limone-rosmarino/
+- 364. Sovracosce di pollo alla paprika e patate — https://kitchen.amwaly.com/blog/194229/%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%A8%D8%B7%D8%A7%D8%B7%D8%B3-%D8%A8%D9%81%D8%B1%D8%A7%D8%AE
+- 365. Pollo in umido con olive e capperi — http://konyharegeny.com/
+- 366. Fesa di tacchino in padella con funghi e panna leggera — https://www.aiafood.com/it/ricette/scaloppine-di-tacchino-ai-funghi/
+- 367. Polpettone di tacchino e ricotta — https://www.parliamodicucina.com/polpettone-di-tacchino-al-forno/amp/
+- 368. Hamburger di tacchino con senape e insalata — https://chiaramagazine.it/es/articoli/burger-tacchino-ricotta-rucola/
+- 369. Spezzatino di vitello con piselli — https://nutrizionistasantini.it/articoli/secondi-piatti-per-capodanno-ricette-leggere-e-raffinate/
+- 370. Ossobuco alla milanese con gremolata — https://justrecipes.net/it/ricette/osso-buco-alla-milanese-gremolata/
+- 371. Brasato di manzo con polenta — https://www.nonsolopiccante.it/2026/10/04/brasato-di-manzo/
+- 372. Stracotto di manzo al vino rosso — https://www.cantinedidolianova.it/ricetta-stracotto-di-manzo-al-vino-rosso/
+- 373. Bistecca di manzo al pepe verde — https://en.recipesaround.com/ricetta/secondi-piatti/carne/bistecche-di-manzo-al-pepe-verde/
+- 374. Filetto di manzo in crosta di erbe — https://www.mygoldenrecipes.com/herb-crusted-beef-tenderloin-recipe/
+- 375. Polpette di manzo e ricotta al sugo — https://luciahickory.blogspot.com/2021/04/figo-19-fatti-su-polpette-morbide-al.html
+- 376. Costine di maiale in umido con patate — https://www.assaggialapuglia.it/recipe/spezzatino-di-maiale-con-patate/
+- 377. Salsiccia in padella con fagioli borlotti — https://news.heyelya.com/it/salsiccia-e-fagioli-la-ricetta-del-piatto-rustico-e-sostanzioso
+- 378. Luganega con polenta e funghi — https://dulcisinfundoblog.it/tag/piatto-unico/
+- 379. Maiale in agrodolce con peperoni — https://www.chedonna.it/page/98/?s
+- 380. Scaloppine di maiale al limone — https://ricettaqubi.it/11532-scaloppine-maiale-limone/
+- 381. Involtini di vitello con prosciutto e salvia — https://www.ricettacucina.com/topic/ricette-con-carne-di-vitello/
+- 382. Agnello al forno con patate e rosmarino — https://ricettafornobox.casa/categoria/secondi-piatti/
+- 383. Costolette d'agnello alla griglia con menta — https://www.recipeve.net/grilled-lamb-chops-with-mint-sauce/
+- 384. Coniglio alla ligure con olive taggiasche — https://apertureoncourt.com/wprm_print/coniglio-alla-ligure-rabbit-braised-with-olives-pine-nuts-and-white-wine
+- 385. Anatra in padella con arancia e miele — https://vargasavourrecipes.com/duck-breasts-with-orange-sauce/
+- 386. Spiedini misti di carne e verdure — https://www.qiqituan.com/roulei/roulei-21290-2026-07-11.html
+- 387. Carne alla griglia con salsa verde — https://www.pinterest.de/pin/grilled-skirt-steak-recipe--537687643028992762/
+- 388. Branzino in padella con limone e capperi — https://vikalinka.com/search/pasta/page/9/
+- 389. Orata al forno con patate, olive e pomodorini — https://en.recipesaround.com/ricetta/secondi-piatti/pesce/orata-al-forno-con-patate/
+- 390. Merluzzo in umido con ceci e rosmarino — https://www.177milkstreet.com/recipes/cod-chickpeas-tomato-rosemary-sauce?token=TGHS6JOmX4IR3zZlbn53sRxxZWipB_zw
+- 391. Nasello in padella con piselli — http://mikeyandthekitchen.com/2022/02/11/cod-with-wine-roasted-peas-brown-butter/
+- 392. Platessa in crosta di pangrattato e limone — https://www.brayneandprice.com/products/10320-breaded-plaice
+- 393. Sogliola alla mugnaia — https://easychefpro.com/recipes/meal/lunch/116/
+- 394. Tonno in padella con cipolle caramellate — https://www.knuspr.de/en-DE/chef/3620-atun-encebollado-andalusisches-thunfischsteak-mit-zwiebeln
+- 395. Pesce spada alla griglia con salmoriglio — https://granogiuseppa.com/pages/family-recipes
+- 396. Salmone in padella con crema di piselli e menta — https://blog.goodpairdays.com/salmon-with-pea-puree/
+- 397. Trota al cartoccio con verdure — https://www.ricettefit.it/ricetta/frittata-di-albumi-con-erbette-e-ricotta-light/
+- 398. Sgombro in padella con finocchi e arancia — https://les-epices-curieuses.com/produit/bouquets-garnis-bio-thym-romarin-fenouil/?add-to-cart=21158
+- 399. Sardine alla griglia con pangrattato profumato — https://phileosevoo.com/blogs/recipes/mediterranean-garlic-and-herb-crusted-roasted-sardines
+- 400. Alici marinate con limone e prezzemolo — https://www.ricetteregionali.net/ricette-regionali-liguri-liguria-antipasti-acciughe-marinate-alla-ligure.html
+- 401. Calamari in umido con patate — https://receitasparatodososgostos.net/2024/
+- 402. Moscardini in umido con pomodoro e crostini — https://orapesce.it/blogs/ricette/crostini-con-moscardini-in-umido
+- 403. Gamberoni alla griglia con aglio e prezzemolo — https://blog.soplaya.com/only-farms/grigliate-senza-carne-scopri-come/
+- 404. Cozze gratinate — https://www.ricetteoneste.it/ricette/cozze-gratinate-forno-pangrattato-limone/
+- 405. Vongole in padella con pomodorini — https://noregrettispaghetti.co/maccheroni-with-pipis/
+- 406. Baccalà mantecato con polenta — https://ilcalabresedelnord.com/nb/blogs/ricette/baccala-mantecato-polenta-morbida
+- 407. Cacciucco alla livornese con pane tostato — https://www.italiamagnifica.com/en/articles/italian-christmas-eve-menu
+- 408. Burger di ceci e zucchine — https://www.agrodolce.it/ricette/hamburger-di-fagioli-e-zucchine
+- 409. Polpette di fagioli rossi e noci — https://www.digestrecipes.com/kidney-bean-walnut-oven-balls-pepper-sauce/
+- 410. Curry di lenticchie verdi e patate — https://www.cocinarico.es/index.php/receta/lentejas-con-verduras-y-patatas-al-curry
+- 411. Dahl di piselli spezzati e curcuma — https://sandhyahariharan.co.uk/yellow-split-peas-dal/
+- 412. Ceci in umido con spinaci e pomodoro — https://www.planmymeals.ai/portuguese-recipes/stewed-chickpeas-with-spinach
+- 413. Ceci e bietole in umido con limone — https://www.latuadietapersonalizzata.it/category/ricette-vegetariane/page/12/
+- 414. Lenticchie stufate con verdure e alloro — https://ricettefitness.it/categorie/pranzo
+- 415. Insalata di ceci, carote, sedano e yogurt alle erbe — https://plenoa.app/recipes/carrot-yogurt-chickpea-salad
+- 416. Farro con verdure grigliate e scamorza — https://www.salepepe.it/news/cultura-del-cibo/farro-10-ricette-veloci/
+- 417. Quinoa con broccoli, ceci e tahina — http://thetastyother.com/tag/food-for-thought/
+- 418. Couscous con verdure speziate e mandorle — https://www.ricettefit.it/ricetta/couscous-alle-verdure-fit-con-curcuma-basilico-e-mandorle/
+- 419. Riso integrale con edamame e verdure — https://savoreveryeat.com/20-protein-packed-salads-filling-meal/
+- 420. Tofu in padella con funghi e salsa di soia — https://ricette-parlanti.com/ricette/tofu-con-funghi
+- 421. Tempeh in umido con pomodoro e olive — https://www.cucinabotanica.com/ricette/tempeh-alla-mediterranea/
+- 422. Seitan in padella con funghi e rosmarino — https://primochef.it/ricetta-scaloppine-di-seitan-ai-funghi/cucina-naturale/
+- 423. Melanzane ripiene di riso e verdure — https://www.mentesanaincorposano.it/tag/ricette/page/2/
+- 424. Peperoni ripieni di couscous e feta — https://cusinary.com/de-de/recipes/0d249ef68ff26575f6a94d80c8a6691c-gefullte-paprika-mit-bulgur-und-feta.html
+- 425. Zucchine ripiene di ricotta e basilico — https://www.profumodicannellaecioccolato.com/2022/09/zucchine-ripiene-ricotta-e-basilico.html
+- 426. Cavolfiore al forno con paprika e yogurt — https://www.ricettefit.it/ricetta/cavolfiore-gratinato-al-forno-con-salsa-allo-yogurt-e-paprika/
+- 427. Broccoli gratinati con besciamella leggera — https://www.zuccheroedolcimagie.it/ricetta/broccoli-gratinati-al-forno/
+- 428. Frittata di verdure al forno — https://www.ricettefit.it/ricetta/frittata-al-forno-con-verdure-miste/
+- 429. Torta salata porri, ricotta e timo — https://www.cookthelook.it/torta-salata-porri-ricotta/
+- 430. Quiche ai funghi e taleggio — https://www.pinterest.fr/francelinero/brioche/
+- 431. Hummus di fagioli cannellini e rosmarino — https://www.ilgiornaledelcibo.it/ricette-vegane-facili/
+- 432. Falafel al forno con salsa yogurt e insalata — https://www.thegreenpantry.it/2022/02/falafel-vegani-e-senza-glutine-la-mia-ricetta-facilissima/
+- 433. Spezzatino di manzo con patate in pentola a pressione — https://getafiyet.com/it/ricette/spezzatino-di-manzo
+- 434. Pollo in umido con peperoni in pentola a pressione — https://cronachedibirra.it/rubriche/birra-e-abbinamenti/56703/blond-ale-e-abbinamenti-gastronomici-4-squisiti-accostamenti-con-specialita-regionali/
+- 435. Costine di maiale con crauti in pentola a pressione — https://www.trentinoqualita.it/it/ricette/crauti-trentini-e-costine-di-maiale_363_idri/
+- 436. Brasato di vitello in pentola a pressione — https://celesteancona.it/ricette-della-tradizione/
+- 437. Lenticchie con verdure in pentola a pressione — https://solomonsingletary.blogspot.com/2022/10/italian-lentil-soup-recipe-slow-cooker.html
+- 438. Zuppa di ceci e rosmarino in pentola a pressione — https://www.culturafood.it/territorio.asp?id=regione%2D16
+- 439. Zuppa di cavolo nero, patate e cannellini in pentola a pressione — https://www.papolab.com/blog/ricetta-ribollita-toscana.html
+- 440. Risotto ai funghi in pentola a pressione — https://www.melarossa.it/ricette/ultime-dalla-cucina/ricette-con-riso/
+- 441. Orzotto con verdure in pentola a pressione — https://www.le-gumi.it/orzotto-con-verdure-al-timo/
+- 442. Polenta con salsiccia in pentola a pressione — https://www.salepepe.it/ricette/secondi/di-carne/carni-miste/polenta-e-salsiccia/
+- 443. Brodo di manzo in pentola a pressione — https://staticfanpage.akamaized.net/wp-content/uploads/sites/22/2022/01/beef-broth.jpeg
+- 444. Fagioli borlotti con cotiche in pentola a pressione — https://gigliani.it/2021/12/04/fagioli-con-le-cotiche/
+- 445. Vellutata di porri e patate in pentola a pressione — https://www.ricettasprint.it/unisci-il-porri-alle-patate-e-prendi-una-pentola-non-sporchi-nulla-e-fai-una-vellutata-pazzesca/amp/
+- 446. Patate e fagiolini in pentola a pressione — https://www.regnofemminile.blog/pasta-gamberetti-pistacchio/
+- 447. Pere speziate in pentola a pressione — https://www.baccobandito.it/pere-cotte-al-vino-rosso-il-dolce-che-si-fa-da-solo-e-cosa-versarci-accanto/
+- 448. Uova strapazzate con salmone affumicato e pane integrale — https://www.buttalapasta.it/ricette/ricetta-per-le-uova-strapazzate-al-salmone-affumicato/20339/
+- 449. Frittata veloce con tonno e zucchine — https://www.lennesimoblogdicucina.com/2025/02/frittata-tonno-e-zucchine.html
+- 450. Omelette con ricotta, spinaci e pomodorini — https://www.wygodnadieta.pl/blog/dieta-lchf
+- 451. Insalata di tacchino, mele, noci e yogurt — https://www.pranzareinufficio.it/insalata-con-tacchino-mele-e-noci/
+- 452. Wrap con tacchino, hummus e verdure — https://scopri24.it/allenamento/nutrizione
+- 453. Piadina con prosciutto crudo, mozzarella e rucola — https://lessenzabolzano.com/
+- 454. Toast con uovo, avocado e semi — https://www.alicedebenedetto.it/benefici-colazione-salata/
+- 455. Bowl di riso, tonno, edamame e cetriolo — https://www.ricetteoneste.it/portate/piatti-unici/
+- 456. Couscous veloce con gamberi e piselli — https://www.deabyday.tv/cucina-e-ricette/primi/guide/14641/Cous-cous-con-piselli-e-gamberetti--la-ricetta-regina-dell-estate.html
+- 457. Pasta integrale con crema di cannellini, rosmarino e pangrattato — https://lucagrandicelli.com/5-ingredient-budget-creamy-cannellini-bean-and-rosemary-pasta/
+- 458. Gnocchi in padella con salsiccia e broccoli — https://baronmag.com/wp-content/uploads/2019/02/gnocchis-brocolis-1-sur-3.jpg
+- 459. Pollo saltato con verdure e salsa di soia — https://www.accendilucegas.it/pollo-saltato-con-verdure/
+- 460. Tacchino saltato con peperoni e riso basmati — https://www.buttalapasta.it/ricette/ricetta-tacchino-con-i-peperoni/22901/
+- 461. Manzo saltato con broccoli e zenzero — https://cdn.prod.website-files.com/688051b2905d9fcabd69f4d7/688051b2905d9fcabd69f5f2_Beef%2520%2526%2520Broccoli%2520Stir-Fry-p-1600.jpeg
+- 462. Salmone in padella con asparagi e limone — https://horizons-cdn.hostinger.com/e90b9899-08fe-4091-a12f-fc28fab5ef36/salmon-skillet-with-asparagus-DavZz.png
+- 463. Filetti di pesce bianco in padella con capperi e limone — https://themeltybite.com/recipes/easy-fish-piccata-lemon-capers
+- 464. Insalata di fagioli cannellini, tonno e cipolla rossa — https://cookingontheweekends.com/cannellini-bean-tuna-salad-recipe/
+- 465. Skyr con mango, cocco e semi di chia — https://www.1krok.ru/calories/yogurt-kokosovyy
+- 466. Fiocchi di latte con ananas, noci e semi — https://gymingdaily.com/20-clean-bulking-meal-ideas-for-beginners/
+- 467. Smoothie proteico con latte, banana e avena — https://www.inloverecipes.com/banana-oat-smoothie-recipes/
+- 468. Riso basmati per la settimana — https://spicecheck24.com/blogs/g
+- 469. Farro cotto per insalate e zuppe — https://www.culinaryhill.com/how-to-cook-farro/
+- 470. Ceci cotti in quantità — https://www.thedinnerbite.com/instant-pot-chickpeas/
+- 471. Lenticchie cotte per la settimana — https://www.k-recipes.com/crispy-roasted-lentils/
+- 472. Verdure al forno in teglia grande — https://instantcooks.com/perfect-sheet-pan-roasted-vegetables-every-time/
+- 473. Pollo grigliato da usare in più piatti — https://www.thedailymeal.com/meal-prep-hacks-to-save-you-time/
+- 474. Uova sode perfette — https://natashaskitchen.com/egg-salad-recipe/
+- 475. Salsa al pomodoro base — https://www.italianfoodexpo.net/
+- 476. Pesto di rucola e mandorle — https://ferchodelicias.company/recetas
+- 477. Vinaigrette allo yogurt e limone — https://getinspiredeveryday.com/food/greek-yogurt-dressing/
+- 478. Porridge con mele, cannella e noci — https://portatahub.it/categoria-ricetta/colazioni-sane/
+- 479. Overnight oats con cacao e banana — https://recipeslikemom.com/chocolate-banana-overnight-oats/
+- 480. Crêpes proteiche con ricotta e fragole — https://healthyfitnesscare.com/dash-diet-protein-breakfast/
+- 481. French toast con ricotta e miele — https://neighborfoodblog.com/almond-crusted-french-toast-with-whipped-ricotta-and-honey/
+- 482. Uova in camicia su pane integrale e avocado — https://cookwithsophie.com/healthy-avocado-toast-with-poached-eggs-recipe/
+- 483. Toast con ricotta, pere e noci — https://recibeez.com/recipes/pear-honey-ricotta-toast
+- 484. Smoothie mango, yogurt e avena — https://ddscarpentry.co.uk/Smoothie-Eating-Bird-Food-1940484.html
+- 485. Barrette avena, miele e semi — https://www.homegrown-kitchen.co.nz/2025/09/22/oat-seed-honey-muesli-bars/
+- 486. Muffin banana e cioccolato — https://kitchenfunwithmy3sons.com/banana-chocolate-chip-muffins/
+- 487. Torta soffice al limone e semi di papavero — https://cakezy.net/recipes/delicious-lemon-poppyseed-cake-recipe
+- 488. Torta soffice pere e cioccolato — https://www.ilgiornaledelcibo.it/ricetta/torta-pere-e-cioccolato-ricetta/
+- 489. Crostata con confettura di lamponi e mandorle — https://www.buttalapasta.it/articolo/questa-non-e-una-semplice-crostata-ma-la-torta-piu-antica-del-mondo-con-gli-ospiti-fa-un-figurone/241194/
+- 490. Blondies al cioccolato bianco e lamponi — https://entirelyelizabeth.com/raspberry-white-chocolate-blondies/
+- 491. Panna cotta allo yogurt con frutti di bosco — https://www.ricomood.com/es/recetas/panna-cotta-de-yogur-con-frutos-rojos/
+- 492. Tiramisù alle fragole — https://aclassictwist.com/strawberry-tiramisu/
+- 493. Ramen di pollo con uovo marinato — https://alwayshungry.gr/en/chicken-ramen/
+- 494. Curry verde tailandese con pollo e verdure — https://skinnymixers.com.au/skinnyasia-thai-very-green-chicken-curry/
+- 495. Pad thai vegetariano con tofu e arachidi — https://www.cilantroandcitronella.com/es/pad-thai/
+- 496. Bibimbap vegetariano con uovo — https://anyfeast.com/IN/recipe/solution-seeker/vegetarian-bibimbap-bowl
+- 497. Tacos di pesce con cavolo e lime — https://mjrecipe.com/baja-fish-tacos-with-fresh-slaw-and-cilantro-lime-sauce-recipe/
+- 498. Burrito con manzo, riso e fagioli — https://www.oliviascuisine.com/ground-beef-burritos/
+- 499. Falafel wrap con tahina e verdure — https://www.thestationrecipes.com/baked-falafel-wraps/
+- 500. Huevos rancheros con fagioli neri e avocado — https://citigrove.com/mobile/meals/mexican/breakfast
+- 501. Chana masala: ceci speziati al pomodoro con riso basmati — https://www.eatingbirdfood.com/fitnessistas-channa-masala-hiit-book-review/
+- 502. Gyoza vegetariani con cavolo e funghi — https://nyambai-restaurant.fr/recette-gyozas-vegetariens/
