@@ -30,7 +30,7 @@ const imageForRecipe = sandbox.window.imageForRecipe;
 
 check(Array.isArray(recipes), 'window.RECIPES non è un array');
 check(recipes.length >= 100, 'le ricette devono essere almeno 100, trovate ' + recipes.length);
-check(recipes.length === 300, 'ricette attese 300, trovate ' + recipes.length);
+check(recipes.length === 500, 'ricette attese 500, trovate ' + recipes.length);
 
 const CATEGORIES = ['antipasti', 'primi', 'secondi', 'contorni', 'dolci', 'piatti_unici', 'colazioni', 'basi', 'bevande'];
 const titles = new Set();
@@ -135,7 +135,12 @@ if (fs.existsSync(indexPath)) {
   for (const [q, first] of expectFirst)
     check(search(q)[0] === first,
       'ricerca "' + q + '": primo risultato atteso "' + first + '", trovato "' + (search(q)[0] || 'nessuno') + '"');
-  for (const q of ['pollo', 'tonno', 'guanciale', 'post-turno', 'nerano', 'bibimbap', 'paella', 'fonduta', 'katsudon', 'farinata', 'triglie', 'okonomiyaki'])
+  for (const q of ['pollo', 'tonno', 'guanciale', 'post-turno', 'nerano', 'bibimbap', 'paella', 'fonduta', 'katsudon', 'farinata', 'triglie', 'okonomiyaki',
+    /* 200 nuove 2027-01-01: un titolo per blocco/categoria */
+    'canederli', 'bagna cauda', 'schlutzkrapfen', 'agnolotti', 'tajarin', 'lasagna verde',
+    'cacio pepe guanciale', 'ossobuco milanese', 'cacciucco', 'branzino padella',
+    'falafel forno', 'chana masala', 'spezzatino pressione', 'pere speziate pressione',
+    'wrap tacchino hummus', 'meal prep', 'crêpes proteiche', 'gyoza vegetariani', 'ramen pollo'])
     check(search(q).length > 0, 'ricerca "' + q + '": nessun risultato');
 }
 

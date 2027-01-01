@@ -1,7 +1,8 @@
-/* 300 ricette — Chef in Tasca (offline).
+/* 500 ricette — Chef in Tasca (offline).
    Kcal/proteine per porzione: stime calcolate dagli ingredienti.
-   83 ricette aggiunte il 2026-12-31 (primi, carne, pesce, vegetariane,
-   pentola a pressione, post-turno, colazioni, dolci, etniche, cene amici). */
+   200 ricette aggiunte il 2027-01-01 (Trentino, Piemonte, primi, carne,
+   pesce, vegetariane, pentola a pressione, post-turno, meal prep,
+   colazioni/dolci, etniche). */
 window.RECIPES = [
  {
   "baseServings": 4,
@@ -38471,6 +38472,26687 @@ window.RECIPES = [
    {
     "ingredient": "Latte intero",
     "alternative": "metà latte e metà panna per più ricchezza"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 303,
+  "slug": "canederli-in-brodo",
+  "title": "Canederli in brodo",
+  "category": "primi",
+  "description": "Grandi gnocchi di pane raffermo, speck ed erbe serviti in un brodo caldo e limpido: il piatto di montagna che rimette in sesto.",
+  "baseServings": 4,
+  "totalMinutes": 75,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pane raffermo",
+    "note": "a cubetti piccoli",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "tiepido",
+    "qty": 250,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "sbattute",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Speck",
+    "note": "a cubetti piccoli",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata fine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "per soffriggere",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "solo se l'impasto è troppo morbido",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Erba cipollina",
+    "note": "tritata, più un po' per servire",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di carne",
+    "note": "per cuocere e servire",
+    "qty": 1500,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "grattugiata",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Ammolla il pane",
+    "text": "Metti il pane a cubetti in una ciotola capiente, versa il latte tiepido e le uova sbattute, mescola e lascia riposare 20 minuti, schiacciando ogni tanto con le mani.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Soffriggi speck e cipolla",
+    "text": "Sciogli il burro in padella e fai appassire la cipolla 5 minuti a fuoco dolce; aggiungi lo speck e rosolalo 3 minuti, poi lascia intiepidire.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Forma i canederli",
+    "text": "Unisci al pane speck e cipolla, prezzemolo, erba cipollina, noce moscata, sale e pepe. Impasta con le mani: deve stare insieme senza essere appiccicoso, altrimenti aggiungi la farina poco alla volta. Con le mani bagnate forma 12 palline grandi come albicocche.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Cuoci in brodo",
+    "text": "Porta il brodo a leggero bollore, cala i canederli e cuocili 15 minuti a fuoco basso, senza far bollire forte, finché vengono a galla e sono sodi.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Servi",
+    "text": "Servi 3 canederli a testa in piatti fondi con abbondante brodo caldo e una spolverata di erba cipollina.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se avanza impasto crudo, forma i canederli e congelali su un vassoio: cuociono da congelati in brodo con 5 minuti in più. Il pane ideale è quello bianco raffermo di 2-3 giorni.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "primi",
+   "brodo",
+   "comfort"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 22,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Speck",
+    "alternative": "prosciutto cotto a cubetti o pancetta affumicata"
+   },
+   {
+    "ingredient": "Brodo di carne",
+    "alternative": "brodo vegetale saporito"
+   },
+   {
+    "ingredient": "Pane raffermo",
+    "alternative": "pane integrale raffermo, con latte in più se serve"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 304,
+  "slug": "canederli-asciutti-con-burro-e-salvia",
+  "title": "Canederli asciutti con burro e salvia",
+  "category": "primi",
+  "description": "Gli stessi canederli di pane e speck, ma asciutti, lucidi di burro fuso alla salvia e con una pioggia di grana: più ricchi, da domenica in malga.",
+  "baseServings": 4,
+  "totalMinutes": 70,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pane raffermo",
+    "note": "a cubetti piccoli",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "tiepido",
+    "qty": 250,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "sbattute",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Speck",
+    "note": "a cubetti piccoli",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata fine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "30 g per il soffritto, 60 g per condire",
+    "qty": 90,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salvia",
+    "note": "foglie fresche",
+    "qty": 12,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Grana Padano",
+    "note": "grattugiato",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "solo se serve",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Ammolla il pane",
+    "text": "Versa latte tiepido e uova sul pane a cubetti, mescola e lascia riposare 20 minuti schiacciando con le mani.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Soffriggi e impasta",
+    "text": "Appassisci la cipolla in 30 g di burro, aggiungi lo speck per 3 minuti e unisci tutto al pane con prezzemolo, noce moscata, sale e pepe. Se l'impasto è molle, incorpora un po' di farina.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Forma le palline",
+    "text": "Con le mani bagnate forma 12 canederli compatti e lasciali riposare 10 minuti in frigo: terranno meglio la cottura.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Cuoci in acqua",
+    "text": "Cuocili in abbondante acqua salata a leggero bollore per 15 minuti, senza mescolare nei primi minuti.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Condisci",
+    "text": "Sciogli i restanti 60 g di burro con le foglie di salvia finché profuma e si scurisce appena. Scola i canederli con la schiumarola, condiscili col burro alla salvia e il grana.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Accompagnati da crauti o insalata di cavolo cappuccio diventano un piatto unico completo. Non farli bollire forte o rischiano di rompersi.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "primi",
+   "burro e salvia",
+   "comfort"
+  ],
+  "kcalPerServing": 640,
+  "proteinPerServing": 21,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Speck",
+    "alternative": "pancetta affumicata a cubetti"
+   },
+   {
+    "ingredient": "Grana Padano",
+    "alternative": "formaggio di malga stagionato grattugiato"
+   },
+   {
+    "ingredient": "Salvia",
+    "alternative": "erba cipollina tritata nel burro fuso"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 305,
+  "slug": "spatzle-agli-spinaci-con-speck-e-panna",
+  "title": "Spätzle agli spinaci con speck e panna",
+  "category": "primi",
+  "description": "Gnocchetti verdi irregolari, saltati in padella con speck croccante e panna: un primo altoatesino veloce e goloso.",
+  "baseServings": 4,
+  "totalMinutes": 45,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Spinaci",
+    "note": "freschi, lessati e strizzati, oppure surgelati scongelati",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "da regolare",
+    "qty": 120,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Speck",
+    "note": "a listarelle",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Panna fresca",
+    "note": "",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "piccola, tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Grana Padano",
+    "note": "grattugiato",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara la pastella",
+    "text": "Frulla gli spinaci strizzati con uova e latte. Versa sulla farina con sale e noce moscata e mescola con un cucchiaio: deve venire una pastella densa che cade a nastro. Riposa 15 minuti.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Rosola lo speck",
+    "text": "In una padella larga sciogli il burro, appassisci la cipolla e rosola lo speck finché è croccante ai bordi.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Cuoci gli spätzle",
+    "text": "Porta a bollore una pentola d'acqua salata. Con l'apposito attrezzo, una grattugia a fori larghi o uno schiacciapatate, fai cadere la pastella nell'acqua a piccole dosi. Quando salgono a galla (1-2 minuti) raccoglili con la schiumarola.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Manteca",
+    "text": "Versa la panna nella padella dello speck, falla addensare 2 minuti, aggiungi gli spätzle scolati e salta tutto 1 minuto. Spegni, unisci il grana e servi subito.",
+    "timerMinutes": 3
+   }
+  ],
+  "notes": "La pastella non deve essere troppo liquida o gli spätzle si sfaldano: aggiungi il latte poco alla volta. Ottimi anche ripassati in forno con formaggio di malga.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "primi",
+   "padella",
+   "veloce"
+  ],
+  "kcalPerServing": 680,
+  "proteinPerServing": 24,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Speck",
+    "alternative": "prosciutto cotto a dadini"
+   },
+   {
+    "ingredient": "Panna fresca",
+    "alternative": "latte intero con un cucchiaio di farina, o ricotta allungata con latte"
+   },
+   {
+    "ingredient": "Spinaci",
+    "alternative": "erbette o bietole lessate e strizzate"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 306,
+  "slug": "tortel-di-patate-con-cavolo-cappuccio",
+  "title": "Tortel di patate con cavolo cappuccio",
+  "category": "piatti_unici",
+  "description": "Frittelle rustiche di patate grattugiate, dorate in padella, con l'insalata di cavolo cappuccio acidula tipica della Val di Non.",
+  "baseServings": 4,
+  "totalMinutes": 55,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a pasta gialla, crude",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di semi",
+    "note": "per friggere in padella",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Per l'insalata",
+    "name": "Cavolo cappuccio",
+    "note": "tagliato a striscioline sottili",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Per l'insalata",
+    "name": "Aceto di vino bianco",
+    "note": "",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "group": "Per l'insalata",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Per l'insalata",
+    "name": "Semi di cumino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Condisci il cavolo",
+    "text": "Metti il cavolo a striscioline in una ciotola con sale, aceto, olio e cumino. Massaggialo con le mani 1 minuto e lascialo riposare mentre prepari i tortel: si ammorbidirà.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Grattugia le patate",
+    "text": "Grattugia le patate crude a fori medi, strizzale forte in un canovaccio per togliere l'acqua, poi mescolale con farina, uovo, sale e pepe.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Friggi i tortel",
+    "text": "Scalda l'olio di semi in una padella larga. Deponi cucchiaiate di impasto schiacciandole a dischi di circa 1 cm e cuoci 4-5 minuti per lato finché sono dorati e croccanti. Scola su carta assorbente.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Servi",
+    "text": "Servi i tortel caldissimi con l'insalata di cavolo a lato: il contrasto caldo-croccante e fresco-acidulo è tutto il piatto.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Strizzare bene le patate è il segreto della croccantezza. In versione più ricca si servono con formaggi di malga e salumi, ma così restano vegetariani e leggeri.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "vegetariano",
+   "padella"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 9,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Cavolo cappuccio",
+    "alternative": "cavolo verza tagliato finissimo"
+   },
+   {
+    "ingredient": "Aceto di vino bianco",
+    "alternative": "succo di limone"
+   },
+   {
+    "ingredient": "Farina 00",
+    "alternative": "fecola di patate per tortel più croccanti"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 307,
+  "slug": "zuppa-d-orzo-e-speck",
+  "title": "Zuppa d'orzo e speck",
+  "category": "piatti_unici",
+  "description": "La minestra d'orzo trentina con patate, verdure e speck: densa, fumante, fatta per le serate fredde dopo il turno.",
+  "baseServings": 4,
+  "totalMinutes": 80,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Orzo perlato",
+    "note": "sciacquato",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Speck",
+    "note": "a cubetti",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a cubetti",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a cubetti",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "a cubetti",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 1500,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffriggi",
+    "text": "Scalda l'olio in una pentola capiente, appassisci cipolla, sedano e carote 5 minuti, poi aggiungi lo speck e rosolalo 3 minuti.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Tosta l'orzo",
+    "text": "Unisci l'orzo sciacquato e tostalo 2 minuti mescolando, come un risotto.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Cuoci la zuppa",
+    "text": "Versa il brodo caldo, aggiungi patate e alloro e cuoci a fuoco dolce 45-50 minuti, mescolando ogni tanto, finché l'orzo è tenero e la zuppa densa. Aggiungi acqua calda se si asciuga troppo.",
+    "timerMinutes": 50
+   },
+   {
+    "title": "Servi",
+    "text": "Togli l'alloro, regola di sale e pepe e servi con prezzemolo tritato e, volendo, un filo d'olio a crudo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il giorno dopo è ancora più buona: si addensa, basta allungarla con un po' d'acqua o brodo. Si congela bene in porzioni singole, comoda da scongelare post-turno.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "zuppa",
+   "meal prep",
+   "comfort"
+  ],
+  "kcalPerServing": 480,
+  "proteinPerServing": 16,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Speck",
+    "alternative": "pancetta affumicata o prosciutto crudo a cubetti"
+   },
+   {
+    "ingredient": "Orzo perlato",
+    "alternative": "farro perlato, con 10 minuti di cottura in più"
+   },
+   {
+    "ingredient": "Brodo vegetale",
+    "alternative": "acqua con un dado vegetale"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 308,
+  "slug": "carne-salada-con-fagioli-borlotti",
+  "title": "Carne salada con fagioli borlotti",
+  "category": "secondi",
+  "description": "La carne salada trentina scottata in padella e servita tiepida su fagioli borlotti con cipolla rossa: semplice, proteica e saporita.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Carne salada",
+    "note": "a fette spesse circa 1 cm",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Fagioli borlotti",
+    "note": "già cotti e scolati",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla rossa",
+    "note": "a fettine sottili",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aceto di vino rosso",
+    "note": "",
+    "qty": 15,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pane rustico",
+    "note": "per accompagnare",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara i fagioli",
+    "text": "Mescola i borlotti scolati con cipolla rossa, aceto, metà dell'olio, prezzemolo, sale e pepe. Lasciali insaporire 15 minuti.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Scotta la carne",
+    "text": "Scalda bene una padella antiaderente con un velo del restante olio e scotta la carne salada 2-3 minuti per lato: deve restare rosata dentro, non cuocerla troppo o si indurisce.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Taglia la carne",
+    "text": "Lascia riposare la carne salada 2 minuti fuori dalla padella, poi tagliala a strisce larghe in diagonale: resterà succosa.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Servi",
+    "text": "Disponi i fagioli nei piatti, adagia sopra le strisce di carne salada, completa con l'olio rimasto e pepe macinato. Pane rustico a lato per la scarpetta.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "La carne salada è già saporita: sala poco i fagioli e assaggia prima. Se la trovi solo a fette sottili da carpaccio, servila cruda sui fagioli tiepidi.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "secondi",
+   "proteico",
+   "veloce"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 38,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Carne salada",
+    "alternative": "bresaola spessa scottata appena, o roast beef a fette"
+   },
+   {
+    "ingredient": "Fagioli borlotti",
+    "alternative": "fagioli cannellini o ceci cotti"
+   },
+   {
+    "ingredient": "Cipolla rossa",
+    "alternative": "cipollotto fresco a rondelle"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 309,
+  "slug": "schlutzkrapfen-ricotta-e-spinaci",
+  "title": "Schlutzkrapfen ricotta e spinaci",
+  "category": "primi",
+  "description": "Mezzelune di pasta di segale ripiene di ricotta e spinaci, condite con burro fuso ed erba cipollina: il primo più elegante della tradizione altoatesina.",
+  "baseServings": 4,
+  "totalMinutes": 95,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Per la pasta",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Per la pasta",
+    "name": "Farina di segale",
+    "note": "",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Per la pasta",
+    "name": "Uova",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Per la pasta",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Per la pasta",
+    "name": "Acqua",
+    "note": "tiepida, da regolare",
+    "qty": 60,
+    "unit": "ml"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Ricotta",
+    "note": "ben scolata",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Spinaci",
+    "note": "lessati, strizzati e tritati",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Grana Padano",
+    "note": "40 g nel ripieno, 40 g per servire",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "per condire",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Erba cipollina",
+    "note": "tritata",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Impasta",
+    "text": "Mescola le due farine con sale, aggiungi uova, olio e acqua poco alla volta e impasta 8 minuti finché è liscio e sodo. Riposa coperto 30 minuti.",
+    "timerMinutes": 38
+   },
+   {
+    "title": "Prepara il ripieno",
+    "text": "Mescola ricotta scolata, spinaci tritati, 40 g di grana, noce moscata, sale e pepe. Deve essere asciutto: se è umido, strizzalo in un canovaccio.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Forma le mezzelune",
+    "text": "Stendi la pasta a 2 mm, ricava dischi di 8 cm, metti un cucchiaino di ripieno al centro, bagna il bordo, chiudi a mezzaluna e sigilla bene premendo con le dita o i rebbi di una forchetta.",
+    "timerMinutes": 25
+   },
+   {
+    "title": "Cuoci e condisci",
+    "text": "Cuoci in acqua salata a leggero bollore 4-5 minuti. Intanto sciogli il burro finché profuma di nocciola. Scola le mezzelune, condiscile col burro, il grana rimasto e l'erba cipollina.",
+    "timerMinutes": 5
+   }
+  ],
+  "notes": "Si possono congelare crudi su un vassoio infarinato e cuocere da congelati con 2 minuti in più. La pasta di segale è più fragile: stendila non troppo sottile.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "primi",
+   "vegetariano",
+   "pasta fresca"
+  ],
+  "kcalPerServing": 610,
+  "proteinPerServing": 22,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Farina di segale",
+    "alternative": "farina integrale, con un goccio d'acqua in più"
+   },
+   {
+    "ingredient": "Ricotta",
+    "alternative": "ricotta di pecora o caprino fresco scolato"
+   },
+   {
+    "ingredient": "Spinaci",
+    "alternative": "erbette o foglie di bietola lessate"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 310,
+  "slug": "tosella-in-padella-con-polenta-morbida",
+  "title": "Tosella in padella con polenta morbida",
+  "category": "piatti_unici",
+  "description": "La tosella trentina dorata in padella, con l'interno filante, sopra una polenta morbida al burro: pochi ingredienti, grande sostanza.",
+  "baseServings": 4,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Tosella",
+    "note": "a fette spesse 1,5 cm",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina di mais",
+    "note": "per polenta istantanea o tradizionale",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "per la polenta",
+    "qty": 900,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "per la polenta",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per la padella",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salvia",
+    "note": "foglie",
+    "qty": 8,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Grana Padano",
+    "note": "grattugiato, facoltativo",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci la polenta",
+    "text": "Porta l'acqua salata a bollore, versa la farina di mais a pioggia mescolando con la frusta e cuoci secondo i tempi della confezione (circa 40 minuti la tradizionale, pochi minuti l'istantanea), mescolando spesso. A fine cottura manteca col burro.",
+    "timerMinutes": 40
+   },
+   {
+    "title": "Dora la tosella",
+    "text": "Scalda l'olio in una padella antiaderente con le foglie di salvia e cuoci le fette di tosella 3-4 minuti per lato, finché sono dorate fuori e morbide dentro. Non girarle troppo presto.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Riposa la polenta",
+    "text": "Tieni la polenta al caldo a fuoco spento, coperta, mentre la tosella finisce di dorarsi: deve restare morbida e cremosa, allungala con un goccio d'acqua calda se si addensa troppo.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Servi",
+    "text": "Versa la polenta morbida nei piatti fondi, adagia sopra la tosella calda con la salvia croccante e, se vuoi, una spolverata di grana.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "La tosella va mangiata subito, finché fila. Se non la trovi, un formaggio fresco da piastra tipo scamorza o caciotta fresca dà un risultato vicino.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "vegetariano",
+   "polenta",
+   "comfort"
+  ],
+  "kcalPerServing": 640,
+  "proteinPerServing": 30,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Tosella",
+    "alternative": "scamorza fresca o caciotta a fette spesse"
+   },
+   {
+    "ingredient": "Farina di mais",
+    "alternative": "polenta taragna con grano saraceno"
+   },
+   {
+    "ingredient": "Salvia",
+    "alternative": "rosmarino tritato fine"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 311,
+  "slug": "smacafam-trentino",
+  "title": "Smacafam trentino",
+  "category": "piatti_unici",
+  "description": "Torta salata di farina di mais, latte, salsiccia e formaggio: lo smacafam ('ammazza-fame') è il piatto unico rustico che sazia davvero.",
+  "baseServings": 6,
+  "totalMinutes": 70,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Farina di mais",
+    "note": "fine",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "",
+    "qty": 500,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsiccia",
+    "note": "senza pelle, sbriciolata",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Formaggio di malga",
+    "note": "a cubetti",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "più un po' per la teglia",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salvia",
+    "note": "foglie tritate",
+    "qty": 6,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola la salsiccia",
+    "text": "Rosola la salsiccia sbriciolata in padella 6-7 minuti finché è ben dorata e ha perso il grasso in eccesso; scolala su carta assorbente.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Prepara la pastella",
+    "text": "Scalda il latte col burro senza bollire. Versalo sulla farina di mais mescolando con la frusta per non fare grumi, poi unisci le uova, sale, pepe e salvia: deve venire una pastella densa.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Assembla",
+    "text": "Incorpora salsiccia e formaggio a cubetti e versa in una teglia imburrata di circa 24x30 cm, livellando a uno spessore di 2 cm.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Cuoci in forno",
+    "text": "Cuoci a 190 °C statico per 40-45 minuti, finché la superficie è dorata e il centro sodo. Riposa 10 minuti prima di tagliare a quadri.",
+    "timerMinutes": 45
+   }
+  ],
+  "notes": "Buono anche tiepido o il giorno dopo, ripassato in padella. Con un'insalata amara a lato diventa un pasto completo per sei persone senza spendere molto.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "forno",
+   "piatto unico",
+   "comfort"
+  ],
+  "kcalPerServing": 580,
+  "proteinPerServing": 20,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Salsiccia",
+    "alternative": "speck a cubetti rosolato"
+   },
+   {
+    "ingredient": "Formaggio di malga",
+    "alternative": "fontina o asiago a cubetti"
+   },
+   {
+    "ingredient": "Latte",
+    "alternative": "metà latte e metà acqua per una versione più leggera"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 312,
+  "slug": "strudel-di-mele",
+  "title": "Strudel di mele",
+  "category": "dolci",
+  "description": "Pasta tirata sottilissima arrotolata intorno a mele, uvetta, pinoli e cannella: lo strudel trentino fatto in casa, croccante fuori e profumato dentro.",
+  "baseServings": 8,
+  "totalMinutes": 100,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Per la pasta",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Per la pasta",
+    "name": "Acqua",
+    "note": "tiepida",
+    "qty": 120,
+    "unit": "ml"
+   },
+   {
+    "group": "Per la pasta",
+    "name": "Olio di semi",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Per la pasta",
+    "name": "Uova",
+    "note": "",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Mele",
+    "note": "renette o golden, a fettine sottili",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Zucchero",
+    "note": "",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Uvetta",
+    "note": "ammollata e strizzata",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Pinoli",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Pangrattato",
+    "note": "tostato nel burro",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "fuso, per spennellare",
+    "qty": 70,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Cannella",
+    "note": "in polvere",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Limone",
+    "note": "succo e scorza",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero a velo",
+    "note": "per servire",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Impasta e riposa",
+    "text": "Impasta farina, acqua tiepida, olio, uovo e un pizzico di sale per 10 minuti finché è elastico. Ungi la superficie, copri e lascia riposare 30 minuti: è il riposo che permette di tirarla sottile.",
+    "timerMinutes": 40
+   },
+   {
+    "title": "Prepara il ripieno",
+    "text": "Mescola le mele a fettine con succo e scorza di limone, zucchero, cannella, uvetta e pinoli. Tosta il pangrattato in metà del burro finché è dorato.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Tira la pasta",
+    "text": "Su un canovaccio infarinato stendi la pasta col mattarello, poi tirala delicatamente con i dorsi delle mani finché è quasi trasparente, in un grande rettangolo. Spennella col burro fuso rimasto.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Arrotola",
+    "text": "Spargi il pangrattato tostato su 2/3 della pasta, distribuisci sopra le mele e arrotola aiutandoti col canovaccio, sigillando le estremità. Metti su una teglia con carta forno, spennella di burro.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Cuoci",
+    "text": "Cuoci a 190 °C statico per 35-40 minuti finché è dorato e croccante. Riposa 15 minuti, spolvera di zucchero a velo e taglia a fette spesse.",
+    "timerMinutes": 40
+   }
+  ],
+  "notes": "Il pangrattato tostato assorbe il succo delle mele e tiene la pasta croccante: non saltarlo. Si conserva 2 giorni a temperatura ambiente, e si ravviva 5 minuti in forno caldo.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "dolci",
+   "forno",
+   "mele"
+  ],
+  "kcalPerServing": 380,
+  "proteinPerServing": 5,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Pinoli",
+    "alternative": "noci tritate grossolanamente"
+   },
+   {
+    "ingredient": "Uvetta",
+    "alternative": "mirtilli rossi essiccati"
+   },
+   {
+    "ingredient": "Mele",
+    "alternative": "pere sode a fettine con meno zucchero"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 313,
+  "slug": "torta-di-grano-saraceno-con-confettura-di-mirtilli",
+  "title": "Torta di grano saraceno con confettura di mirtilli",
+  "category": "dolci",
+  "description": "La torta saracena dell'Alto Adige: farina di grano saraceno, mandorle e uno strato di confettura di mirtilli. Rustica, umida, senza farina bianca.",
+  "baseServings": 8,
+  "totalMinutes": 75,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Farina di grano saraceno",
+    "note": "",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Mandorle",
+    "note": "macinate fini, o farina di mandorle",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero",
+    "note": "",
+    "qty": 180,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "morbido",
+    "qty": 180,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "a temperatura ambiente",
+    "qty": 5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Confettura di mirtilli",
+    "note": "",
+    "qty": 220,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lievito per dolci",
+    "note": "mezza bustina",
+    "qty": 8,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "scorza grattugiata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero a velo",
+    "note": "per servire",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Monta burro e zucchero",
+    "text": "Lavora burro morbido e zucchero con le fruste 4-5 minuti finché è chiaro e spumoso. Aggiungi i tuorli uno alla volta e la scorza di limone.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Unisci le farine",
+    "text": "Incorpora farina di grano saraceno, mandorle macinate, lievito e un pizzico di sale, mescolando piano.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Monta gli albumi",
+    "text": "Monta gli albumi a neve ferma e incorporali in tre volte con movimenti dal basso verso l'alto, senza smontare il composto.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Cuoci",
+    "text": "Versa in una tortiera di 24 cm imburrata e infarinata e cuoci a 175 °C statico per 40-45 minuti: lo stecchino deve uscire con poche briciole umide. Raffredda completamente.",
+    "timerMinutes": 45
+   },
+   {
+    "title": "Farcisci",
+    "text": "Taglia la torta a metà in orizzontale, farcisci con la confettura di mirtilli, richiudi e spolvera di zucchero a velo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il giorno dopo è ancora più buona, perché la confettura inumidisce la mollica. Naturalmente senza glutine se la confettura e il lievito sono certificati.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "dolci",
+   "forno",
+   "senza glutine"
+  ],
+  "kcalPerServing": 460,
+  "proteinPerServing": 8,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Confettura di mirtilli",
+    "alternative": "confettura di lamponi o ribes"
+   },
+   {
+    "ingredient": "Mandorle",
+    "alternative": "nocciole macinate"
+   },
+   {
+    "ingredient": "Burro",
+    "alternative": "olio di semi in pari peso per una versione più leggera"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 314,
+  "slug": "crauti-stufati-con-costine-e-patate",
+  "title": "Crauti stufati con costine e patate",
+  "category": "piatti_unici",
+  "description": "Crauti stufati lentamente con costine di maiale e patate: piatto unico invernale, acidulo e saporito, da pentola grande.",
+  "baseServings": 4,
+  "totalMinutes": 100,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Crauti",
+    "note": "scolati e sciacquati se troppo acidi",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Costine di maiale",
+    "note": "tagliate a pezzi",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a tocchetti grandi",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "a fettine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco",
+    "note": "secco",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di carne",
+    "note": "caldo",
+    "qty": 300,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Bacche di ginepro",
+    "note": "schiacciate",
+    "qty": 6,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Semi di cumino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola le costine",
+    "text": "Scalda l'olio in una pentola capiente e rosola le costine salate e pepate 8-10 minuti su tutti i lati, finché sono ben dorate. Toglile e tienile da parte.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Stufa i crauti",
+    "text": "Nella stessa pentola appassisci la cipolla, aggiungi i crauti strizzati, ginepro, alloro e cumino e falli insaporire 5 minuti. Sfuma col vino bianco e lascia evaporare.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Cuoci insieme",
+    "text": "Rimetti le costine sopra i crauti, versa il brodo caldo, copri e cuoci a fuoco dolce 45 minuti, girando ogni tanto.",
+    "timerMinutes": 45
+   },
+   {
+    "title": "Aggiungi le patate",
+    "text": "Unisci le patate a tocchetti e continua 25 minuti, finché patate e carne sono tenere. Regola di sale e pepe e servi ben caldo, con il sugo dei crauti.",
+    "timerMinutes": 25
+   }
+  ],
+  "notes": "Se i crauti sono molto acidi, sciacquali e strizzali prima. Il piatto si riscalda benissimo il giorno dopo; le patate si possono anche lessare a parte e servire a lato.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "piatto unico",
+   "comfort",
+   "inverno"
+  ],
+  "kcalPerServing": 720,
+  "proteinPerServing": 34,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Costine di maiale",
+    "alternative": "salsiccia fresca o stinco a pezzi"
+   },
+   {
+    "ingredient": "Crauti",
+    "alternative": "cavolo cappuccio a striscioline stufato con aceto"
+   },
+   {
+    "ingredient": "Vino bianco",
+    "alternative": "brodo in più con un cucchiaio di aceto"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 315,
+  "slug": "trota-in-padella-con-burro-salvia-e-polenta",
+  "title": "Trota in padella con burro, salvia e polenta",
+  "category": "secondi",
+  "description": "Trota di fiume infarinata e dorata nel burro alla salvia, servita su polenta morbida: il secondo di montagna più pulito e profumato.",
+  "baseServings": 4,
+  "totalMinutes": 55,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Trota",
+    "note": "4 trote intere pulite, circa 200 g l'una",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salvia",
+    "note": "foglie",
+    "qty": 10,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina di mais",
+    "note": "per la polenta",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "per la polenta",
+    "qty": 900,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "a spicchi per servire",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci la polenta",
+    "text": "Porta l'acqua salata a bollore, versa la farina di mais a pioggia mescolando e cuoci secondo i tempi della confezione, mescolando spesso. Tienila morbida e calda.",
+    "timerMinutes": 40
+   },
+   {
+    "title": "Infarina le trote",
+    "text": "Asciuga bene le trote, salale dentro e fuori e passale leggermente nella farina, scuotendo l'eccesso.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Cuoci in padella",
+    "text": "Scalda olio e metà burro in una padella larga con la salvia e cuoci le trote 5-6 minuti per lato a fuoco medio, senza muoverle finché la pelle è dorata e croccante. A fine cottura aggiungi il burro rimasto e nappa le trote col fondo schiumoso.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Servi",
+    "text": "Servi le trote sulla polenta morbida, irrorate col burro alla salvia della padella e con spicchi di limone a lato.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Asciugare bene il pesce prima di infarinarlo è decisivo per la pelle croccante. Con i filetti di trota i tempi si dimezzano: 3 minuti dal lato della pelle, 1 dall'altro.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "secondi",
+   "pesce",
+   "padella",
+   "polenta"
+  ],
+  "kcalPerServing": 680,
+  "proteinPerServing": 42,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Trota",
+    "alternative": "filetti di salmerino o branzino intero"
+   },
+   {
+    "ingredient": "Farina di mais",
+    "alternative": "polenta taragna"
+   },
+   {
+    "ingredient": "Salvia",
+    "alternative": "timo fresco e scorza di limone nel burro"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 316,
+  "slug": "gnocchi-di-pane-con-speck-e-formaggio-di-malga",
+  "title": "Gnocchi di pane con speck e formaggio di malga",
+  "category": "primi",
+  "description": "Gnocchi rustici di pane raffermo conditi con speck croccante e formaggio di malga fuso: il modo migliore per non buttare il pane.",
+  "baseServings": 4,
+  "totalMinutes": 65,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pane raffermo",
+    "note": "a cubetti",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "tiepido",
+    "qty": 250,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Speck",
+    "note": "a cubetti",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Formaggio di malga",
+    "note": "a cubetti piccoli o grattugiato grossolanamente",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "più un po' per il piano",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "piccola, tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Erba cipollina",
+    "note": "tritata",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Ammolla e impasta",
+    "text": "Versa latte e uova sul pane a cubetti e lascia riposare 20 minuti. Schiaccia con le mani, unisci farina, noce moscata, sale e pepe e impasta finché sta insieme.",
+    "timerMinutes": 25
+   },
+   {
+    "title": "Forma gli gnocchi",
+    "text": "Su un piano infarinato forma rotolini di impasto spessi 2 cm e tagliali a tocchetti di 3 cm, come gnocchi grandi e rustici.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Rosola speck e cipolla",
+    "text": "In una padella larga sciogli il burro, appassisci la cipolla e rosola lo speck finché è croccante ai bordi.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Cuoci e manteca",
+    "text": "Cuoci gli gnocchi in acqua salata a leggero bollore: quando salgono a galla lasciali ancora 1 minuto, poi scolali nella padella dello speck con un mestolo d'acqua di cottura. Spegni, unisci il formaggio di malga e mescola finché fila. Erba cipollina sopra e in tavola.",
+    "timerMinutes": 6
+   }
+  ],
+  "notes": "Se l'impasto è troppo morbido, aggiungi farina un cucchiaio alla volta; se è duro, un goccio di latte. Provane uno in acqua prima di cuocerli tutti.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "primi",
+   "comfort",
+   "antispreco"
+  ],
+  "kcalPerServing": 650,
+  "proteinPerServing": 26,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Formaggio di malga",
+    "alternative": "fontina, asiago o casera"
+   },
+   {
+    "ingredient": "Speck",
+    "alternative": "pancetta affumicata a cubetti"
+   },
+   {
+    "ingredient": "Pane raffermo",
+    "alternative": "pane integrale raffermo"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 317,
+  "slug": "orzotto-allo-speck-e-formaggio",
+  "title": "Orzotto allo speck e formaggio",
+  "category": "primi",
+  "description": "L'orzo perlato cotto come un risotto, mantecato con speck rosolato e formaggio di malga: cremoso, rustico e molto saziante.",
+  "baseServings": 4,
+  "totalMinutes": 55,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Orzo perlato",
+    "note": "sciacquato",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Speck",
+    "note": "a cubetti",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Formaggio di malga",
+    "note": "grattugiato o a cubetti piccoli",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata fine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 1000,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco",
+    "note": "secco",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "freddo, per mantecare",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Erba cipollina",
+    "note": "tritata",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola lo speck",
+    "text": "Scalda l'olio in una casseruola larga, rosola lo speck 4 minuti finché è croccante e mettilo da parte, lasciando il fondo in pentola.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Tosta l'orzo",
+    "text": "Appassisci la cipolla nel fondo dello speck, aggiungi l'orzo sciacquato e tostalo 2 minuti. Sfuma col vino bianco e lascia evaporare.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Cuoci come un risotto",
+    "text": "Aggiungi il brodo caldo un mestolo alla volta, mescolando spesso e aspettando che sia assorbito prima del successivo: ci vogliono circa 30-35 minuti, l'orzo deve restare al dente e cremoso.",
+    "timerMinutes": 35
+   },
+   {
+    "title": "Manteca",
+    "text": "Spegni, unisci speck, burro freddo e formaggio e mescola energicamente 1 minuto. Riposa coperto 2 minuti, poi servi con erba cipollina e pepe.",
+    "timerMinutes": 3
+   }
+  ],
+  "notes": "L'orzo perlato non va ammollato, basta sciacquarlo. Se avanza, il giorno dopo si ripassa in padella con un filo d'olio e diventa croccante ai bordi.",
+  "tags": [
+   "trentino",
+   "montagna",
+   "primi",
+   "comfort"
+  ],
+  "kcalPerServing": 640,
+  "proteinPerServing": 22,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Orzo perlato",
+    "alternative": "farro perlato"
+   },
+   {
+    "ingredient": "Formaggio di malga",
+    "alternative": "fontina o grana stagionato"
+   },
+   {
+    "ingredient": "Speck",
+    "alternative": "prosciutto crudo a cubetti aggiunti a fine cottura"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 318,
+  "slug": "agnolotti-del-plin-al-sugo-d-arrosto",
+  "title": "Agnolotti del plin al sugo d'arrosto",
+  "category": "primi",
+  "description": "Piccoli agnolotti piemontesi pizzicati a mano, ripieni di arrosto e spinaci, conditi col fondo di cottura: un lavoro di pazienza che ripaga.",
+  "baseServings": 4,
+  "totalMinutes": 130,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Per la pasta",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Per la pasta",
+    "name": "Uova",
+    "note": "",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Manzo arrosto",
+    "note": "già cotto, tritato fine",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Spinaci",
+    "note": "lessati, strizzati e tritati",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Grana Padano",
+    "note": "grattugiato, più un po' per servire",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Uova",
+    "note": "",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Per il sugo",
+    "name": "Fondo di arrosto",
+    "note": "o brodo di carne ristretto",
+    "qty": 300,
+    "unit": "ml"
+   },
+   {
+    "group": "Per il sugo",
+    "name": "Burro",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Per il sugo",
+    "name": "Salvia",
+    "note": "foglie",
+    "qty": 6,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Impasta e riposa",
+    "text": "Impasta farina e uova 8 minuti finché è liscio, copri e lascia riposare 30 minuti a temperatura ambiente.",
+    "timerMinutes": 38
+   },
+   {
+    "title": "Prepara il ripieno",
+    "text": "Mescola manzo arrosto tritato, spinaci, grana, uovo, noce moscata, sale e pepe: deve essere compatto e asciutto.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Forma i plin",
+    "text": "Stendi la pasta sottile (1 mm), disponi mucchietti di ripieno grandi come nocciole in file, ripiega la pasta sopra, pizzica tra un mucchietto e l'altro con le dita (il 'plin') e taglia con la rotella dentata.",
+    "timerMinutes": 35
+   },
+   {
+    "title": "Prepara il sugo",
+    "text": "Scalda il fondo d'arrosto in una padella larga con burro e salvia finché è lucido e leggermente ristretto.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Cuoci e servi",
+    "text": "Cuoci gli agnolotti in acqua salata a leggero bollore 3-4 minuti, scolali nel sugo con un mestolo d'acqua di cottura, salta 1 minuto e servi con grana.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "È la ricetta perfetta per riciclare un arrosto avanzato, fondo compreso. I plin crudi si congelano su vassoio infarinato e si cuociono da congelati.",
+  "tags": [
+   "piemonte",
+   "primi",
+   "pasta fresca",
+   "comfort",
+   "antispreco"
+  ],
+  "kcalPerServing": 700,
+  "proteinPerServing": 32,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Manzo arrosto",
+    "alternative": "arrosto di maiale o vitello avanzato, tritato"
+   },
+   {
+    "ingredient": "Fondo di arrosto",
+    "alternative": "brodo di carne ristretto con una noce di burro"
+   },
+   {
+    "ingredient": "Spinaci",
+    "alternative": "verza lessata e tritata fine"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 319,
+  "slug": "bagna-cauda-con-verdure-crude-e-cotte",
+  "title": "Bagna cauda con verdure crude e cotte",
+  "category": "antipasti",
+  "description": "La salsa calda piemontese di aglio, acciughe e olio in cui intingere verdure crude e cotte: conviviale, intensa, da fujot in mezzo alla tavola.",
+  "baseServings": 4,
+  "totalMinutes": 60,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "circa 2 teste, sbucciato",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acciughe sott'olio",
+    "note": "scolate",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "per addolcire l'aglio",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "group": "Verdure",
+    "name": "Peperoni",
+    "note": "a falde, crudi o arrostiti",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Verdure",
+    "name": "Carote",
+    "note": "a bastoncini",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Verdure",
+    "name": "Sedano",
+    "note": "a bastoncini",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Verdure",
+    "name": "Patate",
+    "note": "lessate e tagliate a fette",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Verdure",
+    "name": "Cavolfiore",
+    "note": "a cimette lessate",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pane rustico",
+    "note": "a fette tostate",
+    "qty": 200,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Addolcisci l'aglio",
+    "text": "Taglia gli spicchi a metà, togli l'anima verde e falli sobbollire nel latte 10 minuti a fuoco dolce: diventano dolci e digeribili. Scolali.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Sciogli le acciughe",
+    "text": "In una pentolina a fuoco bassissimo scalda l'olio con le acciughe e mescola finché si disfano completamente, senza far friggere.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Frulla la salsa",
+    "text": "Aggiungi l'aglio scolato e frulla tutto (o schiaccia col cucchiaio di legno per la versione rustica). Rimetti sul fuoco dolce con il burro e cuoci 15 minuti mescolando: deve restare fluida e lucida, mai bollire.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Prepara le verdure",
+    "text": "Disponi in un grande piatto le verdure crude e quelle cotte tiepide, con il pane tostato.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Servi",
+    "text": "Versa la bagna cauda calda in ciotoline o nel fujot con la candelina sotto, e intingi verdure e pane direttamente in tavola.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il segreto è il fuoco bassissimo: se l'olio frigge, la salsa diventa amara. Tradizionalmente si chiude con un uovo strapazzato nel fujot ormai quasi vuoto.",
+  "tags": [
+   "piemonte",
+   "antipasti",
+   "conviviale",
+   "inverno"
+  ],
+  "kcalPerServing": 480,
+  "proteinPerServing": 10,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Acciughe sott'olio",
+    "alternative": "acciughe sotto sale dissalate e diliscate"
+   },
+   {
+    "ingredient": "Latte",
+    "alternative": "acqua per sbollentare l'aglio, con risultato più deciso"
+   },
+   {
+    "ingredient": "Cavolfiore",
+    "alternative": "cardi o topinambur lessati, i classici"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 320,
+  "slug": "fritto-misto-alla-piemontese",
+  "title": "Fritto misto alla piemontese",
+  "category": "secondi",
+  "description": "Il grande fritto piemontese dolce e salato: bocconcini di vitello, salsiccia, fegato, mele e amaretti dorati insieme. Da occasione speciale.",
+  "baseServings": 4,
+  "totalMinutes": 90,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Vitello",
+    "note": "a bocconcini, per esempio noce o fesa",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsiccia",
+    "note": "a pezzi di 4 cm",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Fegato di vitello",
+    "note": "a fette spesse",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Mele",
+    "note": "a spicchi senza torsolo",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Amaretti",
+    "note": "interi",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "sbattute con sale",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di semi",
+    "note": "per friggere, da usare in pentola alta",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "a spicchi per servire",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara gli ingredienti",
+    "text": "Taglia vitello, salsiccia e fegato in pezzi regolari e asciugali bene. Prepara tre piatti: farina, uova sbattute salate, pangrattato.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Impana tutto",
+    "text": "Passa ogni pezzo (carni, spicchi di mela e amaretti) prima nella farina, poi nell'uovo e infine nel pangrattato, premendo bene. Disponi su un vassoio e riposa 10 minuti in frigo: la panatura terrà meglio.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Friggi a temperatura",
+    "text": "Scalda l'olio a 170-175 °C in una pentola alta e friggi pochi pezzi alla volta: prima le carni (4-5 minuti), poi fegato e salsiccia, infine mele e amaretti (2 minuti). Scola su carta assorbente e sala subito.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Servi",
+    "text": "Servi subito su un piatto da portata caldo, mescolando dolce e salato come vuole la tradizione, con spicchi di limone a lato.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "La temperatura dell'olio decide tutto: troppo bassa e il fritto si unge, troppo alta e brucia fuori restando crudo dentro. Un termometro da cucina aiuta molto.",
+  "tags": [
+   "piemonte",
+   "secondi",
+   "fritto",
+   "occasione speciale"
+  ],
+  "kcalPerServing": 850,
+  "proteinPerServing": 40,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Fegato di vitello",
+    "alternative": "animelle sbollentate, per i puristi, o bocconcini di pollo"
+   },
+   {
+    "ingredient": "Amaretti",
+    "alternative": "savoiardi a pezzi impanati"
+   },
+   {
+    "ingredient": "Vitello",
+    "alternative": "bocconcini di maiale magro"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 321,
+  "slug": "tajarin-burro-e-salvia",
+  "title": "Tajarin burro e salvia",
+  "category": "primi",
+  "description": "Tagliolini piemontesi sottilissimi, ricchi di tuorli, conditi solo con burro fuso, salvia e grana: la semplicità fatta pasta fresca.",
+  "baseServings": 4,
+  "totalMinutes": 75,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Tuorli",
+    "note": "",
+    "qty": 6,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "intero",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salvia",
+    "note": "foglie fresche",
+    "qty": 12,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Grana Padano",
+    "note": "grattugiato",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Impasta",
+    "text": "Forma la fontana con la farina, metti al centro tuorli, uovo intero e un pizzico di sale e impasta 10 minuti finché è liscio e sodo. È un impasto duro: è giusto così. Riposa coperto 30 minuti.",
+    "timerMinutes": 40
+   },
+   {
+    "title": "Stendi e taglia",
+    "text": "Stendi la pasta a 1 mm, infarinala leggermente, arrotolala su se stessa e taglia strisce sottilissime, di circa 2 mm. Srotola subito i tajarin e disponili a nidi infarinati.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Prepara il condimento",
+    "text": "Sciogli il burro in una padella larga con le foglie di salvia finché profuma e inizia a dorare leggermente.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Cuoci e manteca",
+    "text": "Cuoci i tajarin in acqua salata bollente 1-2 minuti: sono sottilissimi. Scolali nel burro alla salvia con un mestolo d'acqua di cottura, salta 30 secondi, spegni e unisci il grana. Servi subito.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se l'impasto sembra troppo duro da lavorare, bagna appena le mani e continua: con i tuorli si ammorbidisce impastando. Ottimi anche con sugo d'arrosto o ragù bianco.",
+  "tags": [
+   "piemonte",
+   "primi",
+   "pasta fresca",
+   "vegetariano"
+  ],
+  "kcalPerServing": 620,
+  "proteinPerServing": 18,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Tuorli",
+    "alternative": "uova intere, con pasta meno ricca e più elastica"
+   },
+   {
+    "ingredient": "Grana Padano",
+    "alternative": "castelmagno o parmigiano stagionato"
+   },
+   {
+    "ingredient": "Salvia",
+    "alternative": "rosmarino tritato nel burro fuso"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 322,
+  "slug": "risotto-al-barolo",
+  "title": "Risotto al Barolo",
+  "category": "primi",
+  "description": "Risotto mantecato col Barolo, dal colore granato e dal profumo intenso, con salsiccia rosolata: il Piemonte nel piatto.",
+  "baseServings": 4,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Riso Carnaroli",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino Barolo",
+    "note": "o altro rosso strutturato piemontese",
+    "qty": 250,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsiccia",
+    "note": "senza pelle, sbriciolata",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "piccola, tritata fine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di carne",
+    "note": "caldo",
+    "qty": 1000,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "freddo, per mantecare",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Grana Padano",
+    "note": "grattugiato",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola la salsiccia",
+    "text": "Rosola la salsiccia sbriciolata in una casseruola larga senza grassi aggiunti per 5 minuti, finché è dorata. Mettila da parte.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Tosta il riso",
+    "text": "Nella stessa casseruola scalda l'olio, appassisci la cipolla a fuoco dolce, aggiungi il riso e tostalo 2 minuti mescolando finché i chicchi sono traslucidi ai bordi.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Sfuma col Barolo",
+    "text": "Versa il Barolo e lascia evaporare l'alcol mescolando: il riso prenderà il colore granato. Continua la cottura aggiungendo brodo caldo un mestolo alla volta, circa 16-18 minuti in tutto.",
+    "timerMinutes": 18
+   },
+   {
+    "title": "Manteca",
+    "text": "A cottura al dente spegni, unisci salsiccia, burro freddo e grana e manteca energicamente. Riposa coperto 2 minuti e servi all'onda, con pepe macinato sopra.",
+    "timerMinutes": 4
+   }
+  ],
+  "notes": "Usa un vino che berresti anche a tavola: nel risotto si sente tutto. Senza salsiccia e con brodo vegetale diventa un risotto elegante anche per ospiti vegetariani.",
+  "tags": [
+   "piemonte",
+   "primi",
+   "risotto",
+   "comfort"
+  ],
+  "kcalPerServing": 680,
+  "proteinPerServing": 20,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Vino Barolo",
+    "alternative": "Nebbiolo o Barbera d'Alba"
+   },
+   {
+    "ingredient": "Salsiccia",
+    "alternative": "speck a cubetti rosolato, o nulla per la versione vegetariana"
+   },
+   {
+    "ingredient": "Riso Carnaroli",
+    "alternative": "riso Arborio, con 2 minuti di cottura in meno"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 323,
+  "slug": "bollito-misto-con-salsa-verde",
+  "title": "Bollito misto con salsa verde",
+  "category": "secondi",
+  "description": "Carni tenere cotte dolcemente nel brodo aromatico, servite calde con la salsa verde piemontese al prezzemolo e acciughe.",
+  "baseServings": 6,
+  "totalMinutes": 180,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Manzo per bollito",
+    "note": "muscolo o cappello del prete",
+    "qty": 900,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Gallina o pollo",
+    "note": "a pezzi, senza pelle in eccesso",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cotechino",
+    "note": "precotto",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a tronchetti",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "a pezzi",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "intera steccata con chiodi di garofano",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "intere sbucciate",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa verde",
+    "name": "Prezzemolo",
+    "note": "foglie, per la salsa",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa verde",
+    "name": "Acciughe",
+    "note": "filetti sgocciolati, per la salsa",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa verde",
+    "name": "Capperi",
+    "note": "dissalati",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa verde",
+    "name": "Pane raffermo",
+    "note": "mollica ammollata in aceto",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa verde",
+    "name": "Olio extravergine di oliva",
+    "note": "per la salsa",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa verde",
+    "name": "Aceto di vino bianco",
+    "note": "per ammollare il pane",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara il brodo",
+    "text": "Metti in una pentola capiente 3 litri di acqua fredda con carote, sedano, cipolla e una presa di sale. Porta a bollore.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Cuoci il manzo",
+    "text": "Immergi il manzo e cuoci a sobbollire dolcemente, schiumando all'inizio, per circa 2 ore finché è tenero.",
+    "timerMinutes": 120
+   },
+   {
+    "title": "Aggiungi pollo e patate",
+    "text": "Unisci pollo e patate e prosegui 35-40 minuti. A parte scalda il cotechino secondo confezione, poi spellalo e affettalo.",
+    "timerMinutes": 40
+   },
+   {
+    "title": "Fai la salsa verde",
+    "text": "Frulla o trita finemente prezzemolo, acciughe, capperi e pane strizzato. Emulsiona con l'olio, aggiusta di sale e pepe.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Servi",
+    "text": "Affetta le carni, disponile calde con patate e verdure e porta in tavola con la salsa verde a parte.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il brodo avanzato si conserva 2 giorni in frigo o si congela: ottimo per minestre e risotti. Le carni restano morbide se le tieni nel brodo fino al servizio.",
+  "tags": [
+   "piemonte",
+   "secondi di carne",
+   "domenica",
+   "meal prep"
+  ],
+  "kcalPerServing": 620,
+  "proteinPerServing": 48,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Manzo per bollito",
+    "alternative": "Lingua di vitello"
+   },
+   {
+    "ingredient": "Cotechino",
+    "alternative": "Zampone precotto"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 324,
+  "slug": "acciughe-al-verde",
+  "title": "Acciughe al verde",
+  "category": "antipasti",
+  "description": "Filetti di acciuga marinati in una salsa verde vivace di prezzemolo, aglio e aceto: l'antipasto piemontese da pane tostato.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Acciughe",
+    "note": "filetti dissalati o sgocciolati",
+    "qty": 240,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "foglie tritate finemente",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio piccolo, tritato",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "fresco o secco, a piacere",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aceto di vino bianco",
+    "note": "",
+    "qty": 40,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pane",
+    "note": "a fette, tostato per servire",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "solo se serve",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara le acciughe",
+    "text": "Se sono sotto sale, dissalale in acqua fredda 20 minuti e asciugale bene; se sono già pronte, sgocciolale.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Trita il verde",
+    "text": "Trita prezzemolo, aglio e peperoncino fino a ottenere un battuto fine.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Condisci",
+    "text": "Disponi le acciughe in un piatto fondo, copri con il battuto, l'aceto e l'olio. Lascia insaporire almeno 15 minuti.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Servi",
+    "text": "Porta in tavola a temperatura ambiente con pane tostato.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "In frigo, ben coperte dall'olio, si conservano 2-3 giorni e diventano ancora più saporite.",
+  "tags": [
+   "piemonte",
+   "antipasti",
+   "veloce",
+   "pesce"
+  ],
+  "kcalPerServing": 290,
+  "proteinPerServing": 18,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Acciughe",
+    "alternative": "Sardine marinate"
+   },
+   {
+    "ingredient": "Aceto di vino bianco",
+    "alternative": "Succo di limone"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 325,
+  "slug": "insalata-russa",
+  "title": "Insalata russa",
+  "category": "antipasti",
+  "description": "Verdure a dadini legate da maionese vellutata, con uova sode e piselli: cremosa, fresca e immancabile nelle feste piemontesi.",
+  "baseServings": 6,
+  "totalMinutes": 60,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a dadini piccoli",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a dadini piccoli",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Piselli",
+    "note": "surgelati o freschi sgranati",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "sode, a dadini",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Maionese",
+    "note": "",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cetriolini sottaceto",
+    "note": "a dadini",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Tonno",
+    "note": "sgocciolato e sbriciolato, facoltativo",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per condire le verdure",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci le verdure",
+    "text": "Lessa patate e carote in acqua salata finché tenere ma sode, aggiungendo i piselli negli ultimi 4 minuti. Scola e raffredda.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Prepara il resto",
+    "text": "Rassoda le uova 9 minuti, raffreddale, sgusciale e tagliale a dadini insieme ai cetriolini.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Assembla",
+    "text": "In una ciotola unisci verdure, uova, cetriolini e tonno. Condisci con olio, sale e pepe.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Lega con la maionese",
+    "text": "Incorpora la maionese delicatamente e lascia riposare in frigo almeno 30 minuti prima di servire.",
+    "timerMinutes": 30
+   }
+  ],
+  "notes": "Si conserva 2 giorni in frigo ben coperta. Per una versione più leggera sostituisci metà maionese con yogurt greco.",
+  "tags": [
+   "piemonte",
+   "antipasti",
+   "vegetariano",
+   "meal prep"
+  ],
+  "kcalPerServing": 380,
+  "proteinPerServing": 11,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Tonno",
+    "alternative": "Prosciutto cotto a dadini"
+   },
+   {
+    "ingredient": "Maionese",
+    "alternative": "Metà maionese e metà yogurt greco"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 326,
+  "slug": "tomini-elettrici",
+  "title": "Tomini elettrici",
+  "category": "antipasti",
+  "description": "Tomini freschi marinati in olio profumato con aglio, peperoncino e prezzemolo: si chiamano elettrici per la scarica piccante a ogni boccone.",
+  "baseServings": 4,
+  "totalMinutes": 75,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Tomini freschi",
+    "note": "circa 320 g totali",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per la marinatura",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi a fettine sottili",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "secco sbriciolato o fresco a rondelle",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Origano secco",
+    "note": "",
+    "qty": 2,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pane",
+    "note": "tostato, per servire",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "solo se serve",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara l'olio piccante",
+    "text": "Scalda dolcemente l'olio con aglio e peperoncino per 2-3 minuti senza farli scurire, poi lascia intiepidire e unisci prezzemolo e origano.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Marina i tomini",
+    "text": "Disponi i tomini in un piatto fondo o in un contenitore, versaci sopra l'olio aromatizzato e girali una volta.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Riposa",
+    "text": "Lascia marinare almeno 1 ora a temperatura ambiente, meglio 3-4 ore in frigo riportandoli a temperatura prima di servire.",
+    "timerMinutes": 60
+   },
+   {
+    "title": "Servi",
+    "text": "Porta in tavola con il loro olio piccante e pane tostato da intingere.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "In frigo, ben coperti dall'olio, si conservano 3-4 giorni e diventano sempre più saporiti. L'olio avanzato è ottimo su bruschette e verdure grigliate.",
+  "tags": [
+   "piemonte",
+   "antipasti",
+   "vegetariano",
+   "veloce",
+   "piccante"
+  ],
+  "kcalPerServing": 340,
+  "proteinPerServing": 14,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Tomini freschi",
+    "alternative": "Robiola o caprino fresco"
+   },
+   {
+    "ingredient": "Peperoncino",
+    "alternative": "Paprica piccante o 'nduja sciolta nell'olio tiepido"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 327,
+  "slug": "gnocchi-al-castelmagno",
+  "title": "Gnocchi al Castelmagno",
+  "category": "primi",
+  "description": "Gnocchi di patate morbidi avvolti in una crema di Castelmagno, il formaggio piemontese dal gusto intenso e leggermente piccante.",
+  "baseServings": 4,
+  "totalMinutes": 70,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "farinose, lessate con la buccia",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "più altra per spolverare",
+    "qty": 220,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "tuorlo o uovo piccolo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Castelmagno",
+    "note": "a scaglie o grattugiato grossolanamente",
+    "qty": 180,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Panna fresca",
+    "note": "",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Fai l'impasto",
+    "text": "Schiaccia le patate calde, unisci farina, uovo e sale e impasta appena il tempo di compattare, senza lavorare troppo.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Forma gli gnocchi",
+    "text": "Ricava cordoni spessi un dito, taglia a tocchetti e rigali sui rebbi di una forchetta infarinata.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Prepara la crema",
+    "text": "Sciogli burro e panna a fuoco dolce, unisci il Castelmagno e mescola finché fonde in una crema liscia. Profuma con noce moscata.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Cuoci e manteca",
+    "text": "Lessa gli gnocchi in acqua salata: quando salgono a galla, scolali nella crema con un mestolo di acqua di cottura e manteca 1 minuto.",
+    "timerMinutes": 5
+   }
+  ],
+  "notes": "Se trovi solo Castelmagno stagionato e piccante, mescolalo con un po' di taleggio per ammorbidire la crema.",
+  "tags": [
+   "piemonte",
+   "primi",
+   "vegetariano",
+   "formaggio"
+  ],
+  "kcalPerServing": 680,
+  "proteinPerServing": 22,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Castelmagno",
+    "alternative": "Gorgonzola dolce o taleggio"
+   },
+   {
+    "ingredient": "Panna fresca",
+    "alternative": "Latte intero"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 328,
+  "slug": "panissa-vercellese",
+  "title": "Panissa vercellese",
+  "category": "primi",
+  "description": "Riso e fagioli borlotti cotti insieme con soffritto di lardo e salame della duja: il piatto povero e sostanzioso della pianura vercellese.",
+  "baseServings": 4,
+  "totalMinutes": 90,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Riso Carnaroli",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Fagioli borlotti",
+    "note": "secchi, ammollati 12 ore",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salame della duja",
+    "note": "o salame morbido, a dadini",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lardo",
+    "note": "battuto finemente",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "tritato",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "tritate",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino rosso",
+    "note": "Barbera o simile",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di carne",
+    "note": "caldo",
+    "qty": 1200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci i fagioli",
+    "text": "Lessa i borlotti ammollati in acqua non salata 45-50 minuti finché teneri; tieni da parte la loro acqua.",
+    "timerMinutes": 50
+   },
+   {
+    "title": "Soffritto",
+    "text": "In una pentola capiente sciogli lardo e olio, rosola cipolla, sedano, carota e salame per 8 minuti.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Tosta il riso",
+    "text": "Unisci il riso, tostalo 2 minuti e sfuma con il vino rosso lasciandolo evaporare.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Cuoci insieme",
+    "text": "Aggiungi i fagioli con parte della loro acqua e brodo caldo poco alla volta, come un risotto, per 16-18 minuti.",
+    "timerMinutes": 18
+   },
+   {
+    "title": "Manteca e servi",
+    "text": "Lascia all'onda, riposa 2 minuti coperto e servi con pepe macinato fresco.",
+    "timerMinutes": 2
+   }
+  ],
+  "notes": "Deve restare morbida e cremosa, non asciutta: aggiungi brodo caldo fino all'ultimo se si stringe troppo.",
+  "tags": [
+   "piemonte",
+   "primi",
+   "risotto",
+   "legumi"
+  ],
+  "kcalPerServing": 720,
+  "proteinPerServing": 26,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Salame della duja",
+    "alternative": "Salsiccia sbriciolata"
+   },
+   {
+    "ingredient": "Fagioli borlotti",
+    "alternative": "Fagioli cannellini"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 329,
+  "slug": "torta-di-nocciole",
+  "title": "Torta di nocciole",
+  "category": "dolci",
+  "description": "La torta piemontese senza farina: solo nocciole tostate, uova e zucchero, umida dentro e perfetta con lo zabaione o un velo di cacao.",
+  "baseServings": 8,
+  "totalMinutes": 55,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Nocciole",
+    "note": "tostate e spellate, tritate finemente",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero",
+    "note": "",
+    "qty": 180,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "a temperatura ambiente",
+    "qty": 5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "fuso e intiepidito, più per lo stampo",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cacao amaro",
+    "note": "facoltativo, più per spolverare",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lievito per dolci",
+    "note": "mezza bustina",
+    "qty": 8,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "un pizzico",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Monta i tuorli",
+    "text": "Sbatti tuorli e zucchero finché chiari e spumosi, poi unisci burro fuso, nocciole, cacao, lievito e sale.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Incorpora gli albumi",
+    "text": "Monta gli albumi a neve ferma e incorporali delicatamente dal basso verso l'alto.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Inforna",
+    "text": "Versa in uno stampo da 24 cm imburrato e cuoci a 170 °C per 35-40 minuti: lo stecchino deve uscire con qualche briciola umida.",
+    "timerMinutes": 38
+   },
+   {
+    "title": "Raffredda",
+    "text": "Lascia intiepidire nello stampo 15 minuti, sforma e spolvera di cacao o zucchero a velo.",
+    "timerMinutes": 15
+   }
+  ],
+  "notes": "Si conserva 4-5 giorni sotto una campana e migliora dal secondo giorno. Classico abbinamento: zabaione caldo.",
+  "tags": [
+   "piemonte",
+   "dolci",
+   "vegetariano",
+   "forno",
+   "senza glutine"
+  ],
+  "kcalPerServing": 430,
+  "proteinPerServing": 10,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Nocciole",
+    "alternative": "Mandorle tostate"
+   },
+   {
+    "ingredient": "Burro",
+    "alternative": "Olio di semi, 70 g"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 330,
+  "slug": "paste-di-meliga",
+  "title": "Paste di meliga",
+  "category": "dolci",
+  "description": "Biscotti piemontesi di farina di mais e burro, friabili e dorati, con le caratteristiche righe della sac à poche: da inzuppare nel vino o nel tè.",
+  "baseServings": 8,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Farina di mais fioretto",
+    "note": "fine",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "morbido",
+    "qty": 180,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero",
+    "note": "",
+    "qty": 130,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "tuorli più uno intero piccolo",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Scorza di limone",
+    "note": "grattugiata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vaniglia",
+    "note": "semi o estratto",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "un pizzico",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Monta burro e zucchero",
+    "text": "Lavora burro morbido e zucchero finché cremosi, unisci uova, limone, vaniglia e sale.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Unisci le farine",
+    "text": "Incorpora farina di mais e farina 00 senza lavorare troppo: l'impasto deve restare morbido.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Forma i biscotti",
+    "text": "Con sac à poche a bocchetta rigata forma anelli o bastoncini su teglia con carta forno. Riposa in frigo 20 minuti.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Cuoci",
+    "text": "Inforna a 175 °C per 14-16 minuti finché i bordi dorano. Raffredda sulla teglia: da caldi sono fragili.",
+    "timerMinutes": 15
+   }
+  ],
+  "notes": "In una scatola di latta si conservano 2 settimane restando friabili.",
+  "tags": [
+   "piemonte",
+   "dolci",
+   "vegetariano",
+   "biscotti",
+   "forno"
+  ],
+  "kcalPerServing": 360,
+  "proteinPerServing": 6,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Farina di mais fioretto",
+    "alternative": "Farina di mais bramata macinata fine"
+   },
+   {
+    "ingredient": "Scorza di limone",
+    "alternative": "Scorza di arancia"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 331,
+  "slug": "zabaione-caldo",
+  "title": "Zabaione caldo",
+  "category": "dolci",
+  "description": "Tuorli, zucchero e Marsala montati a bagnomaria fino a una crema spumosa e vellutata: il dolce piemontese da cucchiaio per eccellenza.",
+  "baseServings": 4,
+  "totalMinutes": 20,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "solo tuorli",
+    "qty": 6,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero",
+    "note": "",
+    "qty": 90,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Marsala secco",
+    "note": "o Moscato d'Asti",
+    "qty": 180,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Scorza di limone",
+    "note": "grattugiata fine, facoltativa",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "un pizzico",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Biscotti secchi",
+    "note": "savoiardi o paste di meliga, per servire",
+    "qty": 80,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara la base",
+    "text": "In una ciotola resistente al calore sbatti tuorli, zucchero e sale finché chiari.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Bagnomaria",
+    "text": "Appoggia la ciotola su una pentola con acqua appena sobbollente, senza che tocchi l'acqua, e versa il Marsala a filo frustando.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Monta",
+    "text": "Frusta di continuo 8-10 minuti finché lo zabaione triplica, vela il cucchiaio e lascia il segno della frusta.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Servi subito",
+    "text": "Versa in coppette calde e servi immediatamente con biscotti secchi.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Va servito appena fatto: se deve aspettare qualche minuto, tienilo a bagnomaria spento frustando ogni tanto.",
+  "tags": [
+   "piemonte",
+   "dolci",
+   "vegetariano",
+   "veloce"
+  ],
+  "kcalPerServing": 280,
+  "proteinPerServing": 7,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Marsala secco",
+    "alternative": "Moscato d'Asti o vino bianco dolce"
+   },
+   {
+    "ingredient": "Biscotti secchi",
+    "alternative": "Torta di nocciole a fette"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 332,
+  "slug": "capunet-di-verza-ripieni",
+  "title": "Capunet di verza ripieni",
+  "category": "secondi",
+  "description": "Involtini di verza ripieni di carne, riso e formaggio, rosolati in padella come vuole la tradizione piemontese degli avanzi del bollito.",
+  "baseServings": 4,
+  "totalMinutes": 80,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Verza",
+    "note": "foglie grandi sbollentate",
+    "qty": 12,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carne macinata di manzo",
+    "note": "o avanzi di bollito tritati",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Riso",
+    "note": "lessato al dente",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio tritato",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "per rosolare",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di carne",
+    "note": "caldo",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Sbollenta le foglie",
+    "text": "Cuoci le foglie di verza 3-4 minuti in acqua salata, scolale e asciugale; assottiglia la costa centrale.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Prepara il ripieno",
+    "text": "Mescola carne, riso, parmigiano, uovo, aglio, prezzemolo, noce moscata, sale e pepe.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Forma gli involtini",
+    "text": "Metti un cucchiaio abbondante di ripieno su ogni foglia, ripiega i lati e arrotola stretto.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Rosola e cuoci",
+    "text": "Rosola i capunet in burro e olio su tutti i lati, bagna con il brodo, copri e cuoci a fuoco dolce 25-30 minuti girandoli una volta.",
+    "timerMinutes": 35
+   }
+  ],
+  "notes": "Con gli avanzi del bollito tritati al posto del macinato sono ancora più tradizionali. Ottimi anche ripassati in padella il giorno dopo.",
+  "tags": [
+   "piemonte",
+   "secondi di carne",
+   "padella"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 34,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Carne macinata di manzo",
+    "alternative": "Avanzi di bollito tritati"
+   },
+   {
+    "ingredient": "Riso",
+    "alternative": "Pane raffermo ammollato nel latte"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 333,
+  "slug": "spaghetti-alla-chitarra-con-pomodorini-e-basilico",
+  "title": "Spaghetti alla chitarra con pomodorini e basilico",
+  "category": "primi",
+  "description": "Pasta all'uovo ruvida e consistente con pomodorini scoppiati in padella, aglio e basilico fresco: semplice e profumatissima.",
+  "baseServings": 4,
+  "totalMinutes": 30,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Spaghetti alla chitarra",
+    "note": "freschi o secchi all'uovo",
+    "qty": 360,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodorini",
+    "note": "ciliegini o datterini, a metà",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi a fettine",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Basilico",
+    "note": "foglie fresche",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato, facoltativo",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "facoltativo",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara il sugo",
+    "text": "Scalda olio e aglio 1 minuto, unisci i pomodorini con sale e peperoncino e cuoci a fuoco vivo 8-10 minuti finché scoppiano e fanno sugo.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Cuoci la pasta",
+    "text": "Lessa gli spaghetti alla chitarra in acqua salata e scolali molto al dente, tenendo l'acqua di cottura.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Salta in padella",
+    "text": "Trasferisci la pasta nel sugo con un mestolo di acqua e salta 1-2 minuti finché lucida e legata.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Profuma e servi",
+    "text": "Fuori dal fuoco unisci basilico spezzato a mano e, se vuoi, parmigiano. Servi subito.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "La pasta alla chitarra trattiene benissimo il sugo grazie alla superficie ruvida: non cuocerla troppo o perde consistenza.",
+  "tags": [
+   "primi",
+   "vegetariano",
+   "veloce",
+   "padella",
+   "estate"
+  ],
+  "kcalPerServing": 590,
+  "proteinPerServing": 19,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Spaghetti alla chitarra",
+    "alternative": "Spaghetti grossi o tonnarelli"
+   },
+   {
+    "ingredient": "Pomodorini",
+    "alternative": "Pomodori pelati schiacciati"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 334,
+  "slug": "bucatini-cacio-pepe-e-guanciale-croccante",
+  "title": "Bucatini cacio, pepe e guanciale croccante",
+  "category": "primi",
+  "description": "La cacio e pepe incontra il guanciale croccante: crema di pecorino lucida, pepe tostato e bocconcini sapidi in ogni forchettata.",
+  "baseServings": 4,
+  "totalMinutes": 30,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Bucatini",
+    "note": "",
+    "qty": 360,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pecorino Romano",
+    "note": "grattugiato finemente",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Guanciale",
+    "note": "a listarelle",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "in grani, tostato e schiacciato grossolanamente",
+    "qty": 8,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "un filo per avviare il guanciale",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "poco, il pecorino è sapido",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rendi croccante il guanciale",
+    "text": "Rosola il guanciale a fuoco medio con un filo di olio 7-8 minuti finché croccante; scolalo e tieni il grasso in padella.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Tosta il pepe",
+    "text": "Aggiungi il pepe schiacciato al grasso caldo per 30 secondi, poi un mestolo di acqua di cottura.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Cuoci i bucatini",
+    "text": "Lessali in acqua poco salata e scolali 2 minuti prima del tempo, direttamente in padella.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Crea la crema",
+    "text": "Fuori dal fuoco unisci il pecorino con poca acqua di cottura tiepida, mescolando energicamente finché si forma una crema lucida che avvolge la pasta. Completa con il guanciale.",
+    "timerMinutes": 3
+   }
+  ],
+  "notes": "Il segreto è la temperatura: pecorino e acqua non devono bollire, altrimenti la crema fila e si strappa.",
+  "tags": [
+   "primi",
+   "padella",
+   "veloce"
+  ],
+  "kcalPerServing": 780,
+  "proteinPerServing": 32,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Guanciale",
+    "alternative": "Pancetta tesa"
+   },
+   {
+    "ingredient": "Bucatini",
+    "alternative": "Spaghetti grossi o tonnarelli"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 335,
+  "slug": "rigatoni-alla-vaccinara",
+  "title": "Rigatoni alla vaccinara",
+  "category": "primi",
+  "description": "Rigatoni conditi con il sugo ricco della coda alla vaccinara: pomodoro, sedano, cacao e pinoli, come nella tradizione romana.",
+  "baseServings": 4,
+  "totalMinutes": 210,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Rigatoni",
+    "note": "",
+    "qty": 360,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Coda di manzo",
+    "note": "a pezzi",
+    "qty": 1000,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodori pelati",
+    "note": "",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "a pezzi, più cuore tenero a listarelle",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "tritate",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino rosso",
+    "note": "",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cacao amaro",
+    "note": "",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pinoli",
+    "note": "tostati",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uvetta",
+    "note": "ammollata",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pecorino Romano",
+    "note": "grattugiato",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola la coda",
+    "text": "Rosola i pezzi di coda nell'olio su tutti i lati, unisci cipolla, carota e sedano a pezzi e lascia appassire.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Sfuma e aggiungi il pomodoro",
+    "text": "Versa il vino, fai evaporare, unisci i pelati, sale e pepe. Copri e cuoci a fuoco dolcissimo.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Cottura lenta",
+    "text": "Lascia sobbollire 2 ore e mezza, finché la carne si stacca dall'osso; aggiungi acqua calda se serve.",
+    "timerMinutes": 150
+   },
+   {
+    "title": "Completa il sugo",
+    "text": "Togli la carne, spolpala grossolanamente e rimettila nel sugo con cacao, pinoli, uvetta e sedano tenero sbollentato. Cuoci altri 10 minuti.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Condisci i rigatoni",
+    "text": "Lessa i rigatoni al dente, scolali nel sugo con poca acqua di cottura e manteca con pecorino.",
+    "timerMinutes": 12
+   }
+  ],
+  "notes": "Il sugo si può fare il giorno prima: riposato è ancora più buono, e la coda avanzata è un secondo strepitoso.",
+  "tags": [
+   "primi",
+   "lazio",
+   "cottura lenta",
+   "domenica"
+  ],
+  "kcalPerServing": 760,
+  "proteinPerServing": 42,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Coda di manzo",
+    "alternative": "Guancia di manzo"
+   },
+   {
+    "ingredient": "Rigatoni",
+    "alternative": "Mezze maniche"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 336,
+  "slug": "penne-all-arrabbiata",
+  "title": "Penne all'arrabbiata",
+  "category": "primi",
+  "description": "Penne in un sugo di pomodoro piccante con aglio e peperoncino, mantecato in padella: il classico romano pronto in venti minuti.",
+  "baseServings": 4,
+  "totalMinutes": 25,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Penne rigate",
+    "note": "",
+    "qty": 360,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodori pelati",
+    "note": "schiacciati",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi a fettine",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "secco o fresco, a rondelle",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 35,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pecorino Romano",
+    "note": "grattugiato, facoltativo",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara la base piccante",
+    "text": "Scalda olio, aglio e peperoncino a fuoco dolce 2 minuti senza farli scurire.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Cuoci il sugo",
+    "text": "Unisci i pelati e sale e cuoci a fuoco vivace 12-15 minuti finché il sugo si addensa e l'olio affiora.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Cuoci le penne",
+    "text": "Lessale al dente in acqua salata, tenendo un mestolo di acqua di cottura.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Manteca",
+    "text": "Salta le penne nel sugo 1 minuto con poca acqua, completa con prezzemolo e pecorino a piacere.",
+    "timerMinutes": 2
+   }
+  ],
+  "notes": "Regola il peperoncino in base alla tua tolleranza: deve pizzicare senza coprire il pomodoro.",
+  "tags": [
+   "primi",
+   "vegetariano",
+   "veloce",
+   "piccante",
+   "padella"
+  ],
+  "kcalPerServing": 560,
+  "proteinPerServing": 17,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Penne rigate",
+    "alternative": "Mezze penne o rigatoni"
+   },
+   {
+    "ingredient": "Pomodori pelati",
+    "alternative": "Passata rustica"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 337,
+  "slug": "fusilli-con-crema-di-zucchine-e-menta",
+  "title": "Fusilli con crema di zucchine e menta",
+  "category": "primi",
+  "description": "Fusilli avvolti in una crema verde di zucchine, robiola e menta fresca: leggeri, profumati e pronti in un quarto d'ora.",
+  "baseServings": 4,
+  "totalMinutes": 25,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fusilli",
+    "note": "",
+    "qty": 360,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "a rondelle",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Robiola",
+    "note": "o formaggio fresco spalmabile",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Menta",
+    "note": "foglie fresche",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Scorza di limone",
+    "note": "grattugiata, facoltativa",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci le zucchine",
+    "text": "Rosola l'aglio nell'olio, unisci le zucchine con sale e cuoci a fuoco vivo 8-10 minuti finché tenere e leggermente dorate.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Frulla la crema",
+    "text": "Frulla zucchine, robiola, menta, parmigiano e scorza di limone con un mestolo di acqua di cottura fino a crema liscia.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Cuoci i fusilli",
+    "text": "Lessali al dente in acqua salata.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Manteca",
+    "text": "Scola i fusilli nella crema, allunga con acqua di cottura se serve e servi con menta fresca e pepe.",
+    "timerMinutes": 2
+   }
+  ],
+  "notes": "Buona anche tiepida o a temperatura ambiente, quindi perfetta da portare via per il turno.",
+  "tags": [
+   "primi",
+   "vegetariano",
+   "veloce",
+   "estate",
+   "meal prep"
+  ],
+  "kcalPerServing": 580,
+  "proteinPerServing": 21,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Robiola",
+    "alternative": "Ricotta o yogurt greco"
+   },
+   {
+    "ingredient": "Fusilli",
+    "alternative": "Caserecce o trofie"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 338,
+  "slug": "tagliatelle-al-ragu-bianco-di-vitello",
+  "title": "Tagliatelle al ragù bianco di vitello",
+  "category": "primi",
+  "description": "Tagliatelle all'uovo con ragù bianco delicato di vitello, sedano, carota e un profumo di limone e rosmarino.",
+  "baseServings": 4,
+  "totalMinutes": 90,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Tagliatelle all'uovo",
+    "note": "fresche o secche",
+    "qty": 360,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carne macinata di vitello",
+    "note": "",
+    "qty": 450,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata finemente",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "tritate finemente",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "tritato finemente",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di carne",
+    "note": "caldo",
+    "qty": 300,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "rametto",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Scorza di limone",
+    "note": "grattugiata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffritto",
+    "text": "Appassisci cipolla, carota e sedano in olio e burro a fuoco dolce per 10 minuti senza colorirli.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Rosola la carne",
+    "text": "Unisci il vitello e rosolalo sgranandolo finché perde il colore rosa e sfrigola.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Sfuma e cuoci piano",
+    "text": "Versa il vino, fai evaporare, aggiungi rosmarino e brodo poco alla volta. Cuoci coperto 45 minuti, poi unisci il latte e prosegui 10 minuti.",
+    "timerMinutes": 55
+   },
+   {
+    "title": "Condisci",
+    "text": "Lessa le tagliatelle al dente, scolale nel ragù con poca acqua di cottura e manteca con parmigiano e scorza di limone.",
+    "timerMinutes": 5
+   }
+  ],
+  "notes": "Il ragù bianco si congela benissimo in porzioni: raddoppia le dosi e hai la base pronta per settimane.",
+  "tags": [
+   "primi",
+   "ragù",
+   "meal prep",
+   "domenica"
+  ],
+  "kcalPerServing": 700,
+  "proteinPerServing": 38,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Carne macinata di vitello",
+    "alternative": "Macinato misto manzo e maiale"
+   },
+   {
+    "ingredient": "Tagliatelle all'uovo",
+    "alternative": "Pappardelle"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 339,
+  "slug": "pappardelle-ai-porcini-e-timo",
+  "title": "Pappardelle ai porcini e timo",
+  "category": "primi",
+  "description": "Pappardelle larghe con porcini trifolati, aglio, timo e una mantecatura cremosa al parmigiano: profumo di bosco in tavola.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pappardelle all'uovo",
+    "note": "",
+    "qty": 360,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Funghi porcini",
+    "note": "freschi a fette, o surgelati",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Timo",
+    "note": "rametti, foglioline",
+    "qty": 6,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 80,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 35,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Trifola i porcini",
+    "text": "Scalda olio e aglio, unisci i porcini in un solo strato e rosolali a fuoco vivo senza mescolare troppo, 6-8 minuti.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Sfuma",
+    "text": "Versa il vino, fai evaporare, aggiungi timo, sale e pepe e cuoci altri 3-4 minuti.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Cuoci le pappardelle",
+    "text": "Lessale al dente in acqua salata tenendo l'acqua di cottura.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Manteca",
+    "text": "Scola la pasta nei funghi con burro, parmigiano e un mestolo di acqua: salta 1 minuto finché lucida e cremosa. Completa con prezzemolo.",
+    "timerMinutes": 2
+   }
+  ],
+  "notes": "Con porcini secchi ammollati (40 g) il sapore è ancora più intenso: filtra e usa la loro acqua nel sugo.",
+  "tags": [
+   "primi",
+   "vegetariano",
+   "funghi",
+   "autunno",
+   "padella"
+  ],
+  "kcalPerServing": 640,
+  "proteinPerServing": 22,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Funghi porcini",
+    "alternative": "Funghi misti o champignon"
+   },
+   {
+    "ingredient": "Pappardelle all'uovo",
+    "alternative": "Tagliatelle larghe"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 340,
+  "slug": "lasagna-verde-alla-bolognese",
+  "title": "Lasagna verde alla bolognese",
+  "category": "primi",
+  "description": "Sfoglia verde agli spinaci, ragù alla bolognese cotto lentamente e besciamella vellutata, in strati sottili come vuole la tradizione.",
+  "baseServings": 6,
+  "totalMinutes": 180,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Sfoglia verde per lasagne",
+    "note": "fresca agli spinaci",
+    "qty": 350,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ragù",
+    "name": "Carne macinata di manzo",
+    "note": "per il ragù",
+    "qty": 450,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ragù",
+    "name": "Pancetta",
+    "note": "tritata finemente",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ragù",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ragù",
+    "name": "Carote",
+    "note": "tritate",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ragù",
+    "name": "Sedano",
+    "note": "tritato",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ragù",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ragù",
+    "name": "Vino rosso",
+    "note": "",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "group": "Per il ragù",
+    "name": "Latte",
+    "note": "per il ragù",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "group": "Per la besciamella",
+    "name": "Latte",
+    "note": "per la besciamella",
+    "qty": 800,
+    "unit": "ml"
+   },
+   {
+    "group": "Per la besciamella",
+    "name": "Burro",
+    "note": "per la besciamella",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Per la besciamella",
+    "name": "Farina 00",
+    "note": "per la besciamella",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato, per gli strati",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Fai il ragù",
+    "text": "Rosola pancetta e verdure nel loro grasso, unisci il manzo e fallo rosolare bene. Sfuma col vino, aggiungi passata e cuoci a fuoco dolcissimo 1 ora e mezza; verso fine unisci il latte.",
+    "timerMinutes": 100
+   },
+   {
+    "title": "Prepara la besciamella",
+    "text": "Sciogli il burro, unisci la farina e cuoci 2 minuti, poi versa il latte caldo a filo frustando. Addensa 5 minuti, sala.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Assembla gli strati",
+    "text": "In una teglia alterna besciamella, sfoglia verde, ragù e parmigiano per 5-6 strati, finendo con besciamella e abbondante parmigiano.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Inforna",
+    "text": "Cuoci a 180 °C per 30-35 minuti finché dorata e bollente ai bordi. Riposa 10 minuti prima di tagliare.",
+    "timerMinutes": 40
+   }
+  ],
+  "notes": "Il riposo dopo il forno è essenziale: le fette si tagliano nette e gli strati restano compatti. Il giorno dopo, ripassata, è ancora meglio.",
+  "tags": [
+   "primi",
+   "emilia",
+   "forno",
+   "domenica",
+   "meal prep"
+  ],
+  "kcalPerServing": 740,
+  "proteinPerServing": 40,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Sfoglia verde per lasagne",
+    "alternative": "Sfoglia all'uovo classica"
+   },
+   {
+    "ingredient": "Carne macinata di manzo",
+    "alternative": "Macinato misto manzo e maiale"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 341,
+  "slug": "cannelloni-ricotta-e-spinaci",
+  "title": "Cannelloni ricotta e spinaci",
+  "category": "primi",
+  "description": "Cannelloni ripieni di ricotta e spinaci, gratinati con besciamella e parmigiano: cremosi dentro e dorati in superficie.",
+  "baseServings": 4,
+  "totalMinutes": 70,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Cannelloni secchi",
+    "note": "da riempire, circa 180 g",
+    "qty": 12,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ricotta vaccina",
+    "note": "ben sgocciolata",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Spinaci",
+    "note": "freschi, o 300 g surgelati",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Per la besciamella",
+    "name": "Latte",
+    "note": "per la besciamella",
+    "qty": 600,
+    "unit": "ml"
+   },
+   {
+    "group": "Per la besciamella",
+    "name": "Burro",
+    "note": "per la besciamella",
+    "qty": 45,
+    "unit": "g"
+   },
+   {
+    "group": "Per la besciamella",
+    "name": "Farina 00",
+    "note": "per la besciamella",
+    "qty": 45,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per gli spinaci",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci gli spinaci",
+    "text": "Salta gli spinaci in olio e aglio finché appassiscono, strizzali benissimo e tritali.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Prepara il ripieno",
+    "text": "Mescola ricotta, spinaci, uovo, metà parmigiano, noce moscata, sale e pepe.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Besciamella",
+    "text": "Sciogli il burro, unisci la farina 2 minuti, versa il latte caldo a filo e addensa 5 minuti; sala e profuma con noce moscata.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Riempi e assembla",
+    "text": "Riempi i cannelloni con sac à poche o cucchiaino, disponili su un velo di besciamella e coprili con la restante e il parmigiano.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Gratina",
+    "text": "Inforna a 190 °C per 25-30 minuti finché dorati e bollenti. Riposa 5 minuti prima di servire.",
+    "timerMinutes": 30
+   }
+  ],
+  "notes": "Se i cannelloni sono secchi, la besciamella deve essere un po' fluida: è lei a cuocerli in forno.",
+  "tags": [
+   "primi",
+   "vegetariano",
+   "forno"
+  ],
+  "kcalPerServing": 650,
+  "proteinPerServing": 30,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Spinaci",
+    "alternative": "Bietole o erbette"
+   },
+   {
+    "ingredient": "Ricotta vaccina",
+    "alternative": "Ricotta di pecora"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 342,
+  "slug": "ravioli-ricotta-e-limone-con-burro-e-salvia",
+  "title": "Ravioli ricotta e limone con burro e salvia",
+  "category": "primi",
+  "description": "Ravioli freschi ripieni di ricotta e scorza di limone, saltati in burro nocciola e salvia croccante con parmigiano.",
+  "baseServings": 4,
+  "totalMinutes": 60,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Per la sfoglia",
+    "name": "Farina 00",
+    "note": "per la sfoglia",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Per la sfoglia",
+    "name": "Uova",
+    "note": "per la sfoglia",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Ricotta vaccina",
+    "note": "ben sgocciolata",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Scorza di limone",
+    "note": "limoni, grattugiata fine",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato, più per servire",
+    "qty": 70,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "per il condimento",
+    "qty": 70,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salvia",
+    "note": "foglie fresche",
+    "qty": 12,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Impasta la sfoglia",
+    "text": "Lavora farina e uova 8-10 minuti finché liscia ed elastica, copri e riposa 30 minuti.",
+    "timerMinutes": 40
+   },
+   {
+    "title": "Prepara il ripieno",
+    "text": "Mescola ricotta, scorza di limone, parmigiano, noce moscata, sale e pepe; metti in sac à poche.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Forma i ravioli",
+    "text": "Tira la sfoglia sottile, disponi mucchietti di ripieno, copri, sigilla eliminando l'aria e ritaglia i ravioli.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Burro e salvia",
+    "text": "Sciogli il burro con la salvia finché nocciola e profumato, senza bruciarlo.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Cuoci e manteca",
+    "text": "Lessa i ravioli 3-4 minuti, scolali nel burro con poca acqua di cottura e salta delicatamente. Servi con parmigiano e pepe.",
+    "timerMinutes": 5
+   }
+  ],
+  "notes": "I ravioli crudi si congelano su un vassoio infarinato e poi in sacchetto: cuocili da congelati aggiungendo un minuto.",
+  "tags": [
+   "primi",
+   "vegetariano",
+   "pasta fresca",
+   "meal prep"
+  ],
+  "kcalPerServing": 660,
+  "proteinPerServing": 28,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Ricotta vaccina",
+    "alternative": "Robiola o caprino fresco"
+   },
+   {
+    "ingredient": "Salvia",
+    "alternative": "Timo fresco"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 343,
+  "slug": "tortellini-in-brodo",
+  "title": "Tortellini in brodo",
+  "category": "primi",
+  "description": "Il classico piatto delle feste: tortellini di carne teneri in un brodo dorato e limpido, con una pioggia di parmigiano. Semplice, caldo e sempre una certezza.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di carne",
+    "note": "sgrassato e filtrato",
+    "qty": 1500,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Tortellini di carne",
+    "note": "freschi",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato, per servire",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "una grattata, facoltativa",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "macinato al momento",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato finemente, facoltativo",
+    "qty": 10,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Scalda il brodo",
+    "text": "Porta il brodo a leggero bollore in una pentola capiente e assaggialo: deve essere già ben saporito, perché i tortellini cuoceranno pochi minuti.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Cuoci i tortellini",
+    "text": "Versa i tortellini nel brodo bollente e mescola delicatamente. Cuoci secondo i tempi indicati, di solito 3-5 minuti, finché vengono a galla e sono teneri ma non sfatti.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Riposo breve",
+    "text": "Spegni il fuoco e lascia riposare un minuto: il brodo si assesta e i tortellini assorbono sapore senza rompersi.",
+    "timerMinutes": 1
+   },
+   {
+    "title": "Servi",
+    "text": "Distribuisci nelle fondine calde con abbondante brodo, parmigiano grattugiato, una grattata di noce moscata e pepe. Servi subito, fumante.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se il brodo è fatto in casa, sgrassalo bene a freddo: resterà limpido e leggero. I tortellini avanzati vanno scolati subito dal brodo, altrimenti si gonfiano.",
+  "tags": [
+   "primi",
+   "brodo",
+   "tradizione",
+   "inverno",
+   "feste"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 24,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Tortellini di carne",
+    "alternative": "tortellini di prosciutto crudo"
+   },
+   {
+    "ingredient": "Brodo di carne",
+    "alternative": "brodo di gallina o cappone"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 344,
+  "slug": "passatelli-in-brodo",
+  "title": "Passatelli in brodo",
+  "category": "primi",
+  "description": "Fili dorati di pangrattato, parmigiano e uova schiacciati direttamente nel brodo bollente: un primo romagnolo povero negli ingredienti e ricchissimo nel gusto.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "fine, di pane comune",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "a temperatura ambiente",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "solo la scorza grattugiata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "una grattata generosa",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di carne",
+    "note": "sgrassato",
+    "qty": 1500,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "poco, il parmigiano è già sapido",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara l'impasto",
+    "text": "Mescola pangrattato, parmigiano, scorza di limone, noce moscata, sale e pepe. Aggiungi le uova e impasta fino a ottenere un composto sodo e compatto, come una pasta frolla morbida.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Riposo",
+    "text": "Avvolgi l'impasto e lascialo riposare 20 minuti: il pangrattato assorbirà le uova e i passatelli non si sfalderanno in cottura.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Scalda il brodo",
+    "text": "Porta il brodo a bollore in una pentola larga. Dividi l'impasto in 4 porzioni e caricale nello schiacciapatate con fori larghi.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Schiaccia e cuoci",
+    "text": "Schiaccia i passatelli direttamente nel brodo bollente, tagliandoli con un coltello a 4-5 cm. Cuoci 2-3 minuti, finché vengono a galla.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Servi",
+    "text": "Spegni, lascia riposare un minuto e servi nelle fondine con abbondante brodo caldo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se l'impasto è troppo morbido aggiungi un cucchiaio di pangrattato, se è duro un goccio di brodo freddo. Ottimi anche asciutti, saltati in padella con burro e salvia.",
+  "tags": [
+   "primi",
+   "brodo",
+   "romagnolo",
+   "tradizione",
+   "inverno"
+  ],
+  "kcalPerServing": 560,
+  "proteinPerServing": 28,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Brodo di carne",
+    "alternative": "brodo di gallina"
+   },
+   {
+    "ingredient": "Limone",
+    "alternative": "scorza di arancia, per una nota più dolce"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 345,
+  "slug": "risotto-alla-parmigiana",
+  "title": "Risotto alla parmigiana",
+  "category": "primi",
+  "description": "Il risotto bianco nella sua forma più pura: chicchi lucidi e all'onda, mantecati con burro freddo e tanto parmigiano. La base perfetta per capire se un risotto è fatto bene.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Riso Carnaroli",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 1200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata finemente",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "freddo, a cubetti, per la mantecatura",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "per il soffritto",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffritto",
+    "text": "Scalda l'olio in una casseruola larga e fai appassire la cipolla a fuoco dolce per 5 minuti, senza farla colorire.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Tosta il riso",
+    "text": "Aggiungi il riso e tostalo 2 minuti mescolando, finché i chicchi sono lucidi e traslucidi ai bordi. Sfuma con il vino e lascia evaporare.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Cottura",
+    "text": "Aggiungi il brodo caldo un mestolo alla volta, mescolando spesso e aspettando che sia quasi assorbito prima del successivo. In 16-18 minuti il riso deve essere al dente e cremoso.",
+    "timerMinutes": 17
+   },
+   {
+    "title": "Mantecatura",
+    "text": "Spegni il fuoco, aggiungi burro freddo e parmigiano e manteca energicamente. Copri e lascia riposare 2 minuti: deve risultare all'onda, non asciutto.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Servi",
+    "text": "Assaggia di sale e servi subito nei piatti caldi, con altro parmigiano a piacere.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il segreto è il riposo finale fuori dal fuoco: burro e formaggio si legano senza separarsi. Se avanza, il giorno dopo diventa un ottimo riso al salto in padella.",
+  "tags": [
+   "primi",
+   "risotto",
+   "vegetariano",
+   "classici"
+  ],
+  "kcalPerServing": 620,
+  "proteinPerServing": 14,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Riso Carnaroli",
+    "alternative": "riso Arborio o Vialone Nano"
+   },
+   {
+    "ingredient": "Brodo vegetale",
+    "alternative": "brodo di carne leggero, per un gusto più pieno"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 346,
+  "slug": "risotto-zucca-e-amaretti",
+  "title": "Risotto zucca e amaretti",
+  "category": "primi",
+  "description": "La dolcezza della zucca incontra la nota amarognola e mandorlata degli amaretti sbriciolati: un risotto autunnale cremoso, arancione e profumatissimo.",
+  "baseServings": 4,
+  "totalMinutes": 45,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Riso Carnaroli",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucca",
+    "note": "polpa pulita, a cubetti piccoli",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 1200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Amaretti",
+    "note": "sbriciolati grossolanamente",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "freddo, per mantecare",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salvia",
+    "note": "foglie",
+    "qty": 6,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci la zucca",
+    "text": "Fai appassire la cipolla nell'olio per 5 minuti, aggiungi la zucca a cubetti con un mestolo di brodo e cuoci 10 minuti, finché è tenera. Schiacciane metà con la forchetta.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Tosta e sfuma",
+    "text": "Aggiungi il riso, tostalo 2 minuti e sfuma con il vino bianco, lasciando evaporare l'alcol.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Cottura del riso",
+    "text": "Prosegui con il brodo caldo un mestolo alla volta per 16-18 minuti, mescolando spesso: la zucca si scioglierà rendendo il risotto naturalmente cremoso.",
+    "timerMinutes": 17
+   },
+   {
+    "title": "Manteca",
+    "text": "Spegni il fuoco e manteca con burro freddo e parmigiano. Regola di sale e pepe e lascia riposare 2 minuti coperto.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Servi",
+    "text": "Impiatta all'onda e completa con amaretti sbriciolati e una foglia di salvia per piatto: il contrasto dolce-amaro è la firma del piatto.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "La zucca Delica o mantovana, asciutta e saporita, dà il risultato migliore. Gli amaretti vanno aggiunti solo alla fine, così restano croccanti.",
+  "tags": [
+   "primi",
+   "risotto",
+   "vegetariano",
+   "autunno",
+   "zucca"
+  ],
+  "kcalPerServing": 640,
+  "proteinPerServing": 13,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Amaretti",
+    "alternative": "mandorle tostate tritate con un pizzico di zucchero"
+   },
+   {
+    "ingredient": "Parmigiano Reggiano",
+    "alternative": "pecorino dolce grattugiato"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 347,
+  "slug": "risotto-radicchio-e-taleggio",
+  "title": "Risotto radicchio e taleggio",
+  "category": "primi",
+  "description": "L'amaro elegante del radicchio tardivo si scioglie nel taleggio filante: un risotto invernale dal colore rosato e dal carattere deciso.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Riso Carnaroli",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Radicchio",
+    "note": "trevigiano o di Chioggia, a striscioline",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Taleggio",
+    "note": "senza crosta, a cubetti",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 1200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "freddo, per mantecare",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Appassisci il radicchio",
+    "text": "Fai appassire la cipolla nell'olio per 5 minuti, aggiungi il radicchio e cuocilo 5 minuti finché si ammorbidisce e perde parte dell'amaro.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Tosta e sfuma",
+    "text": "Unisci il riso, tostalo 2 minuti e sfuma con il vino bianco.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Cottura",
+    "text": "Aggiungi il brodo caldo poco alla volta e cuoci 16-18 minuti mescolando spesso, finché il riso è al dente e il radicchio è quasi sciolto.",
+    "timerMinutes": 17
+   },
+   {
+    "title": "Manteca",
+    "text": "Spegni il fuoco e manteca con taleggio, burro freddo e parmigiano, finché il formaggio fila e lega il risotto. Riposo coperto di 2 minuti.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Servi",
+    "text": "Regola di sale e pepe e servi subito, ben caldo e all'onda.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se il radicchio è molto amaro, sbollentalo 1 minuto prima di usarlo. Qualche gheriglio di noce tostato sopra aggiunge croccantezza e sta benissimo col taleggio.",
+  "tags": [
+   "primi",
+   "risotto",
+   "vegetariano",
+   "inverno"
+  ],
+  "kcalPerServing": 680,
+  "proteinPerServing": 17,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Taleggio",
+    "alternative": "gorgonzola dolce, per un gusto più intenso"
+   },
+   {
+    "ingredient": "Radicchio",
+    "alternative": "cicoria o indivia belga a striscioline"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 348,
+  "slug": "risotto-gamberi-e-zucchine",
+  "title": "Risotto gamberi e zucchine",
+  "category": "primi",
+  "description": "Un risotto delicato e profumato di mare: gamberi appena scottati, zucchine dolci e una scorza di limone che illumina tutto.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Riso Carnaroli",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Gamberi",
+    "note": "sgusciati e puliti",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "a cubetti piccoli",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Scalogno",
+    "note": "tritato",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo, leggero",
+    "qty": 1100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "freddo, per mantecare",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "scorza grattugiata e qualche goccia di succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara zucchine e gamberi",
+    "text": "Salta le zucchine in metà olio a fuoco vivo per 5 minuti, finché sono dorate ma sode, e mettile da parte. Nella stessa padella scotta i gamberi 1 minuto per lato e tienili da parte.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Soffritto e tostatura",
+    "text": "Nella casseruola fai appassire lo scalogno nel resto dell'olio, aggiungi il riso, tostalo 2 minuti e sfuma con il vino.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Cottura",
+    "text": "Cuoci con il brodo caldo un mestolo alla volta per 15 minuti, mescolando spesso. A metà cottura unisci le zucchine.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Unisci i gamberi",
+    "text": "Negli ultimi 2 minuti aggiungi i gamberi con il loro sughetto: devono solo scaldarsi, non cuocere ancora.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Manteca e servi",
+    "text": "Spegni, manteca con burro freddo, scorza di limone e prezzemolo. Riposa 2 minuti coperto e servi con pepe macinato fresco.",
+    "timerMinutes": 2
+   }
+  ],
+  "notes": "Se hai gamberi interi, usa teste e carapaci per un fumetto rapido: 15 minuti in acqua con sedano e cipolla, e il risotto cambia livello. Non cuocere troppo i gamberi o diventano gommosi.",
+  "tags": [
+   "primi",
+   "risotto",
+   "pesce",
+   "estate"
+  ],
+  "kcalPerServing": 600,
+  "proteinPerServing": 28,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Gamberi",
+    "alternative": "mazzancolle o scampi sgusciati"
+   },
+   {
+    "ingredient": "Zucchine",
+    "alternative": "asparagi a rondelle in primavera"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 349,
+  "slug": "risotto-pomodoro-e-burrata",
+  "title": "Risotto pomodoro e burrata",
+  "category": "primi",
+  "description": "Rosso, cremoso e goloso: il risotto al pomodoro mantecato come si deve, con la burrata fredda che si scioglie sopra a ogni boccone.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Riso Carnaroli",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burrata",
+    "note": "2 burrate da dividere",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 1000,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 80,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "freddo, per mantecare",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Basilico",
+    "note": "foglie fresche",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero",
+    "note": "un pizzico, se la passata è acida",
+    "qty": 5,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Base al pomodoro",
+    "text": "Fai appassire cipolla e aglio nell'olio per 5 minuti, aggiungi la passata con un pizzico di sale e zucchero e cuoci 10 minuti a fuoco dolce.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Tosta il riso",
+    "text": "In un'altra casseruola tosta il riso a secco per 2 minuti, sfuma con il vino e poi unisci la salsa di pomodoro.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Cottura",
+    "text": "Prosegui aggiungendo brodo caldo poco alla volta per 15-16 minuti, mescolando spesso, finché il riso è al dente e cremoso.",
+    "timerMinutes": 16
+   },
+   {
+    "title": "Manteca",
+    "text": "Spegni il fuoco e manteca con burro freddo e parmigiano. Copri e lascia riposare 2 minuti.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Servi",
+    "text": "Impiatta, apri mezza burrata su ogni porzione, completa con basilico fresco e un filo d'olio a crudo. La burrata va fredda, in contrasto col risotto caldo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "D'estate sostituisci la passata con pomodorini freschi schiacciati in padella: il risotto diventa più vivo e profumato. Scola bene la burrata prima di servirla.",
+  "tags": [
+   "primi",
+   "risotto",
+   "vegetariano",
+   "estate"
+  ],
+  "kcalPerServing": 690,
+  "proteinPerServing": 18,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Burrata",
+    "alternative": "stracciatella o mozzarella di bufala"
+   },
+   {
+    "ingredient": "Passata di pomodoro",
+    "alternative": "pomodorini freschi a metà"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 350,
+  "slug": "orzotto-verdure-e-pecorino",
+  "title": "Orzotto verdure e pecorino",
+  "category": "primi",
+  "description": "L'orzo perlato cotto come un risotto, con verdure di stagione e una mantecatura al pecorino: rustico, saziante e pieno di fibre.",
+  "baseServings": 4,
+  "totalMinutes": 45,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Orzo perlato",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "a cubetti",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a cubetti piccoli",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Piselli",
+    "note": "freschi o surgelati",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperone",
+    "note": "a cubetti",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 1300,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pecorino romano",
+    "note": "grattugiato",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffritto e verdure",
+    "text": "Fai appassire la cipolla nell'olio per 5 minuti. Aggiungi carote e peperone e cuoci 5 minuti, poi zucchine e piselli per altri 3.",
+    "timerMinutes": 13
+   },
+   {
+    "title": "Tosta l'orzo",
+    "text": "Unisci l'orzo perlato, tostalo 2 minuti mescolando e sfuma con il vino bianco.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Cottura",
+    "text": "Aggiungi il brodo caldo un mestolo alla volta e cuoci 25-28 minuti, mescolando spesso: l'orzo deve restare sodo ma cremoso.",
+    "timerMinutes": 27
+   },
+   {
+    "title": "Manteca",
+    "text": "Spegni il fuoco, manteca con pecorino e prezzemolo, regola di sale e pepe e lascia riposare 2 minuti coperto.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Servi",
+    "text": "Servi caldo, con altro pecorino e pepe macinato fresco sopra.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "L'orzo non va sciacquato: l'amido superficiale aiuta la cremosità. Ottimo anche tiepido il giorno dopo, come insalata di cereali con un filo d'olio e limone.",
+  "tags": [
+   "primi",
+   "orzotto",
+   "vegetariano",
+   "fibre"
+  ],
+  "kcalPerServing": 620,
+  "proteinPerServing": 17,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Orzo perlato",
+    "alternative": "farro perlato, stessi tempi circa"
+   },
+   {
+    "ingredient": "Pecorino romano",
+    "alternative": "parmigiano grattugiato"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 351,
+  "slug": "gnocchi-alla-romana",
+  "title": "Gnocchi alla romana",
+  "category": "primi",
+  "description": "Dischi dorati di semolino cotto nel latte, gratinati con burro e parmigiano: un classico romano semplice, morbido dentro e croccante ai bordi.",
+  "baseServings": 4,
+  "totalMinutes": 60,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Semolino",
+    "note": "di grano duro",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "intero",
+    "qty": 1000,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "40 g nell'impasto, 30 g per gratinare",
+    "qty": 70,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato, metà nell'impasto e metà sopra",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Tuorli",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "una grattata",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "nel latte",
+    "qty": 10,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci il semolino",
+    "text": "Porta il latte a bollore con il sale. Versa il semolino a pioggia mescolando con la frusta e cuoci 8-10 minuti a fuoco dolce, finché si stacca dalle pareti.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Arricchisci",
+    "text": "Fuori dal fuoco unisci 40 g di burro, metà parmigiano, i tuorli e la noce moscata, mescolando bene.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Stendi e raffredda",
+    "text": "Stendi il composto su un piano bagnato o tra due fogli di carta forno a 1 cm di spessore e lascia raffreddare almeno 30 minuti, finché è sodo.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Taglia i dischi",
+    "text": "Con un bicchiere o un coppapasta ricava dischi di 6-7 cm e disponili leggermente sovrapposti in una pirofila imburrata.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Gratina",
+    "text": "Cospargi con il resto del parmigiano e fiocchetti di burro. Inforna a 200 °C per 15-20 minuti, finché la superficie è dorata e croccante.",
+    "timerMinutes": 18
+   }
+  ],
+  "notes": "Gli avanzi di semolino tra un disco e l'altro si rimpastano e si ristendono. Si possono preparare in anticipo e gratinare all'ultimo momento.",
+  "tags": [
+   "primi",
+   "forno",
+   "vegetariano",
+   "tradizione",
+   "romano"
+  ],
+  "kcalPerServing": 650,
+  "proteinPerServing": 20,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Parmigiano Reggiano",
+    "alternative": "pecorino romano, gusto più deciso"
+   },
+   {
+    "ingredient": "Latte",
+    "alternative": "metà latte e metà brodo vegetale"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 352,
+  "slug": "gnocchi-di-zucca-con-burro-e-salvia",
+  "title": "Gnocchi di zucca con burro e salvia",
+  "category": "primi",
+  "description": "Gnocchi arancioni, morbidi e leggermente dolci, conditi con burro nocciola e salvia croccante: l'autunno in un piatto.",
+  "baseServings": 4,
+  "totalMinutes": 70,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Zucca",
+    "note": "polpa pulita, da cuocere al forno",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a pasta gialla",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "più quella per il piano",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "per il condimento",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salvia",
+    "note": "foglie",
+    "qty": 12,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci zucca e patate",
+    "text": "Cuoci la zucca a fette in forno a 200 °C per 30 minuti, finché è asciutta e tenera. Nel frattempo lessa le patate con la buccia per 25 minuti e sbucciale calde.",
+    "timerMinutes": 32
+   },
+   {
+    "title": "Prepara l'impasto",
+    "text": "Schiaccia zucca e patate ancora calde, unisci uovo, parmigiano, noce moscata e sale. Aggiungi la farina poco alla volta fino a un impasto morbido ma lavorabile: non esagerare o gli gnocchi saranno duri.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Forma gli gnocchi",
+    "text": "Su un piano infarinato forma filoncini di 2 cm, tagliali a tocchetti e rigali sui rebbi di una forchetta o sul riga-gnocchi.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Burro e salvia",
+    "text": "Sciogli il burro in una padella larga con le foglie di salvia finché diventa nocciola e profuma di nocciola tostata.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Cuoci e condisci",
+    "text": "Lessa gli gnocchi in acqua salata: quando vengono a galla, scolali con la schiumarola direttamente nel burro e saltali un minuto. Servi con altro parmigiano.",
+    "timerMinutes": 4
+   }
+  ],
+  "notes": "La zucca al forno, ben asciutta, è il segreto per usare poca farina e avere gnocchi soffici. Si congelano crudi su un vassoio infarinato e si cuociono da surgelati.",
+  "tags": [
+   "primi",
+   "gnocchi",
+   "vegetariano",
+   "autunno",
+   "zucca"
+  ],
+  "kcalPerServing": 600,
+  "proteinPerServing": 15,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Zucca",
+    "alternative": "patate dolci cotte al forno"
+   },
+   {
+    "ingredient": "Burro",
+    "alternative": "olio extravergine con salvia e aglio"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 353,
+  "slug": "zuppa-di-ceci-e-castagne",
+  "title": "Zuppa di ceci e castagne",
+  "category": "primi",
+  "description": "Ceci cremosi e castagne dolci in una zuppa densa al rosmarino: un piatto di montagna, sostanzioso e profumato, perfetto con pane tostato.",
+  "baseServings": 4,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Ceci",
+    "note": "cotti e scolati, peso sgocciolato",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Castagne",
+    "note": "cotte e pelate, anche surgelate",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a cubetti",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "a cubetti",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 1000,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "più un filo a crudo",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "rametti",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffritto",
+    "text": "Fai appassire cipolla, carota, sedano e aglio nell'olio con il rosmarino per 8 minuti a fuoco dolce.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Unisci ceci e pomodoro",
+    "text": "Aggiungi passata e ceci, mescola e cuoci 5 minuti per insaporire.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Cottura della zuppa",
+    "text": "Versa il brodo caldo e cuoci 20 minuti a fuoco dolce, schiacciando una parte dei ceci con il cucchiaio per addensare.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Aggiungi le castagne",
+    "text": "Unisci le castagne sbriciolate grossolanamente e cuoci altri 10 minuti: devono ammorbidirsi senza disfarsi del tutto.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Servi",
+    "text": "Regola di sale e pepe, togli il rosmarino e servi con un filo d'olio a crudo e pane tostato.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Con ceci secchi ammollati 12 ore la zuppa è ancora più buona: cuocili 60-75 minuti prima di aggiungere le castagne. Si conserva 3 giorni in frigo e si congela bene.",
+  "tags": [
+   "primi",
+   "zuppa",
+   "vegetariano",
+   "autunno",
+   "legumi"
+  ],
+  "kcalPerServing": 550,
+  "proteinPerServing": 18,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Castagne",
+    "alternative": "patate a cubetti, per una versione tutto l'anno"
+   },
+   {
+    "ingredient": "Ceci",
+    "alternative": "fagioli borlotti cotti"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 354,
+  "slug": "zuppa-di-fagioli-e-cavolo-nero",
+  "title": "Zuppa di fagioli e cavolo nero",
+  "category": "primi",
+  "description": "Fagioli cannellini, cavolo nero e patate in una zuppa rustica toscana, densa e saporita, da servire su pane tostato strofinato d'aglio.",
+  "baseServings": 4,
+  "totalMinutes": 55,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fagioli cannellini",
+    "note": "cotti e scolati, peso sgocciolato",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cavolo nero",
+    "note": "foglie senza costa centrale, a strisce",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a cubetti",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a cubetti",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "a cubetti",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 1100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "più un filo a crudo",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi, uno per il soffritto e uno per il pane",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pane",
+    "note": "casereccio, a fette da tostare",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffritto",
+    "text": "Fai appassire cipolla, carota, sedano e uno spicchio d'aglio nell'olio per 8 minuti.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Base della zuppa",
+    "text": "Aggiungi passata, patate e brodo caldo e cuoci 15 minuti, finché le patate sono quasi tenere.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Fagioli e cavolo",
+    "text": "Unisci fagioli e cavolo nero a strisce e cuoci altri 15 minuti. Schiaccia parte dei fagioli e delle patate per rendere la zuppa cremosa.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Pane tostato",
+    "text": "Tosta le fette di pane e strofinalle con lo spicchio d'aglio rimasto.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Servi",
+    "text": "Regola di sale e pepe e servi la zuppa bollente sul pane tostato, con un filo d'olio a crudo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il giorno dopo è ancora più buona, ripassata in padella come una ribollita. Se usi fagioli secchi, ammollali 12 ore e cuocili a parte prima di unirli.",
+  "tags": [
+   "primi",
+   "zuppa",
+   "vegetariano",
+   "toscano",
+   "legumi",
+   "inverno"
+  ],
+  "kcalPerServing": 560,
+  "proteinPerServing": 20,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Cavolo nero",
+    "alternative": "verza o bietole a coste"
+   },
+   {
+    "ingredient": "Fagioli cannellini",
+    "alternative": "fagioli borlotti"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 355,
+  "slug": "minestra-di-lenticchie-e-pasta-corta",
+  "title": "Minestra di lenticchie e pasta corta",
+  "category": "primi",
+  "description": "Lenticchie, pomodoro e pasta corta cotta direttamente nella minestra: un piatto unico caldo, proteico ed economico, pronto in mezz'ora.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Lenticchie",
+    "note": "secche, piccole",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pasta corta",
+    "note": "ditalini o tubetti",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a cubetti piccoli",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "a cubetti",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 1300,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato, per servire",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffritto",
+    "text": "Fai appassire cipolla, carota, sedano e aglio nell'olio per 6-7 minuti.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Cuoci le lenticchie",
+    "text": "Aggiungi lenticchie sciacquate, passata, alloro e brodo caldo. Cuoci 20 minuti a fuoco dolce, finché le lenticchie sono tenere ma intere.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Cuoci la pasta",
+    "text": "Porta a bollore, aggiungi la pasta corta e cuocila nella minestra per i minuti indicati, mescolando spesso: l'amido renderà tutto cremoso. Se asciuga troppo, aggiungi brodo caldo.",
+    "timerMinutes": 9
+   },
+   {
+    "title": "Riposo e servizio",
+    "text": "Spegni, togli l'alloro, lascia riposare 2 minuti e servi con parmigiano e pepe macinato fresco.",
+    "timerMinutes": 2
+   }
+  ],
+  "notes": "Le lenticchie piccole non richiedono ammollo. La minestra tende ad addensarsi: per riscaldarla aggiungi acqua o brodo e riporta a bollore.",
+  "tags": [
+   "primi",
+   "zuppa",
+   "vegetariano",
+   "legumi",
+   "proteico"
+  ],
+  "kcalPerServing": 640,
+  "proteinPerServing": 26,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Pasta corta",
+    "alternative": "riso, aggiunto negli ultimi 15 minuti"
+   },
+   {
+    "ingredient": "Lenticchie",
+    "alternative": "lenticchie rosse decorticate, cottura più rapida"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 356,
+  "slug": "crema-di-broccoli-con-crostini-e-acciughe",
+  "title": "Crema di broccoli con crostini e acciughe",
+  "category": "primi",
+  "description": "Una crema verde vellutata e leggera, svegliata da crostini croccanti con acciughe e aglio: contrasto di sapori e consistenze in ogni cucchiaiata.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Broccoli",
+    "note": "cimette e gambo tenero a pezzi",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a cubetti",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 900,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pane",
+    "note": "a cubetti per i crostini",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acciughe",
+    "note": "filetti sott'olio",
+    "qty": 8,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "20 g per la crema, 20 g per i crostini",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "facoltativo",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "scorza grattugiata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci le verdure",
+    "text": "Fai appassire la cipolla in 20 g d'olio per 5 minuti. Aggiungi broccoli, patate e brodo caldo e cuoci 15 minuti, finché tutto è tenero.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Frulla la crema",
+    "text": "Frulla con il frullatore a immersione fino a una crema liscia e vellutata. Regola di sale e, se è troppo densa, allunga con poco brodo.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Crostini alle acciughe",
+    "text": "In padella scalda 20 g d'olio con aglio e peperoncino, sciogli le acciughe schiacciandole con la forchetta e tosta i cubetti di pane finché sono dorati e croccanti.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Servi",
+    "text": "Versa la crema calda nelle fondine, completa con crostini alle acciughe, scorza di limone e un filo d'olio a crudo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Non cuocere troppo i broccoli o la crema perde il verde brillante. Senza acciughe, con crostini all'aglio e parmigiano, diventa vegetariana.",
+  "tags": [
+   "primi",
+   "vellutata",
+   "pesce",
+   "inverno"
+  ],
+  "kcalPerServing": 480,
+  "proteinPerServing": 18,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Broccoli",
+    "alternative": "cavolfiore, per una crema più delicata"
+   },
+   {
+    "ingredient": "Acciughe",
+    "alternative": "capperi dissalati tritati, versione vegetariana"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 357,
+  "slug": "vellutata-di-zucca-e-zenzero",
+  "title": "Vellutata di zucca e zenzero",
+  "category": "primi",
+  "description": "Zucca dolce e zenzero fresco piccante in una vellutata arancione e setosa, con semi di zucca tostati per il croccante finale.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Zucca",
+    "note": "polpa pulita, a cubetti",
+    "qty": 900,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a cubetti",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zenzero fresco",
+    "note": "grattugiato",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 1000,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Semi di zucca",
+    "note": "tostati, per servire",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Panna fresca",
+    "note": "facoltativa, per mantecare",
+    "qty": 80,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffritto",
+    "text": "Fai appassire la cipolla nell'olio per 5 minuti, aggiungi lo zenzero grattugiato e cuoci un minuto finché profuma.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Cottura",
+    "text": "Unisci zucca, patate e brodo caldo e cuoci 20 minuti a fuoco dolce, finché le verdure si disfano.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Frulla",
+    "text": "Frulla fino a una vellutata liscia. Se vuoi, manteca con la panna e regola di sale e pepe.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Servi",
+    "text": "Servi calda con semi di zucca tostati, un filo d'olio a crudo e, se piace, una grattata extra di zenzero fresco.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Lo zenzero si dosa a gusto: parti con 15 g se non ami il piccante. La vellutata si congela benissimo in porzioni, senza panna.",
+  "tags": [
+   "primi",
+   "vellutata",
+   "vegetariano",
+   "autunno",
+   "zucca"
+  ],
+  "kcalPerServing": 420,
+  "proteinPerServing": 9,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Panna fresca",
+    "alternative": "yogurt greco aggiunto a crudo nel piatto"
+   },
+   {
+    "ingredient": "Zenzero fresco",
+    "alternative": "curry in polvere, un cucchiaino nel soffritto"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 358,
+  "slug": "zuppa-di-cipolle-e-patate-con-gruviera",
+  "title": "Zuppa di cipolle e patate con gruviera",
+  "category": "primi",
+  "description": "Cipolle caramellate lentamente, patate morbide e una crosta di gruviera filante sul pane tostato: la zuppa di cipolle in versione casalinga e sostanziosa.",
+  "baseServings": 4,
+  "totalMinutes": 65,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Cipolle",
+    "note": "bionde, affettate sottili",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a cubetti",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 1200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Gruviera",
+    "note": "grattugiato grossolanamente",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pane",
+    "note": "casereccio, a fette spesse",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per addensare leggermente",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Timo",
+    "note": "rametti",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero",
+    "note": "un pizzico, aiuta la caramellizzazione",
+    "qty": 5,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Caramella le cipolle",
+    "text": "Sciogli burro e olio in una pentola capiente, aggiungi le cipolle con un pizzico di sale e zucchero e cuoci a fuoco dolce per 25-30 minuti, mescolando spesso, finché sono dorate e dolcissime.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Sfuma e infarina",
+    "text": "Sfuma con il vino bianco, lascia evaporare, spolvera con la farina e mescola un minuto.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Cottura con le patate",
+    "text": "Aggiungi patate, timo e brodo caldo e cuoci 20 minuti, finché le patate sono tenere e la zuppa è densa al punto giusto.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Gratina",
+    "text": "Distribuisci la zuppa in fondine da forno, copri con fette di pane tostato e abbondante gruviera. Gratina sotto il grill a 220 °C per 5 minuti, finché il formaggio è fuso e dorato.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Servi",
+    "text": "Lascia riposare 2 minuti: sotto la crosta filante la zuppa è bollente. Pepe macinato fresco a piacere.",
+    "timerMinutes": 2
+   }
+  ],
+  "notes": "La pazienza con le cipolle è tutto: fuoco dolce e niente fretta, o restano amare. Si può preparare la zuppa in anticipo e gratinare solo al momento di servire.",
+  "tags": [
+   "primi",
+   "zuppa",
+   "vegetariano",
+   "forno",
+   "inverno"
+  ],
+  "kcalPerServing": 580,
+  "proteinPerServing": 19,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Gruviera",
+    "alternative": "emmental o fontina"
+   },
+   {
+    "ingredient": "Vino bianco secco",
+    "alternative": "un cucchiaio di aceto di mele allungato con brodo"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 359,
+  "slug": "pasta-con-sarde-e-finocchietto",
+  "title": "Pasta con sarde e finocchietto",
+  "category": "primi",
+  "description": "Il capolavoro siciliano: bucatini con sarde fresche, finocchietto selvatico, uvetta, pinoli e zafferano, sotto una pioggia di pangrattato tostato.",
+  "baseServings": 4,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Bucatini",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sarde",
+    "note": "fresche, pulite e diliscate",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Finocchietto selvatico",
+    "note": "ciuffi teneri",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uvetta",
+    "note": "ammollata in acqua tiepida",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pinoli",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zafferano",
+    "note": "bustina, sciolta in poca acqua calda",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "tostato in padella",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci il finocchietto",
+    "text": "Lessa il finocchietto in abbondante acqua salata per 8 minuti. Scolalo tenendo l'acqua di cottura, che userai per la pasta, e tritalo grossolanamente.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Soffritto e sarde",
+    "text": "Fai appassire la cipolla nell'olio per 5 minuti. Aggiungi le sarde a pezzi, uvetta strizzata, pinoli e zafferano e cuoci 5 minuti, schiacciando parte delle sarde a crema.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Unisci il finocchietto",
+    "text": "Aggiungi il finocchietto tritato al sugo con un mestolo della sua acqua e cuoci altri 5 minuti. Regola di sale e pepe.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Cuoci la pasta",
+    "text": "Cuoci i bucatini nell'acqua del finocchietto, scolali al dente tenendo da parte un bicchiere d'acqua di cottura.",
+    "timerMinutes": 9
+   },
+   {
+    "title": "Manteca e servi",
+    "text": "Salta la pasta nel sugo un minuto con poca acqua di cottura. Servi con pangrattato tostato sopra, mai parmigiano.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se non trovi il finocchietto selvatico, usa i ciuffi verdi del finocchio con qualche seme di finocchio schiacciato: non è identico, ma ci si avvicina. Le sarde vanno pulite bene da testa e lisca.",
+  "tags": [
+   "primi",
+   "pasta",
+   "pesce",
+   "siciliano"
+  ],
+  "kcalPerServing": 720,
+  "proteinPerServing": 32,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Sarde",
+    "alternative": "alici fresche, più delicate"
+   },
+   {
+    "ingredient": "Bucatini",
+    "alternative": "spaghetti grossi o maccheroncini"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 360,
+  "slug": "linguine-con-bottarga-e-limone",
+  "title": "Linguine con bottarga e limone",
+  "category": "primi",
+  "description": "Pochi ingredienti e un sapore di mare intenso: linguine lucide d'olio buono, bottarga grattugiata, scorza di limone e pangrattato croccante.",
+  "baseServings": 4,
+  "totalMinutes": 20,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Linguine",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Bottarga",
+    "note": "di muggine, da grattugiare",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "di ottima qualità",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "scorza grattugiata e succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "tostato",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "facoltativo",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "poco: la bottarga è già sapida",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara il condimento",
+    "text": "In una padella larga scalda l'olio a fuoco dolcissimo con aglio schiacciato e peperoncino per 3 minuti, senza friggere. Togli l'aglio.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Cuoci la pasta",
+    "text": "Cuoci le linguine in acqua poco salata e scolale molto al dente, tenendo da parte un bicchiere d'acqua di cottura.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Manteca fuori dal fuoco",
+    "text": "Versa la pasta nella padella fuori dal fuoco con poca acqua di cottura, scorza e succo di limone e metà bottarga grattugiata. Mescola energicamente finché si forma una crema lucida.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Servi",
+    "text": "Impiatta con il resto della bottarga a scaglie o grattugiata, pangrattato tostato e prezzemolo. Servi subito.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "La bottarga non deve cuocere, altrimenti diventa amara e granulosa: sempre fuori dal fuoco. Con bottarga di tonno il sapore è più deciso e scuro.",
+  "tags": [
+   "primi",
+   "pasta",
+   "pesce",
+   "veloce"
+  ],
+  "kcalPerServing": 640,
+  "proteinPerServing": 20,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Bottarga",
+    "alternative": "uova di lompo, molto più economiche ma meno intense"
+   },
+   {
+    "ingredient": "Linguine",
+    "alternative": "spaghetti o spaghettoni"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 361,
+  "slug": "spaghetti-con-tonno-fresco-e-pomodorini",
+  "title": "Spaghetti con tonno fresco e pomodorini",
+  "category": "primi",
+  "description": "Tonno fresco appena scottato a cubetti, pomodorini che si spaccano in padella e basilico: una pasta estiva veloce e succosa.",
+  "baseServings": 4,
+  "totalMinutes": 25,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Spaghetti",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Tonno fresco",
+    "note": "trancio spesso, a cubetti di 2 cm",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodorini",
+    "note": "ciliegino, a metà",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Capperi",
+    "note": "dissalati",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 50,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Basilico",
+    "note": "foglie fresche",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "facoltativo",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Scotta il tonno",
+    "text": "Scalda metà olio in padella a fuoco vivo e scotta i cubetti di tonno 1 minuto per lato: devono restare rosati dentro. Sala, pepa e metti da parte.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Sugo di pomodorini",
+    "text": "Nella stessa padella aggiungi il resto dell'olio, aglio e peperoncino, poi i pomodorini e i capperi. Cuoci 8 minuti a fuoco medio, schiacciando parte dei pomodorini, e sfuma con il vino.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Cuoci la pasta",
+    "text": "Cuoci gli spaghetti al dente in acqua salata e scolali tenendo da parte un bicchiere d'acqua di cottura.",
+    "timerMinutes": 9
+   },
+   {
+    "title": "Manteca",
+    "text": "Salta la pasta nel sugo un minuto con poca acqua di cottura. Spegni, unisci il tonno con il suo sughetto e il basilico spezzettato.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Servi",
+    "text": "Servi subito, con un filo d'olio a crudo e pepe macinato fresco.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il tonno cotto troppo diventa stopposo: meglio un minuto in meno che uno in più. Ottima anche con pesce spada a cubetti, stessa procedura.",
+  "tags": [
+   "primi",
+   "pasta",
+   "pesce",
+   "veloce",
+   "estate"
+  ],
+  "kcalPerServing": 700,
+  "proteinPerServing": 38,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Tonno fresco",
+    "alternative": "pesce spada a cubetti"
+   },
+   {
+    "ingredient": "Pomodorini",
+    "alternative": "pomodori datterini, più dolci"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 362,
+  "slug": "pasta-fredda-con-pesto-patate-e-fagiolini",
+  "title": "Pasta fredda con pesto, patate e fagiolini",
+  "category": "primi",
+  "description": "La pasta alla genovese in versione fredda da picnic: pesto profumato, patate morbide e fagiolini croccanti, da preparare in anticipo.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pasta corta",
+    "note": "fusilli o trofie",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pesto alla genovese",
+    "note": "",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a cubetti di 2 cm",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Fagiolini",
+    "note": "spuntati, a pezzi di 3 cm",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "per condire e non far attaccare",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pinoli",
+    "note": "tostati",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Basilico",
+    "note": "foglie fresche",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci patate e fagiolini",
+    "text": "Lessa le patate in acqua salata per 8 minuti, aggiungi i fagiolini e cuoci altri 6 minuti, finché entrambi sono teneri ma sodi. Scola e raffredda sotto acqua corrente.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Cuoci la pasta",
+    "text": "Cuoci la pasta al dente nella stessa acqua o in acqua nuova salata, scolala e raffreddala rapidamente sotto acqua fredda per fermare la cottura.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Condisci",
+    "text": "In una ciotola grande mescola pasta, patate e fagiolini con pesto allungato con 2-3 cucchiai d'acqua di cottura, olio e parmigiano.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Riposo e servizio",
+    "text": "Lascia riposare in frigo almeno 30 minuti perché i sapori si leghino. Prima di servire mescola, aggiungi pinoli tostati, basilico fresco e pepe.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se la prepari molto in anticipo, tieni da parte un cucchiaio di pesto da aggiungere all'ultimo: il colore resterà brillante. Perfetta per pranzi fuori e meal prep estiva.",
+  "tags": [
+   "primi",
+   "pasta fredda",
+   "vegetariano",
+   "estate",
+   "meal prep"
+  ],
+  "kcalPerServing": 680,
+  "proteinPerServing": 19,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Pesto alla genovese",
+    "alternative": "pesto di rucola o di zucchine"
+   },
+   {
+    "ingredient": "Fagiolini",
+    "alternative": "piselli sbollentati"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 363,
+  "slug": "pollo-ruspante-al-forno-con-erbe-e-limone",
+  "title": "Pollo ruspante al forno con erbe e limone",
+  "category": "secondi",
+  "description": "Pollo intero dorato e profumato di rosmarino, salvia e limone, con pelle croccante e carne succosa. Il classico arrosto della domenica, senza complicazioni.",
+  "baseServings": 4,
+  "totalMinutes": 80,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pollo intero",
+    "note": "ruspante, già eviscerato",
+    "qty": 1400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "metà a fette, metà spremuta",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "rametti",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salvia",
+    "note": "foglie",
+    "qty": 6,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi in camicia",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per massaggiare la pelle",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco",
+    "note": "secco",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "macinato fresco",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara il pollo",
+    "text": "Tira fuori il pollo dal frigo 30 minuti prima. Asciugalo bene, sala dentro e fuori, inserisci nella cavità limone a fette, un rametto di rosmarino, salvia e uno spicchio d'aglio.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Condisci",
+    "text": "Massaggia la pelle con l'olio, pepe e rosmarino tritato. Lega le cosce con spago da cucina per una cottura uniforme.",
+    "timerMinutes": null
+   },
+   {
+    "title": "In forno",
+    "text": "Forno statico a 190 °C. Metti il pollo in teglia con aglio rimasto, versa il vino sul fondo e cuoci 60-70 minuti, bagnando ogni 20 minuti col fondo. È pronto quando il succo della coscia esce chiaro.",
+    "timerMinutes": 65
+   },
+   {
+    "title": "Riposo e servizio",
+    "text": "Fai riposare 10 minuti coperto con alluminio, poi taglia a pezzi e servi col fondo sgrassato e una spruzzata di limone.",
+    "timerMinutes": 10
+   }
+  ],
+  "notes": "Se la pelle scurisce troppo copri con alluminio negli ultimi 15 minuti. Avanzi ottimi freddi o in insalata il giorno dopo.",
+  "tags": [
+   "carne",
+   "forno",
+   "domenica",
+   "proteico",
+   "classico"
+  ],
+  "kcalPerServing": 620,
+  "proteinPerServing": 48,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Pollo intero",
+    "alternative": "Cosce e sovracosce con pelle, riducendo il tempo a 45 minuti"
+   },
+   {
+    "ingredient": "Vino bianco",
+    "alternative": "Brodo di pollo leggero"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 364,
+  "slug": "sovracosce-di-pollo-alla-paprika-e-patate",
+  "title": "Sovracosce di pollo alla paprika e patate",
+  "category": "secondi",
+  "description": "Sovracosce tenere con paprika dolce e affumicata, cotte al forno insieme a patate dorate che assorbono tutti i succhi. Una teglia sola, zero stress.",
+  "baseServings": 4,
+  "totalMinutes": 60,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Sovracosce di pollo",
+    "note": "con pelle, 4 pezzi",
+    "qty": 900,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a spicchi con la buccia",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Paprika dolce",
+    "note": "",
+    "qty": 2,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Paprika affumicata",
+    "note": "facoltativa ma consigliata",
+    "qty": 1,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi schiacciati",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 35,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "rametti",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Marina",
+    "text": "Mescola olio, paprika, aglio, sale e pepe. Massaggia le sovracosce e lascia insaporire almeno 15 minuti.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Prepara la teglia",
+    "text": "Condisci le patate con un filo del condimento rimasto e il rosmarino, distribuiscile in teglia in un solo strato.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cottura",
+    "text": "Forno a 200 °C: patate da sole 10 minuti, poi aggiungi il pollo con la pelle in su e cuoci 35-40 minuti finché pelle croccante e patate tenere.",
+    "timerMinutes": 40
+   },
+   {
+    "title": "Servi",
+    "text": "Riposa 5 minuti e servi direttamente dalla teglia, con i succhi speziati sopra.",
+    "timerMinutes": 5
+   }
+  ],
+  "notes": "Per patate extra croccanti non sovrapporle. La paprika affumicata si può sostituire con un pizzico di peperoncino.",
+  "tags": [
+   "carne",
+   "forno",
+   "teglia unica",
+   "proteico"
+  ],
+  "kcalPerServing": 680,
+  "proteinPerServing": 42,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Sovracosce di pollo",
+    "alternative": "Cosce intere o fusi"
+   },
+   {
+    "ingredient": "Patate",
+    "alternative": "Patate dolci a spicchi"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 365,
+  "slug": "pollo-in-umido-con-olive-e-capperi",
+  "title": "Pollo in umido con olive e capperi",
+  "category": "secondi",
+  "description": "Pollo in umido alla mediterranea, con pomodoro, olive taggiasche e capperi che danno sapidità e carattere. Da scarpetta obbligatoria.",
+  "baseServings": 4,
+  "totalMinutes": 55,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pollo a pezzi",
+    "note": "cosce e sovracosce",
+    "qty": 1000,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olive taggiasche",
+    "note": "denocciolate",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Capperi",
+    "note": "dissalati",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "a fettine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco",
+    "note": "",
+    "qty": 80,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Origano",
+    "note": "secco",
+    "qty": 1,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "poco, olive e capperi sono sapidi",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola il pollo",
+    "text": "Asciuga i pezzi, salali e rosolali in olio a fuoco vivo 4-5 minuti per lato finché dorati. Toglili e tienili da parte.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Soffritto",
+    "text": "Nella stessa pentola appassisci cipolla e aglio 5 minuti, sfuma col vino e lascia evaporare.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "In umido",
+    "text": "Unisci passata, origano e pollo. Copri e cuoci a fuoco dolce 30 minuti, girando a metà.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Olive e capperi",
+    "text": "Aggiungi olive e capperi, scopri e cuoci altri 8-10 minuti per restringere il sugo. Assaggia prima di salare.",
+    "timerMinutes": 10
+   }
+  ],
+  "notes": "Ottimo con pane tostato o polenta morbida. Il giorno dopo è ancora più buono: conservalo in frigo fino a 2 giorni.",
+  "tags": [
+   "carne",
+   "padella",
+   "mediterraneo",
+   "proteico"
+  ],
+  "kcalPerServing": 590,
+  "proteinPerServing": 46,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Olive taggiasche",
+    "alternative": "Olive nere o verdi denocciolate"
+   },
+   {
+    "ingredient": "Passata di pomodoro",
+    "alternative": "Pomodorini pelati schiacciati"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 366,
+  "slug": "fesa-di-tacchino-in-padella-con-funghi-e-panna-leggera",
+  "title": "Fesa di tacchino in padella con funghi e panna leggera",
+  "category": "secondi",
+  "description": "Fettine di tacchino morbide in salsa cremosa ai funghi, leggera ma appagante. Pronta in mezz'ora, perfetta anche dopo un turno.",
+  "baseServings": 4,
+  "totalMinutes": 30,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fesa di tacchino",
+    "note": "a fettine spesse circa 1 cm",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Funghi champignon",
+    "note": "a fettine",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Panna da cucina leggera",
+    "note": "",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare leggermente",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 80,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Funghi",
+    "text": "Rosola i funghi in metà olio a fuoco vivo finché perdono l'acqua e dorano, circa 8 minuti. Sala, aggiungi aglio e prezzemolo, metti da parte.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Tacchino",
+    "text": "Infarina leggermente le fettine, scuoti l'eccesso e rosolale nel resto dell'olio 2-3 minuti per lato.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Salsa",
+    "text": "Rimetti i funghi, versa brodo e panna, cuoci 4-5 minuti finché la salsa vela il cucchiaio.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Servi",
+    "text": "Pepe fresco e prezzemolo sopra. Accompagna con riso, patate o verdure al vapore.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Non cuocere troppo il tacchino: resta morbido se lo togli appena è opaco al centro. La panna leggera si può sostituire con yogurt greco fuori dal fuoco.",
+  "tags": [
+   "carne",
+   "padella",
+   "veloce",
+   "post-turno",
+   "proteico"
+  ],
+  "kcalPerServing": 480,
+  "proteinPerServing": 44,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Panna da cucina leggera",
+    "alternative": "Yogurt greco aggiunto a fuoco spento"
+   },
+   {
+    "ingredient": "Funghi champignon",
+    "alternative": "Funghi misti o porcini surgelati"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 367,
+  "slug": "polpettone-di-tacchino-e-ricotta",
+  "title": "Polpettone di tacchino e ricotta",
+  "category": "secondi",
+  "description": "Polpettone di tacchino e ricotta soffice e leggero, profumato alle erbe, da tagliare a fette spesse. Buono caldo e ottimo freddo per il meal prep.",
+  "baseServings": 6,
+  "totalMinutes": 70,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Macinato di tacchino",
+    "note": "",
+    "qty": 700,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ricotta vaccina",
+    "note": "ben scolata",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "più un po' per la superficie",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Scorza di limone",
+    "note": "grattugiata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per ungere",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Impasto",
+    "text": "Mescola tacchino, ricotta, uova, pangrattato, parmigiano, prezzemolo, scorza, sale e pepe senza lavorare troppo. Riposa in frigo 15 minuti.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Forma",
+    "text": "Con mani bagnate forma un polpettone compatto su carta forno, passalo in poco pangrattato e ungilo con l'olio.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cottura",
+    "text": "Forno a 180 °C per 40-45 minuti, finché dorato e sodo al centro (72 °C al cuore se hai il termometro).",
+    "timerMinutes": 45
+   },
+   {
+    "title": "Riposo",
+    "text": "Aspetta 10 minuti prima di affettare: le fette restano integre e succose.",
+    "timerMinutes": 10
+   }
+  ],
+  "notes": "In frigo dura 3 giorni; a fette si congela bene. Servilo con insalata, patate al forno o una salsa allo yogurt ed erbe.",
+  "tags": [
+   "carne",
+   "forno",
+   "meal prep",
+   "proteico",
+   "leggero"
+  ],
+  "kcalPerServing": 430,
+  "proteinPerServing": 38,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Macinato di tacchino",
+    "alternative": "Macinato di pollo"
+   },
+   {
+    "ingredient": "Ricotta vaccina",
+    "alternative": "Ricotta di pecora ben scolata"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 368,
+  "slug": "hamburger-di-tacchino-con-senape-e-insalata",
+  "title": "Hamburger di tacchino con senape e insalata",
+  "category": "secondi",
+  "description": "Hamburger di tacchino succosi con senape e insalata croccante, nel panino o al piatto. Leggeri, proteici e pronti in venti minuti.",
+  "baseServings": 4,
+  "totalMinutes": 25,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Macinato di tacchino",
+    "note": "",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Panini da hamburger",
+    "note": "",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Senape di Digione",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Insalata iceberg",
+    "note": "a striscioline",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodoro",
+    "note": "a fette",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla rossa",
+    "note": "a rondelle sottili",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per la padella",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Forma gli hamburger",
+    "text": "Mescola macinato, pangrattato, un cucchiaio di senape, sale e pepe. Forma 4 dischi spessi 2 cm con una leggera fossetta al centro.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cottura",
+    "text": "Padella ben calda con l'olio: 5-6 minuti per lato senza schiacciarli, finché cotti al centro.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Tosta i panini",
+    "text": "Taglia e tosta i panini nella stessa padella 1 minuto.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Componi",
+    "text": "Spalma la senape, poi insalata, hamburger, pomodoro e cipolla. Servi subito.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il tacchino deve essere cotto del tutto: niente cuore rosa. Al piatto, senza panino, con insalata doppia è un post-turno perfetto.",
+  "tags": [
+   "carne",
+   "padella",
+   "veloce",
+   "post-turno",
+   "proteico"
+  ],
+  "kcalPerServing": 560,
+  "proteinPerServing": 40,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Panini da hamburger",
+    "alternative": "Pane integrale tostato"
+   },
+   {
+    "ingredient": "Senape di Digione",
+    "alternative": "Senape dolce o maionese leggera"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 369,
+  "slug": "spezzatino-di-vitello-con-piselli",
+  "title": "Spezzatino di vitello con piselli",
+  "category": "secondi",
+  "description": "Spezzatino di vitello tenero con piselli dolci, in un sughetto chiaro e delicato. Un secondo casalingo che piace a tutti.",
+  "baseServings": 4,
+  "totalMinutes": 75,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Spezzatino di vitello",
+    "note": "a bocconcini",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Piselli surgelati",
+    "note": "",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata fine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carota",
+    "note": "a dadini",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare leggermente",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di carne",
+    "note": "caldo",
+    "qty": 300,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola",
+    "text": "Infarina leggermente il vitello, rosolalo in olio a fuoco vivo in due volte finché dorato. Metti da parte.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Soffritto",
+    "text": "Appassisci cipolla e carota 6-7 minuti, rimetti la carne e sfuma col vino.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Cottura lenta",
+    "text": "Aggiungi brodo caldo, copri e cuoci a fuoco dolce 40 minuti, mescolando ogni tanto.",
+    "timerMinutes": 40
+   },
+   {
+    "title": "Piselli",
+    "text": "Unisci i piselli e cuoci altri 12-15 minuti scoperto, finché carne tenera e sugo ristretto. Prezzemolo sopra.",
+    "timerMinutes": 15
+   }
+  ],
+  "notes": "Se il sugo è troppo liquido, schiaccia qualche pisello con la forchetta. Ottimo con purè o riso in bianco.",
+  "tags": [
+   "carne",
+   "padella",
+   "classico",
+   "proteico"
+  ],
+  "kcalPerServing": 540,
+  "proteinPerServing": 45,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Piselli surgelati",
+    "alternative": "Piselli freschi, aggiungendoli 5 minuti prima"
+   },
+   {
+    "ingredient": "Spezzatino di vitello",
+    "alternative": "Bocconcini di tacchino, riducendo i tempi"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 370,
+  "slug": "ossobuco-alla-milanese-con-gremolata",
+  "title": "Ossobuco alla milanese con gremolata",
+  "category": "secondi",
+  "description": "Ossobuco alla milanese cotto lentamente finché si scioglie, con gremolata fresca di limone e prezzemolo. Da servire col risotto allo zafferano o la polenta.",
+  "baseServings": 4,
+  "totalMinutes": 110,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Ossibuchi di vitello",
+    "note": "spessi circa 3 cm, in totale circa 1 kg",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carota",
+    "note": "a dadini",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "gambo a dadini",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco",
+    "note": "",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di carne",
+    "note": "caldo",
+    "qty": 500,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Per la gremolata",
+    "name": "Prezzemolo",
+    "note": "per la gremolata",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Per la gremolata",
+    "name": "Scorza di limone",
+    "note": "grattugiata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Per la gremolata",
+    "name": "Aglio",
+    "note": "spicchio tritato finissimo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara e rosola",
+    "text": "Incidi il bordo degli ossibuchi in 2-3 punti per non farli arricciare, infarinali e rosolali in olio e burro 3-4 minuti per lato.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Soffritto e sfumo",
+    "text": "Togli la carne, appassisci cipolla, carota e sedano 8 minuti. Rimetti gli ossibuchi e sfuma col vino.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Cottura lenta",
+    "text": "Aggiungi passata e brodo fino a coprire a metà. Coperchio socchiuso, fuoco dolcissimo 75-90 minuti, girando una volta, finché la carne cede alla forchetta.",
+    "timerMinutes": 85
+   },
+   {
+    "title": "Gremolata",
+    "text": "Mescola prezzemolo, scorza e aglio e cospargi sugli ossibuchi caldi solo al momento di servire.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il midollo nell'osso è la parte migliore: mangialo col cucchiaino sul risotto. Si può preparare il giorno prima e riscaldare piano.",
+  "tags": [
+   "carne",
+   "lombardia",
+   "classico",
+   "domenica"
+  ],
+  "kcalPerServing": 640,
+  "proteinPerServing": 46,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Ossibuchi di vitello",
+    "alternative": "Ossibuchi di manzo, con 30 minuti in più di cottura"
+   },
+   {
+    "ingredient": "Vino bianco",
+    "alternative": "Brodo con un cucchiaio di aceto bianco"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 371,
+  "slug": "brasato-di-manzo-con-polenta",
+  "title": "Brasato di manzo con polenta",
+  "category": "piatti_unici",
+  "description": "Brasato di manzo fondente nel suo sugo al vino, servito su polenta morbida che raccoglie ogni goccia. Il piatto delle giornate fredde.",
+  "baseServings": 4,
+  "totalMinutes": 180,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Cappello del prete di manzo",
+    "note": "in un pezzo solo",
+    "qty": 1000,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino rosso",
+    "note": "per marinata e cottura",
+    "qty": 500,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "a pezzi",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carota",
+    "note": "a pezzi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "gambo a pezzi",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Chiodi di garofano",
+    "note": "",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Per la polenta",
+    "name": "Farina di mais per polenta",
+    "note": "",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Per la polenta",
+    "name": "Acqua",
+    "note": "per la polenta",
+    "qty": 1000,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Marinata",
+    "text": "Metti carne, vino, verdure, alloro e chiodi in frigo almeno 4 ore, meglio una notte. Poi scola e asciuga bene la carne, tenendo il liquido.",
+    "timerMinutes": 240
+   },
+   {
+    "title": "Rosola",
+    "text": "Rosola la carne in olio su tutti i lati finché ben dorata, circa 10 minuti. Aggiungi le verdure della marinata e falle insaporire.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Brasatura",
+    "text": "Versa il vino della marinata, copri e cuoci a fuoco dolcissimo 2 ore e mezza, girando ogni tanto. Frulla le verdure nel sugo o lasciale a pezzi.",
+    "timerMinutes": 150
+   },
+   {
+    "title": "Polenta",
+    "text": "Porta a bollore l'acqua salata, versa la farina a pioggia mescolando e cuoci secondo confezione (istantanea circa 8 minuti). Servi a fette spesse con polenta e sugo abbondante.",
+    "timerMinutes": 10
+   }
+  ],
+  "notes": "La marinata lunga non è conteggiata nel tempo totale di cottura attiva: organizzati la sera prima. Avanzi perfetti per condire tagliatelle.",
+  "tags": [
+   "carne",
+   "piemonte",
+   "domenica",
+   "polenta"
+  ],
+  "kcalPerServing": 820,
+  "proteinPerServing": 52,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Cappello del prete di manzo",
+    "alternative": "Reale o guancia di manzo"
+   },
+   {
+    "ingredient": "Farina di mais per polenta",
+    "alternative": "Polenta istantanea"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 372,
+  "slug": "stracotto-di-manzo-al-vino-rosso",
+  "title": "Stracotto di manzo al vino rosso",
+  "category": "secondi",
+  "description": "Stracotto di manzo al vino rosso, cotto piano piano finché si sfalda con la forchetta. Sugo denso e profumato, ideale con purè o polenta.",
+  "baseServings": 6,
+  "totalMinutes": 170,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Reale di manzo",
+    "note": "in un pezzo o due",
+    "qty": 1200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino rosso",
+    "note": "corposo",
+    "qty": 400,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "a fettine",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carota",
+    "note": "a rondelle",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "gambo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "rametto",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 35,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di carne",
+    "note": "caldo, se serve",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola",
+    "text": "Asciuga la carne, salala e rosolala in olio a fuoco vivo su tutti i lati, circa 10 minuti.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Verdure e vino",
+    "text": "Aggiungi cipolla, carota e sedano, fai appassire 8 minuti, poi versa vino e passata con alloro e rosmarino.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Cottura lenta",
+    "text": "Coperchio socchiuso, fuoco dolcissimo per circa 2 ore e mezza, girando ogni 40 minuti e aggiungendo brodo se si asciuga.",
+    "timerMinutes": 150
+   },
+   {
+    "title": "Servi",
+    "text": "Fai riposare 10 minuti, taglia controfibra a fette spesse o sfilaccia grossolanamente e nappa col sugo ristretto.",
+    "timerMinutes": 10
+   }
+  ],
+  "notes": "Preparalo il giorno prima: riposato e riscaldato piano è ancora più buono. In frigo dura 3 giorni, si congela benissimo nel suo sugo.",
+  "tags": [
+   "carne",
+   "classico",
+   "domenica",
+   "meal prep"
+  ],
+  "kcalPerServing": 650,
+  "proteinPerServing": 50,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Reale di manzo",
+    "alternative": "Cappello del prete o muscolo"
+   },
+   {
+    "ingredient": "Vino rosso",
+    "alternative": "Birra scura per una variante maltata"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 373,
+  "slug": "bistecca-di-manzo-al-pepe-verde",
+  "title": "Bistecca di manzo al pepe verde",
+  "category": "secondi",
+  "description": "Bistecca di manzo scottata con salsa cremosa al pepe verde, da ristorante ma in quindici minuti. Cottura al sangue o media, come piace a te.",
+  "baseServings": 2,
+  "totalMinutes": 20,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Bistecche di manzo",
+    "note": "controfiletto, circa 200 g l'una",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe verde in salamoia",
+    "note": "scolato",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Panna fresca",
+    "note": "",
+    "qty": 120,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brandy",
+    "note": "o cognac",
+    "qty": 40,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per la padella",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara",
+    "text": "Tira fuori la carne 20 minuti prima, asciugala e salala solo da un lato prima di cuocere.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Scotta",
+    "text": "Padella rovente con olio e metà burro: 2-3 minuti per lato per cottura media, senza muoverla. Metti a riposare su piatto caldo.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Salsa",
+    "text": "Nella stessa padella schiaccia metà pepe verde, sfuma col brandy (attenzione alla fiamma), aggiungi panna e cuoci 2 minuti finché densa.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Servi",
+    "text": "Rimetti le bistecche 30 secondi nella salsa, servi con salsa sopra e il resto del pepe verde intero.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il riposo della carne è essenziale per non perdere i succhi. Ottima con patate al forno o verdure grigliate.",
+  "tags": [
+   "carne",
+   "padella",
+   "veloce",
+   "proteico"
+  ],
+  "kcalPerServing": 620,
+  "proteinPerServing": 46,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Brandy",
+    "alternative": "Vino bianco secco"
+   },
+   {
+    "ingredient": "Panna fresca",
+    "alternative": "Panna da cucina, con cottura più breve"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 374,
+  "slug": "filetto-di-manzo-in-crosta-di-erbe",
+  "title": "Filetto di manzo in crosta di erbe",
+  "category": "secondi",
+  "description": "Filetto di manzo tenerissimo con crosta profumata di erbe e pangrattato, rosato al centro. Il secondo delle occasioni speciali.",
+  "baseServings": 4,
+  "totalMinutes": 45,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Filetto di manzo",
+    "note": "in un pezzo solo, legato",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "fine",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "aghi tritati",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Timo",
+    "note": "foglioline",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Senape di Digione",
+    "note": "per far aderire la crosta",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "morbido",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per rosolare",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola",
+    "text": "Asciuga e sala il filetto, rosolalo in olio rovente su tutti i lati, circa 6-8 minuti. Lascialo intiepidire.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Crosta",
+    "text": "Mescola pangrattato, erbe, burro morbido, sale e pepe. Spennella il filetto con la senape e premi la crosta su tutta la superficie.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Forno",
+    "text": "Forno a 200 °C per 15-18 minuti per un centro rosato (52-54 °C al cuore).",
+    "timerMinutes": 17
+   },
+   {
+    "title": "Riposo",
+    "text": "Riposa 10 minuti coperto, poi affetta a medaglioni spessi e servi col fondo di cottura.",
+    "timerMinutes": 10
+   }
+  ],
+  "notes": "Usa un termometro se puoi: col filetto pochi gradi fanno la differenza. Contorno ideale: patate duchessa o verdure al burro.",
+  "tags": [
+   "carne",
+   "forno",
+   "occasioni speciali",
+   "proteico"
+  ],
+  "kcalPerServing": 580,
+  "proteinPerServing": 48,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Filetto di manzo",
+    "alternative": "Controfiletto in un pezzo, allungando la cottura"
+   },
+   {
+    "ingredient": "Senape di Digione",
+    "alternative": "Tuorlo sbattuto per far aderire la crosta"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 375,
+  "slug": "polpette-di-manzo-e-ricotta-al-sugo",
+  "title": "Polpette di manzo e ricotta al sugo",
+  "category": "secondi",
+  "description": "Polpette di manzo e ricotta morbidissime al sugo di pomodoro, infarinate leggermente prima di rosolarle per una salsa più cremosa. Scarpetta garantita.",
+  "baseServings": 4,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Macinato di manzo",
+    "note": "",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ricotta vaccina",
+    "note": "scolata",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Per il sugo",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Per il sugo",
+    "name": "Cipolla",
+    "note": "tritata fine",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Per il sugo",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare leggermente le polpette",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 35,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Basilico",
+    "note": "foglie",
+    "qty": 8,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Impasto",
+    "text": "Mescola manzo, ricotta, uovo, pangrattato, parmigiano, sale e pepe. Forma polpette grandi come una noce e riposale 10 minuti in frigo.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Infarina e rosola",
+    "text": "Infarina leggermente le polpette, scuoti l'eccesso e rosolale in olio caldo girandole finché dorate su tutti i lati, circa 8 minuti. La farina aiuterà a rendere la salsa più cremosa.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Sugo",
+    "text": "Togli le polpette, appassisci cipolla e aglio nel fondo, aggiungi la passata e cuoci 10 minuti.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Insieme",
+    "text": "Rimetti le polpette nel sugo e cuoci coperto a fuoco dolce 15 minuti. Basilico fresco e via in tavola.",
+    "timerMinutes": 15
+   }
+  ],
+  "notes": "Non pressare troppo l'impasto: le polpette restano soffici. Ottime anche per condire la pasta o in un panino il giorno dopo.",
+  "tags": [
+   "carne",
+   "padella",
+   "classico",
+   "proteico"
+  ],
+  "kcalPerServing": 640,
+  "proteinPerServing": 42,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Macinato di manzo",
+    "alternative": "Metà manzo e metà maiale"
+   },
+   {
+    "ingredient": "Ricotta vaccina",
+    "alternative": "Ricotta di pecora scolata"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 376,
+  "slug": "costine-di-maiale-in-umido-con-patate",
+  "title": "Costine di maiale in umido con patate",
+  "category": "secondi",
+  "description": "Costine di maiale in umido con patate, cotte lentamente finché la carne si stacca dall'osso. Piatto rustico e sostanzioso, tutto in una pentola.",
+  "baseServings": 4,
+  "totalMinutes": 90,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Costine di maiale",
+    "note": "a pezzi",
+    "qty": 1000,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a tocchi grandi",
+    "qty": 700,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "a fettine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino rosso",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "rametto",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola le costine",
+    "text": "Asciuga e sala le costine, rosolale in olio a fuoco vivo finché ben dorate, circa 10 minuti. Metti da parte.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Soffritto",
+    "text": "Appassisci cipolla e aglio nel fondo, rimetti le costine e sfuma col vino.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "In umido",
+    "text": "Aggiungi passata, rosmarino e un bicchiere d'acqua. Copri e cuoci a fuoco dolce 45 minuti.",
+    "timerMinutes": 45
+   },
+   {
+    "title": "Patate",
+    "text": "Unisci le patate, sala e cuoci altri 25-30 minuti finché tenere e sugo ristretto.",
+    "timerMinutes": 28
+   }
+  ],
+  "notes": "Se il sugo si asciuga troppo aggiungi acqua calda a cucchiaiate. Il giorno dopo, riscaldate piano, sono ancora meglio.",
+  "tags": [
+   "carne",
+   "padella",
+   "rustico",
+   "domenica"
+  ],
+  "kcalPerServing": 760,
+  "proteinPerServing": 44,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Costine di maiale",
+    "alternative": "Puntine o spuntature"
+   },
+   {
+    "ingredient": "Vino rosso",
+    "alternative": "Birra chiara"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 377,
+  "slug": "salsiccia-in-padella-con-fagioli-borlotti",
+  "title": "Salsiccia in padella con fagioli borlotti",
+  "category": "piatti_unici",
+  "description": "Salsiccia rosolata con fagioli borlotti in umido al pomodoro: piatto unico rustico, proteico e da scarpetta. Pronto in mezz'ora.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Salsiccia di maiale",
+    "note": "4 pezzi",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Fagioli borlotti in scatola",
+    "note": "scolati e sciacquati",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "a fettine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salvia",
+    "note": "foglie",
+    "qty": 6,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "poco, la salsiccia è sapida",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola la salsiccia",
+    "text": "Bucherella la salsiccia e rosolala in olio a fuoco medio 8-10 minuti girandola, finché dorata. Tagliala a tocchi o lasciala intera.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Soffritto",
+    "text": "Nella stessa padella appassisci cipolla, aglio e salvia 5 minuti.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Fagioli in umido",
+    "text": "Aggiungi passata e fagioli, rimetti la salsiccia e cuoci 12-15 minuti finché il sugo avvolge i fagioli.",
+    "timerMinutes": 14
+   },
+   {
+    "title": "Servi",
+    "text": "Pepe fresco e pane tostato per la scarpetta.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Con fagioli secchi ammollati e precotti è ancora meglio. Un pizzico di peperoncino ci sta benissimo.",
+  "tags": [
+   "carne",
+   "padella",
+   "rustico",
+   "proteico",
+   "veloce"
+  ],
+  "kcalPerServing": 720,
+  "proteinPerServing": 38,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Fagioli borlotti in scatola",
+    "alternative": "Cannellini in scatola"
+   },
+   {
+    "ingredient": "Salsiccia di maiale",
+    "alternative": "Luganega a tocchi"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 378,
+  "slug": "luganega-con-polenta-e-funghi",
+  "title": "Luganega con polenta e funghi",
+  "category": "piatti_unici",
+  "description": "Luganega trentina con polenta morbida e funghi trifolati: il piatto di montagna per eccellenza, sostanzioso e profumato.",
+  "baseServings": 4,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Luganega",
+    "note": "salsiccia fresca trentina, a tocchi o a spirale",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Funghi misti",
+    "note": "a fettine",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Per la polenta",
+    "name": "Farina di mais per polenta",
+    "note": "",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Per la polenta",
+    "name": "Acqua",
+    "note": "per la polenta",
+    "qty": 1000,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco",
+    "note": "",
+    "qty": 80,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Polenta",
+    "text": "Porta a bollore l'acqua salata, versa la farina a pioggia mescolando e cuoci secondo confezione, tenendola morbida.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Luganega",
+    "text": "Rosola la luganega in metà olio a fuoco medio 12-15 minuti girandola, sfuma col vino e lascia evaporare.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Funghi",
+    "text": "In un'altra padella salta i funghi con olio e aglio a fuoco vivo finché dorati, circa 8 minuti. Prezzemolo, sale e pepe.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Impiatta",
+    "text": "Polenta morbida sul piatto, luganega e funghi sopra con i loro succhi.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se trovi la luganega a spirale, cuocila intera con uno stecchino a tenerla ferma e tagliala dopo. Polenta istantanea benissimo nei giorni di fretta.",
+  "tags": [
+   "carne",
+   "trentino",
+   "polenta",
+   "rustico"
+  ],
+  "kcalPerServing": 780,
+  "proteinPerServing": 36,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Luganega",
+    "alternative": "Salsiccia fresca di maiale"
+   },
+   {
+    "ingredient": "Funghi misti",
+    "alternative": "Champignon o porcini surgelati"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 379,
+  "slug": "maiale-in-agrodolce-con-peperoni",
+  "title": "Maiale in agrodolce con peperoni",
+  "category": "secondi",
+  "description": "Maiale in agrodolce con peperoni croccanti, in stile casalingo: bocconcini dorati e salsa lucida dolce-acidula. Ottimo col riso bianco.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Lonza di maiale",
+    "note": "a bocconcini",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoni",
+    "note": "uno rosso e uno giallo, a falde",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "a spicchi",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa agrodolce",
+    "name": "Aceto di vino bianco",
+    "note": "",
+    "qty": 60,
+    "unit": "ml"
+   },
+   {
+    "group": "Per la salsa agrodolce",
+    "name": "Zucchero",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa agrodolce",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa agrodolce",
+    "name": "Salsa di soia",
+    "note": "",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 35,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Salsa",
+    "text": "Mescola aceto, zucchero, passata, soia e 60 ml d'acqua finché lo zucchero si scioglie.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Maiale dorato",
+    "text": "Infarina i bocconcini, scuoti l'eccesso e rosolali in olio a fuoco vivo finché dorati, circa 8 minuti. Metti da parte.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Verdure",
+    "text": "Salta peperoni e cipolla nella stessa padella 6-7 minuti: devono restare croccanti.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Glassa",
+    "text": "Rimetti il maiale, versa la salsa e cuoci 4-5 minuti finché lucida e densa. Servi col riso bianco.",
+    "timerMinutes": 5
+   }
+  ],
+  "notes": "Assaggia la salsa: più dolce o più acidula secondo i gusti, aggiustando zucchero e aceto. Ananas a tocchetti è la variante classica.",
+  "tags": [
+   "carne",
+   "padella",
+   "etnica",
+   "agrodolce"
+  ],
+  "kcalPerServing": 580,
+  "proteinPerServing": 42,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Lonza di maiale",
+    "alternative": "Bocconcini di tacchino"
+   },
+   {
+    "ingredient": "Peperoni",
+    "alternative": "Zucchine a rondelle spesse"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 380,
+  "slug": "scaloppine-di-maiale-al-limone",
+  "title": "Scaloppine di maiale al limone",
+  "category": "secondi",
+  "description": "Scaloppine di maiale al limone, sottili e morbide, con salsa fresca e profumata. Venti minuti e sono in tavola.",
+  "baseServings": 4,
+  "totalMinutes": 20,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fettine di lonza di maiale",
+    "note": "sottili",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo e scorza",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare leggermente",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo, se serve",
+    "qty": 80,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Infarina",
+    "text": "Batti leggermente le fettine se spesse, infarinale e scuoti l'eccesso.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cottura veloce",
+    "text": "Padella calda con olio e metà burro: 1-2 minuti per lato finché dorate. Togli e tieni in caldo.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Salsa al limone",
+    "text": "Nella padella sciogli il resto del burro, aggiungi succo di limone e poco brodo, fai ridurre 2 minuti raschiando il fondo.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Servi",
+    "text": "Rimetti le scaloppine 30 secondi nella salsa, scorza grattugiata e prezzemolo sopra.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "La farina leggera rende la salsa cremosa senza panna. Perfette con patate al vapore o insalata verde.",
+  "tags": [
+   "carne",
+   "padella",
+   "veloce",
+   "post-turno",
+   "proteico"
+  ],
+  "kcalPerServing": 470,
+  "proteinPerServing": 40,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Fettine di lonza di maiale",
+    "alternative": "Fettine di vitello o tacchino"
+   },
+   {
+    "ingredient": "Limone",
+    "alternative": "Arancia per una variante più dolce"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 381,
+  "slug": "involtini-di-vitello-con-prosciutto-e-salvia",
+  "title": "Involtini di vitello con prosciutto e salvia",
+  "category": "secondi",
+  "description": "Involtini di vitello con prosciutto e salvia, saltati in padella col vino bianco: piccoli, saporiti e veloci, in stile saltimbocca.",
+  "baseServings": 4,
+  "totalMinutes": 25,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fettine di vitello",
+    "note": "sottili, 8 pezzi",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prosciutto crudo",
+    "note": "fette sottili",
+    "qty": 8,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salvia",
+    "note": "foglie",
+    "qty": 16,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare leggermente",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "poco, c'è il prosciutto",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Componi",
+    "text": "Su ogni fettina metti prosciutto e due foglie di salvia, arrotola e chiudi con uno stuzzicadenti.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Infarina e rosola",
+    "text": "Infarina leggermente gli involtini e rosolali in olio e burro girandoli, circa 6-8 minuti finché dorati.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Sfuma",
+    "text": "Versa il vino, lascia evaporare e cuoci coperto 4-5 minuti finché teneri e con un sughetto lucido.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Servi",
+    "text": "Togli gli stuzzicadenti, pepe fresco e sugo sopra. Contorno leggero: piselli o insalata.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se le fettine sono spesse battile tra due fogli di carta forno. Anche aperti, stile saltimbocca alla romana, funzionano benissimo.",
+  "tags": [
+   "carne",
+   "padella",
+   "veloce",
+   "proteico"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 44,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Fettine di vitello",
+    "alternative": "Fettine di tacchino"
+   },
+   {
+    "ingredient": "Prosciutto crudo",
+    "alternative": "Speck a fette sottili"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 382,
+  "slug": "agnello-al-forno-con-patate-e-rosmarino",
+  "title": "Agnello al forno con patate e rosmarino",
+  "category": "secondi",
+  "description": "Agnello al forno con patate e rosmarino, dorato fuori e tenero dentro, con l'aglio che profuma tutta la casa. Il classico delle feste.",
+  "baseServings": 6,
+  "totalMinutes": 95,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Coscia di agnello",
+    "note": "o spalla, a pezzi grandi",
+    "qty": 1400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a tocchi",
+    "qty": 900,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "rametti",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco",
+    "note": "",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Marina breve",
+    "text": "Massaggia l'agnello con olio, aglio schiacciato, rosmarino tritato, sale, pepe e limone. Riposa 30 minuti se hai tempo.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Teglia",
+    "text": "Metti agnello e patate condite in teglia ampia, versa il vino sul fondo.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cottura",
+    "text": "Forno a 190 °C per 60-70 minuti, girando patate e carne a metà e bagnando col fondo, finché tutto dorato e tenero.",
+    "timerMinutes": 65
+   },
+   {
+    "title": "Riposo",
+    "text": "Riposa 10 minuti coperto, poi servi con le patate e il fondo sgrassato.",
+    "timerMinutes": 10
+   }
+  ],
+  "notes": "Per un sapore più delicato lascia l'agnello 1 ora in latte prima di condirlo. Avanzi ottimi ripassati in padella il giorno dopo.",
+  "tags": [
+   "carne",
+   "forno",
+   "domenica",
+   "proteico"
+  ],
+  "kcalPerServing": 720,
+  "proteinPerServing": 46,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Coscia di agnello",
+    "alternative": "Spalla di agnello a pezzi"
+   },
+   {
+    "ingredient": "Patate",
+    "alternative": "Patate e carote miste"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 383,
+  "slug": "costolette-d-agnello-alla-griglia-con-menta",
+  "title": "Costolette d'agnello alla griglia con menta",
+  "category": "secondi",
+  "description": "Costolette tenere e ben rosolate, con una marinata fresca di menta, aglio e limone che smorza il gusto deciso dell'agnello.",
+  "baseServings": 4,
+  "totalMinutes": 45,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Costolette d'agnello",
+    "note": "8 pezzi, a temperatura ambiente",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Menta fresca",
+    "note": "foglie",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo e scorza",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "per la marinata",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "macinato fresco",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Marina la carne",
+    "text": "Trita finemente menta e aglio, mescolali con olio, succo e scorza di limone, sale e pepe. Massaggia le costolette e lasciale marinare 30 minuti fuori dal frigo.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Scalda la griglia",
+    "text": "Porta una griglia in ghisa o una bistecchiera a calore alto finché fuma leggermente.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Griglia",
+    "text": "Scola le costolette dalla marinata e cuocile 3-4 minuti per lato, senza spostarle, per ottenere una crosticina dorata.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Riposo e servizio",
+    "text": "Fai riposare la carne 5 minuti coperta con alluminio, poi servila con qualche foglia di menta fresca.",
+    "timerMinutes": 5
+   }
+  ],
+  "notes": "Ottime con patate al forno o verdure grigliate. Non cuocerle troppo: dentro devono restare rosa e succose.",
+  "tags": [
+   "griglia",
+   "padella",
+   "proteico",
+   "veloce"
+  ],
+  "kcalPerServing": 560,
+  "proteinPerServing": 38,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Costolette d'agnello",
+    "alternative": "Costolette di maiale, allungando la cottura di 2 minuti per lato"
+   },
+   {
+    "ingredient": "Menta fresca",
+    "alternative": "Prezzemolo o rosmarino tritato"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 384,
+  "slug": "coniglio-alla-ligure-con-olive-taggiasche",
+  "title": "Coniglio alla ligure con olive taggiasche",
+  "category": "secondi",
+  "description": "Coniglio tenero in umido con olive taggiasche, pinoli e vino bianco: un classico ligure profumato, perfetto con la polenta.",
+  "baseServings": 4,
+  "totalMinutes": 75,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Coniglio",
+    "note": "a pezzi",
+    "qty": 1200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olive taggiasche",
+    "note": "denocciolate",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pinoli",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "rametto",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola il coniglio",
+    "text": "Scalda l'olio in una casseruola capiente e rosola i pezzi di coniglio salati 5-6 minuti, girandoli finché sono dorati.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Soffritto",
+    "text": "Aggiungi cipolla, aglio, alloro e rosmarino e lascia insaporire 3 minuti a fuoco medio.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Sfuma",
+    "text": "Versa il vino bianco e lascia evaporare l'alcol per 3 minuti, raschiando il fondo.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Cottura in umido",
+    "text": "Aggiungi brodo, olive e pinoli. Copri e cuoci a fuoco basso 45-50 minuti, girando ogni tanto, finché la carne è tenera e il sugo ristretto.",
+    "timerMinutes": 50
+   },
+   {
+    "title": "Servi",
+    "text": "Regola di sale e pepe e servi ben caldo, ideale con polenta morbida o patate.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il giorno dopo è ancora più buono: conservalo in frigo fino a 2 giorni e riscaldalo dolcemente.",
+  "tags": [
+   "liguria",
+   "umido",
+   "proteico"
+  ],
+  "kcalPerServing": 580,
+  "proteinPerServing": 42,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Coniglio",
+    "alternative": "Pollo a pezzi, riducendo la cottura a 35 minuti"
+   },
+   {
+    "ingredient": "Olive taggiasche",
+    "alternative": "Olive nere denocciolate"
+   },
+   {
+    "ingredient": "Pinoli",
+    "alternative": "Noci tritate grossolanamente"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 385,
+  "slug": "anatra-in-padella-con-arancia-e-miele",
+  "title": "Anatra in padella con arancia e miele",
+  "category": "secondi",
+  "description": "Petto d'anatra con pelle croccante e glassa lucida all'arancia e miele: elegante ma sorprendentemente semplice in padella.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Petto d'anatra",
+    "note": "2 petti con la pelle",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Arancia",
+    "note": "succo e scorza di una",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Miele",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aceto di vino bianco",
+    "note": "",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di pollo",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "freddo",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Timo",
+    "note": "rametti",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Incidi la pelle",
+    "text": "Incidi la pelle dei petti a rombi senza tagliare la carne, sala e pepa. Lasciali 10 minuti a temperatura ambiente.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Cuoci dal lato pelle",
+    "text": "Metti i petti in padella fredda dal lato della pelle, accendi a fuoco medio e cuoci 8-10 minuti finché il grasso si scioglie e la pelle è croccante. Elimina quasi tutto il grasso.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Gira e riposa",
+    "text": "Gira i petti e cuoci 3-4 minuti dall'altro lato per una cottura rosa. Toglili e falli riposare coperti 8 minuti.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Glassa all'arancia",
+    "text": "Nella stessa padella versa aceto, succo d'arancia, miele, brodo e timo. Riduci 5 minuti finché la salsa è sciropposa, poi monta con il burro freddo.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Affetta e servi",
+    "text": "Affetta i petti a fette spesse, nappali con la glassa e completa con scorza d'arancia.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Non buttare il grasso d'anatra colato: filtrato in frigo è ottimo per rosolare le patate.",
+  "tags": [
+   "padella",
+   "proteico"
+  ],
+  "kcalPerServing": 620,
+  "proteinPerServing": 36,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Petto d'anatra",
+    "alternative": "Petto di pollo con pelle, cuocendolo bene fino in fondo"
+   },
+   {
+    "ingredient": "Miele",
+    "alternative": "Zucchero di canna, stessa quantità"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 386,
+  "slug": "spiedini-misti-di-carne-e-verdure",
+  "title": "Spiedini misti di carne e verdure",
+  "category": "secondi",
+  "description": "Spiedini colorati di manzo, maiale e verdure marinati alle erbe: succosi, facili da girare e perfetti anche in bistecchiera.",
+  "baseServings": 4,
+  "totalMinutes": 55,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Manzo per spiedini",
+    "note": "a cubetti di 3 cm",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lonza di maiale",
+    "note": "a cubetti di 3 cm",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsiccia",
+    "note": "a rondelle spesse",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoni",
+    "note": "uno rosso e uno giallo, a quadretti",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "a rondelle spesse",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla rossa",
+    "note": "a spicchi",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "rametti tritati",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Marina",
+    "text": "Mescola olio, succo di limone, rosmarino, sale e pepe. Condisci carne e verdure e lascia marinare 30 minuti.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Componi gli spiedini",
+    "text": "Alterna su spiedini di metallo o legno ammollato carne, salsiccia e verdure, senza stringere troppo i pezzi.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci",
+    "text": "Griglia su bistecchiera o barbecue ben caldi 10-12 minuti, girando ogni 3 minuti finché la carne è rosolata e cotta.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Riposo",
+    "text": "Lascia riposare 3 minuti e servi con un filo della marinata rimasta, prima scaldata in padella.",
+    "timerMinutes": 3
+   }
+  ],
+  "notes": "Taglia tutti i pezzi della stessa dimensione: cuoceranno in modo uniforme senza seccarsi.",
+  "tags": [
+   "griglia",
+   "proteico"
+  ],
+  "kcalPerServing": 590,
+  "proteinPerServing": 40,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Manzo per spiedini",
+    "alternative": "Pollo a cubetti, verificando la cottura completa"
+   },
+   {
+    "ingredient": "Peperoni",
+    "alternative": "Funghi champignon interi"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 387,
+  "slug": "carne-alla-griglia-con-salsa-verde",
+  "title": "Carne alla griglia con salsa verde",
+  "category": "secondi",
+  "description": "Tagliata di manzo alla griglia servita con salsa verde piemontese al prezzemolo, capperi e acciughe: semplice e di carattere.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Manzo per tagliata",
+    "note": "controfiletto o scamone, spesso 3 cm",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa verde",
+    "name": "Prezzemolo",
+    "note": "foglie",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa verde",
+    "name": "Capperi",
+    "note": "sciacquati",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa verde",
+    "name": "Acciughe",
+    "note": "filetti sott'olio",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Per la salsa verde",
+    "name": "Aglio",
+    "note": "spicchio piccolo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aceto di vino rosso",
+    "note": "Per la salsa verde",
+    "qty": 20,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "50 g per la salsa, 20 g per la carne",
+    "qty": 70,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara la salsa verde",
+    "text": "Trita a coltello prezzemolo, capperi, acciughe e aglio. Mescola con aceto e 50 g di olio fino a ottenere una salsa rustica.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Tempera la carne",
+    "text": "Togli il manzo dal frigo 20 minuti prima, asciugalo bene e ungilo con l'olio rimasto.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Griglia",
+    "text": "Cuoci su griglia rovente 4-5 minuti per lato per una cottura al sangue-media, salando a fine cottura.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Riposo e taglio",
+    "text": "Fai riposare 8 minuti, poi affetta controfibra e servi con la salsa verde a cucchiaiate.",
+    "timerMinutes": 8
+   }
+  ],
+  "notes": "La salsa verde si conserva 3 giorni in frigo coperta da un filo d'olio ed è ottima anche su uova sode e patate lesse.",
+  "tags": [
+   "piemonte",
+   "griglia",
+   "proteico"
+  ],
+  "kcalPerServing": 580,
+  "proteinPerServing": 44,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Manzo per tagliata",
+    "alternative": "Maiale alla griglia, cuocendolo bene"
+   },
+   {
+    "ingredient": "Acciughe",
+    "alternative": "Un cucchiaino di senape per una salsa più delicata"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 388,
+  "slug": "branzino-in-padella-con-limone-e-capperi",
+  "title": "Branzino in padella con limone e capperi",
+  "category": "secondi",
+  "description": "Filetti di branzino con pelle croccante, burro al limone e capperi: pochi minuti in padella per un secondo delicato e profumato.",
+  "baseServings": 4,
+  "totalMinutes": 25,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Branzino",
+    "note": "filetti con pelle",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo e scorza",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Capperi",
+    "note": "sciacquati",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Asciuga i filetti",
+    "text": "Tampona bene la pelle dei filetti con carta da cucina e sala: è il segreto per farla croccante.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci dal lato pelle",
+    "text": "Scalda olio e aglio in padella antiaderente, adagia i filetti dal lato della pelle e cuoci 5-6 minuti premendo delicatamente i primi secondi.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Gira brevemente",
+    "text": "Gira i filetti e cuoci ancora 1-2 minuti, poi toglili e tienili in caldo.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Salsa al limone",
+    "text": "Nella padella sciogli il burro con capperi, succo e scorza di limone per 1 minuto. Versa sui filetti e completa con prezzemolo.",
+    "timerMinutes": 1
+   }
+  ],
+  "notes": "Servilo subito, la pelle perde croccantezza in pochi minuti. Contorno ideale: spinaci saltati o patate lesse.",
+  "tags": [
+   "pesce",
+   "padella",
+   "veloce",
+   "proteico"
+  ],
+  "kcalPerServing": 430,
+  "proteinPerServing": 36,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Branzino",
+    "alternative": "Orata o trota in filetti"
+   },
+   {
+    "ingredient": "Capperi",
+    "alternative": "Olive verdi a rondelle"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 389,
+  "slug": "orata-al-forno-con-patate-olive-e-pomodorini",
+  "title": "Orata al forno con patate, olive e pomodorini",
+  "category": "piatti_unici",
+  "description": "Orata intera al forno su un letto di patate, pomodorini e olive: un piatto unico mediterraneo che si cucina da solo.",
+  "baseServings": 4,
+  "totalMinutes": 55,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Orata",
+    "note": "2 orate intere pulite",
+    "qty": 1200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a fette di 5 mm",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodorini",
+    "note": "a metà",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olive nere",
+    "note": "denocciolate",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "a fette",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara la teglia",
+    "text": "Scalda il forno a 200 °C. Disponi le patate in teglia con olio, sale, pepe e aglio e cuocile 15 minuti.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Aggiungi il pesce",
+    "text": "Adagia le orate sulle patate, inserisci fette di limone nella pancia, unisci pomodorini e olive e irrora con vino e olio rimasto.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci in forno",
+    "text": "Inforna a 200 °C per 25-30 minuti, finché la carne si stacca facilmente dalla lisca e le patate sono tenere.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Servi",
+    "text": "Completa con prezzemolo e il sugo di cottura, servendo direttamente dalla teglia.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se le patate sono tagliate più spesse, precuocile 10 minuti in più prima di aggiungere il pesce.",
+  "tags": [
+   "pesce",
+   "forno",
+   "piatto unico"
+  ],
+  "kcalPerServing": 620,
+  "proteinPerServing": 40,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Orata",
+    "alternative": "Branzino intero di pari peso"
+   },
+   {
+    "ingredient": "Patate",
+    "alternative": "Finocchi a spicchi per una versione più leggera"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 390,
+  "slug": "merluzzo-in-umido-con-ceci-e-rosmarino",
+  "title": "Merluzzo in umido con ceci e rosmarino",
+  "category": "piatti_unici",
+  "description": "Tranci di merluzzo cotti dolcemente in un sugo di ceci, pomodoro e rosmarino: sostanzioso, proteico e tutto in una pentola.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Merluzzo",
+    "note": "tranci o filetti spessi",
+    "qty": 700,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ceci cotti",
+    "note": "scolati e sciacquati",
+    "qty": 480,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodori pelati",
+    "note": "schiacciati",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "rametti",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "facoltativo",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffritto",
+    "text": "Rosola cipolla e aglio nell'olio 4 minuti a fuoco medio, aggiungi rosmarino e peperoncino.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Sugo di ceci",
+    "text": "Unisci pelati, ceci e brodo e cuoci 15 minuti finché il sugo si addensa leggermente.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Cuoci il merluzzo",
+    "text": "Adagia i tranci nel sugo, sala, copri e cuoci a fuoco basso 10-12 minuti senza mescolare, finché il pesce è opaco e si sfalda.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Servi",
+    "text": "Togli il rosmarino, aggiusta di sale e pepe e servi con pane tostato per raccogliere il sugo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se usi merluzzo surgelato, scongelalo in frigo e asciugalo bene prima di metterlo nel sugo.",
+  "tags": [
+   "pesce",
+   "umido",
+   "proteico",
+   "piatto unico"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 42,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Merluzzo",
+    "alternative": "Nasello o platessa spessa, riducendo i tempi di 2 minuti"
+   },
+   {
+    "ingredient": "Ceci cotti",
+    "alternative": "Fagioli cannellini cotti"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 391,
+  "slug": "nasello-in-padella-con-piselli",
+  "title": "Nasello in padella con piselli",
+  "category": "secondi",
+  "description": "Filetti di nasello teneri cotti in padella con piselli dolci e cipollotto: un secondo leggero, pronto in venti minuti.",
+  "baseServings": 4,
+  "totalMinutes": 25,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Nasello",
+    "note": "filetti",
+    "qty": 700,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Piselli",
+    "note": "surgelati o freschi",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipollotto",
+    "note": "a rondelle",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 80,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Base di piselli",
+    "text": "Rosola il cipollotto nell'olio 3 minuti, aggiungi i piselli e cuoci 5 minuti con il brodo.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Sfuma",
+    "text": "Versa il vino e lascia evaporare 2 minuti a fuoco vivace.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Cuoci il nasello",
+    "text": "Adagia i filetti sui piselli, sala, copri e cuoci a fuoco basso 8-10 minuti finché il pesce è cotto e tenero.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Servi",
+    "text": "Completa con prezzemolo e pepe e servi subito con il fondo di cottura.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Perfetto anche post-turno: leggero ma con buone proteine. Aggiungi scorza di limone per più freschezza.",
+  "tags": [
+   "pesce",
+   "padella",
+   "veloce",
+   "post-turno",
+   "proteico"
+  ],
+  "kcalPerServing": 400,
+  "proteinPerServing": 38,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Nasello",
+    "alternative": "Merluzzo o platessa in filetti"
+   },
+   {
+    "ingredient": "Piselli",
+    "alternative": "Fave sgusciate o zucchine a cubetti"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 392,
+  "slug": "platessa-in-crosta-di-pangrattato-e-limone",
+  "title": "Platessa in crosta di pangrattato e limone",
+  "category": "secondi",
+  "description": "Filetti di platessa con crosta dorata e profumata al limone, cotti in padella senza friggere in tanto olio.",
+  "baseServings": 4,
+  "totalMinutes": 30,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Platessa",
+    "note": "filetti",
+    "qty": 700,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "scorza grattugiata e spicchi per servire",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "sbattute",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "per la padella",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara la panatura",
+    "text": "Mescola pangrattato, parmigiano, scorza di limone, prezzemolo, sale e pepe.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Impana i filetti",
+    "text": "Infarina leggermente i filetti, passali nell'uovo sbattuto e poi nella panatura, premendo bene.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci in padella",
+    "text": "Scalda l'olio in una padella larga e cuoci i filetti 3-4 minuti per lato finché la crosta è dorata e croccante.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Servi",
+    "text": "Scola su carta da cucina e servi subito con spicchi di limone.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Per una crosta più leggera puoi cuocerli in forno a 200 °C per 12-15 minuti su teglia unta.",
+  "tags": [
+   "pesce",
+   "padella",
+   "proteico"
+  ],
+  "kcalPerServing": 480,
+  "proteinPerServing": 38,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Platessa",
+    "alternative": "Sogliola o nasello in filetti sottili"
+   },
+   {
+    "ingredient": "Pangrattato",
+    "alternative": "Panko per una crosta più croccante"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 393,
+  "slug": "sogliola-alla-mugnaia",
+  "title": "Sogliola alla mugnaia",
+  "category": "secondi",
+  "description": "La classica sogliola alla mugnaia: infarinata, dorata nel burro e irrorata con limone e prezzemolo. Elegante e velocissima.",
+  "baseServings": 4,
+  "totalMinutes": 25,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Sogliola",
+    "note": "4 filetti grandi o pesci interi puliti",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Infarina",
+    "text": "Asciuga bene la sogliola, sala, pepa e infarinala leggermente scuotendo l'eccesso.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Dora nel burro",
+    "text": "Scalda olio e metà burro in padella e cuoci la sogliola 3-4 minuti per lato finché è dorata. Toglila e tienila in caldo.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Salsa mugnaia",
+    "text": "Nella padella sciogli il burro rimasto finché diventa nocciola chiaro, aggiungi succo di limone e prezzemolo.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Servi",
+    "text": "Versa la salsa bollente sulla sogliola e servi immediatamente.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il burro non deve scurire troppo: appena profuma di nocciola è pronto per il limone.",
+  "tags": [
+   "pesce",
+   "padella",
+   "veloce",
+   "proteico"
+  ],
+  "kcalPerServing": 460,
+  "proteinPerServing": 36,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Sogliola",
+    "alternative": "Platessa o filetti di branzino"
+   },
+   {
+    "ingredient": "Burro",
+    "alternative": "Olio extravergine per una versione più leggera"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 394,
+  "slug": "tonno-in-padella-con-cipolle-caramellate",
+  "title": "Tonno in padella con cipolle caramellate",
+  "category": "secondi",
+  "description": "Tranci di tonno scottati fuori e rosa dentro, con cipolle rosse caramellate all'aceto balsamico: dolce, acido e saporito.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Tonno fresco",
+    "note": "4 tranci spessi 3 cm",
+    "qty": 700,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla rossa",
+    "note": "a fette sottili",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aceto balsamico",
+    "note": "",
+    "qty": 40,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero di canna",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "30 g per le cipolle, 10 g per il tonno",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Timo",
+    "note": "rametti",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Caramella le cipolle",
+    "text": "Cuoci le cipolle con 30 g di olio, sale e timo a fuoco basso 15 minuti finché sono morbide. Aggiungi zucchero e aceto e cuoci altri 5 minuti finché sono lucide.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Tempera il tonno",
+    "text": "Asciuga i tranci, ungili con l'olio rimasto, sala e pepa.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Scotta il tonno",
+    "text": "In padella rovente cuoci i tranci 1-2 minuti per lato: fuori rosolati, dentro rosa e succosi.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Servi",
+    "text": "Affetta il tonno a fette spesse e servilo sopra le cipolle caramellate calde.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se preferisci il tonno più cotto, aggiungi 1 minuto per lato ma non oltre: diventa stopposo in fretta.",
+  "tags": [
+   "pesce",
+   "padella",
+   "proteico"
+  ],
+  "kcalPerServing": 500,
+  "proteinPerServing": 42,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Tonno fresco",
+    "alternative": "Pesce spada in tranci, cuocendolo 3 minuti per lato"
+   },
+   {
+    "ingredient": "Aceto balsamico",
+    "alternative": "Aceto di vino rosso con un cucchiaino di miele"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 395,
+  "slug": "pesce-spada-alla-griglia-con-salmoriglio",
+  "title": "Pesce spada alla griglia con salmoriglio",
+  "category": "secondi",
+  "description": "Tranci di pesce spada alla griglia con salmoriglio siciliano di olio, limone e origano, da versare a caldo sul pesce.",
+  "baseServings": 4,
+  "totalMinutes": 30,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pesce spada",
+    "note": "4 tranci",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Per il salmoriglio",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "60 g per il salmoriglio, 20 g per la griglia",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Origano secco",
+    "note": "Per il salmoriglio",
+    "qty": 2,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Per il salmoriglio",
+    "name": "Aglio",
+    "note": "spicchio schiacciato",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Per il salmoriglio",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara il salmoriglio",
+    "text": "Emulsiona con una frusta succo di limone, sale, origano, aglio e prezzemolo, aggiungendo 60 g di olio a filo.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Griglia il pesce",
+    "text": "Ungi i tranci con l'olio rimasto e cuocili su griglia o bistecchiera rovente 4-5 minuti per lato.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Condisci a caldo",
+    "text": "Appena tolto dalla griglia, irrorali abbondantemente con il salmoriglio e lasciali riposare 3 minuti.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Servi",
+    "text": "Servi con il salmoriglio rimasto a parte e verdure grigliate.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il salmoriglio va versato sul pesce caldo: il calore sprigiona il profumo dell'origano.",
+  "tags": [
+   "pesce",
+   "griglia",
+   "sicilia",
+   "proteico"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 40,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Pesce spada",
+    "alternative": "Tonno fresco in tranci, con cottura più breve"
+   },
+   {
+    "ingredient": "Origano secco",
+    "alternative": "Maggiorana fresca tritata"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 396,
+  "slug": "salmone-in-padella-con-crema-di-piselli-e-menta",
+  "title": "Salmone in padella con crema di piselli e menta",
+  "category": "secondi",
+  "description": "Filetti di salmone con pelle croccante su una crema vellutata di piselli e menta: fresco, colorato e ricco di proteine.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Salmone",
+    "note": "filetti con pelle",
+    "qty": 700,
+    "unit": "g"
+   },
+   {
+    "group": "Per la crema",
+    "name": "Piselli",
+    "note": "surgelati o freschi",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Per la crema",
+    "name": "Cipollotto",
+    "note": "a rondelle",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Per la crema",
+    "name": "Menta fresca",
+    "note": "foglie",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "Per la crema",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "scorza e qualche goccia di succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "20 g per la crema, 20 g per il salmone",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Crema di piselli",
+    "text": "Rosola il cipollotto in 20 g di olio 3 minuti, aggiungi piselli e brodo e cuoci 8 minuti. Frulla con menta, sale e pepe fino a una crema liscia.",
+    "timerMinutes": 11
+   },
+   {
+    "title": "Cuoci il salmone",
+    "text": "Asciuga la pelle dei filetti, sala e cuocili in padella calda con l'olio rimasto dal lato della pelle 6-7 minuti, poi 1 minuto dall'altro lato.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Impiatta",
+    "text": "Distribuisci la crema calda nei piatti, adagia il salmone con la pelle in alto e completa con scorza di limone e menta.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "La pelle va asciugata benissimo e la padella deve essere già calda: così resta croccante e non si attacca.",
+  "tags": [
+   "pesce",
+   "padella",
+   "proteico"
+  ],
+  "kcalPerServing": 580,
+  "proteinPerServing": 40,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Salmone",
+    "alternative": "Trota salmonata in filetti"
+   },
+   {
+    "ingredient": "Piselli",
+    "alternative": "Fave sgusciate o zucchine"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 397,
+  "slug": "trota-al-cartoccio-con-verdure",
+  "title": "Trota al cartoccio con verdure",
+  "category": "secondi",
+  "description": "Trota intera al cartoccio con verdure julienne ed erbe: cottura delicata al vapore, pesce umido e niente odori in cucina.",
+  "baseServings": 4,
+  "totalMinutes": 45,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Trota",
+    "note": "2 trote intere pulite o 4 piccole",
+    "qty": 1200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "a julienne",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a julienne",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Porro",
+    "note": "a rondelle sottili",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "a fette",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 80,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Timo",
+    "note": "rametti",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara i cartocci",
+    "text": "Scalda il forno a 190 °C. Su due fogli di carta forno distribuisci le verdure condite con metà olio, sale e pepe.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Adagia le trote",
+    "text": "Metti le trote sulle verdure, inserisci limone e timo nella pancia, irrora con vino e olio rimasto.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Chiudi e cuoci",
+    "text": "Chiudi bene i cartocci sigillando i bordi e cuoci in forno 25-30 minuti.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Servi",
+    "text": "Apri i cartocci a tavola con attenzione al vapore e servi pesce e verdure con il loro sughetto.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il cartoccio deve essere ben sigillato: il vapore interno cuoce il pesce in modo uniforme.",
+  "tags": [
+   "pesce",
+   "forno",
+   "proteico"
+  ],
+  "kcalPerServing": 470,
+  "proteinPerServing": 38,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Trota",
+    "alternative": "Orata o branzino interi di pari peso"
+   },
+   {
+    "ingredient": "Porro",
+    "alternative": "Cipollotto a rondelle"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 398,
+  "slug": "sgombro-in-padella-con-finocchi-e-arancia",
+  "title": "Sgombro in padella con finocchi e arancia",
+  "category": "secondi",
+  "description": "Filetti di sgombro dalla pelle croccante con finocchi stufati e arancia: pesce azzurro economico, saporito e ricco di omega-3.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Sgombro",
+    "note": "filetti con pelle",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Finocchi",
+    "note": "a fette sottili, barbe tenute da parte",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Arancia",
+    "note": "succo e spicchi pelati a vivo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "a fette",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "20 g per i finocchi, 20 g per lo sgombro",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Stufa i finocchi",
+    "text": "Cuoci finocchi e cipolla in 20 g di olio a fuoco medio-basso 12-15 minuti finché sono teneri e leggermente dorati.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Aggiungi l'arancia",
+    "text": "Versa il succo d'arancia sui finocchi e lascia ridurre 2 minuti. Tieni in caldo.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Cuoci lo sgombro",
+    "text": "Asciuga la pelle dei filetti, sala e cuocili in padella calda con l'olio rimasto dal lato della pelle 4-5 minuti, poi 1 minuto dall'altro lato.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Servi",
+    "text": "Adagia lo sgombro sui finocchi, completa con spicchi d'arancia e barbe di finocchio.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Lo sgombro va comprato freschissimo e consumato in giornata: è un pesce che non aspetta.",
+  "tags": [
+   "pesce",
+   "padella",
+   "pesce azzurro",
+   "proteico"
+  ],
+  "kcalPerServing": 540,
+  "proteinPerServing": 36,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Sgombro",
+    "alternative": "Sardine grandi in filetti"
+   },
+   {
+    "ingredient": "Arancia",
+    "alternative": "Limone, per un gusto più acidulo"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 399,
+  "slug": "sardine-alla-griglia-con-pangrattato-profumato",
+  "title": "Sardine alla griglia con pangrattato profumato",
+  "category": "secondi",
+  "description": "Sardine grigliate con pangrattato tostato alle erbe e limone, alla siciliana: croccanti fuori, morbide dentro.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Sardine",
+    "note": "pulite e aperte a libro",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "scorza grattugiata e spicchi",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio tritato",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "30 g per il pangrattato, 20 g per le sardine",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Tosta il pangrattato",
+    "text": "In padella con 30 g di olio tosta pangrattato, aglio, scorza di limone e prezzemolo 3-4 minuti finché è dorato.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Prepara le sardine",
+    "text": "Asciuga le sardine, ungile con l'olio rimasto, sala e pepa.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Griglia",
+    "text": "Cuocile su griglia o bistecchiera ben calda 2-3 minuti per lato, con delicatezza per non romperle.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Servi",
+    "text": "Disponile su un piatto, coprile con il pangrattato profumato e servi con spicchi di limone.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se le sardine sono piccole, cuocile intere senza aprirle a libro e riduci il tempo di un minuto.",
+  "tags": [
+   "pesce",
+   "griglia",
+   "sicilia",
+   "pesce azzurro",
+   "proteico"
+  ],
+  "kcalPerServing": 480,
+  "proteinPerServing": 34,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Sardine",
+    "alternative": "Alici grandi o sgombro in filetti"
+   },
+   {
+    "ingredient": "Pangrattato",
+    "alternative": "Mollica di pane fresco sbriciolata"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 400,
+  "slug": "alici-marinate-con-limone-e-prezzemolo",
+  "title": "Alici marinate con limone e prezzemolo",
+  "category": "antipasti",
+  "description": "Alici fresche marinate nel limone e condite con olio e prezzemolo: un antipasto fresco e sapido, da preparare in anticipo.",
+  "baseServings": 4,
+  "totalMinutes": 130,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Alici fresche",
+    "note": "pulite, aperte a libro e diliscate",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo, circa 150 ml",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio a fettine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "fresco a rondelle, facoltativo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Disponi le alici",
+    "text": "Adagia le alici a libro in un piatto capiente, in un solo strato o a strati alternati con poco sale.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Marina nel limone",
+    "text": "Copri completamente con il succo di limone, copri con pellicola e lascia marinare in frigo 2 ore, finché la polpa diventa bianca e opaca.",
+    "timerMinutes": 120
+   },
+   {
+    "title": "Scola e condisci",
+    "text": "Scola bene il limone, condisci con olio, prezzemolo, aglio e peperoncino.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Riposo e servizio",
+    "text": "Lascia insaporire 15 minuti e servi fredde, ottime su crostini di pane tostato.",
+    "timerMinutes": 15
+   }
+  ],
+  "notes": "Usa solo alici freschissime del giorno e tienile sempre in frigo: consumale entro 24 ore dalla marinatura.",
+  "tags": [
+   "pesce",
+   "antipasto",
+   "pesce azzurro",
+   "meal prep"
+  ],
+  "kcalPerServing": 320,
+  "proteinPerServing": 28,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Alici fresche",
+    "alternative": "Sardine piccole pulite a libro, marinatura più lunga di 30 minuti"
+   },
+   {
+    "ingredient": "Limone",
+    "alternative": "Aceto di vino bianco diluito con acqua"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 401,
+  "slug": "calamari-in-umido-con-patate",
+  "title": "Calamari in umido con patate",
+  "category": "piatti_unici",
+  "description": "Calamari teneri in umido con patate e pomodoro: un piatto unico di mare da scarpetta, cotto lentamente finché è morbidissimo.",
+  "baseServings": 4,
+  "totalMinutes": 60,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Calamari",
+    "note": "puliti, a rondelle e ciuffi",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a tocchetti",
+    "qty": 700,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodori pelati",
+    "note": "schiacciati",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "facoltativo",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffritto",
+    "text": "Rosola cipolla e aglio nell'olio 4 minuti, aggiungi peperoncino a piacere.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Rosola i calamari",
+    "text": "Unisci i calamari e cuoci a fuoco vivace 5 minuti finché perdono la loro acqua.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Sfuma e aggiungi pomodoro",
+    "text": "Versa il vino, lascia evaporare, poi aggiungi i pelati e cuoci coperto a fuoco basso 20 minuti.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Patate",
+    "text": "Aggiungi le patate, sala e continua la cottura 20-25 minuti finché patate e calamari sono teneri e il sugo ristretto.",
+    "timerMinutes": 25
+   },
+   {
+    "title": "Servi",
+    "text": "Completa con prezzemolo e pepe e servi ben caldo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "I calamari o si cuociono pochissimo o a lungo: in umido servono almeno 40 minuti totali per non risultare gommosi.",
+  "tags": [
+   "pesce",
+   "umido",
+   "piatto unico",
+   "proteico"
+  ],
+  "kcalPerServing": 560,
+  "proteinPerServing": 38,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Calamari",
+    "alternative": "Seppie a strisce, con 10 minuti di cottura in più"
+   },
+   {
+    "ingredient": "Patate",
+    "alternative": "Piselli, aggiunti negli ultimi 15 minuti"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 402,
+  "slug": "moscardini-in-umido-con-pomodoro-e-crostini",
+  "title": "Moscardini in umido con pomodoro e crostini",
+  "category": "secondi",
+  "description": "Moscardini teneri in un sugo ristretto di pomodoro, serviti su crostini di pane tostato strofinati con aglio.",
+  "baseServings": 4,
+  "totalMinutes": 70,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Moscardini",
+    "note": "puliti",
+    "qty": 900,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodori pelati",
+    "note": "schiacciati",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pane casereccio",
+    "note": "a fette per i crostini",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "2 spicchi per il sugo, 1 per i crostini",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino rosso",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "40 g per il sugo, 10 g per i crostini",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale fino",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "facoltativo",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffritto",
+    "text": "Rosola cipolla e aglio in 40 g di olio 4 minuti, con peperoncino a piacere.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Rosola i moscardini",
+    "text": "Aggiungi i moscardini e cuoci a fuoco vivace 5-6 minuti finché cambiano colore e perdono acqua.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Sfuma e cuoci in umido",
+    "text": "Versa il vino, lascia evaporare, unisci i pelati, copri e cuoci a fuoco basso 40-45 minuti finché i moscardini sono tenerissimi e il sugo ristretto.",
+    "timerMinutes": 45
+   },
+   {
+    "title": "Crostini",
+    "text": "Tosta le fette di pane, strofinale con aglio e irrorale con l'olio rimasto.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Servi",
+    "text": "Regola di sale, completa con prezzemolo e servi i moscardini sui crostini con abbondante sugo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se il sugo resta troppo liquido, scopri la pentola negli ultimi 10 minuti per farlo restringere.",
+  "tags": [
+   "pesce",
+   "umido",
+   "proteico"
+  ],
+  "kcalPerServing": 540,
+  "proteinPerServing": 36,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Moscardini",
+    "alternative": "Polpo piccolo a pezzi, allungando la cottura di 15 minuti"
+   },
+   {
+    "ingredient": "Pane casereccio",
+    "alternative": "Polenta morbida o grigliata"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 403,
+  "slug": "gamberoni-alla-griglia-con-aglio-e-prezzemolo",
+  "title": "Gamberoni alla griglia con aglio e prezzemolo",
+  "category": "secondi",
+  "description": "Gamberoni succosi alla griglia con aglio, prezzemolo e limone: pochi minuti e un profumo di mare che sa di estate.",
+  "baseServings": 4,
+  "totalMinutes": 25,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Gamberoni",
+    "note": "interi, con guscio",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "tritato finemente",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per la marinatura",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo e scorza",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "facoltativo, a rondelle",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Pulisci i gamberoni",
+    "text": "Incidi il dorso con le forbici, togli il filo intestinale, sciacqua e asciuga bene con carta da cucina.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Marina",
+    "text": "Mescola olio, aglio, prezzemolo, scorza di limone, sale e pepe. Condisci i gamberoni e lascia 10 minuti.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Griglia",
+    "text": "Scalda bene griglia o piastra. Cuoci i gamberoni 2-3 minuti per lato, finché il guscio diventa rosa e la polpa opaca.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Servi",
+    "text": "Spremi sopra il succo di limone, aggiungi altro prezzemolo e servi subito ben caldi.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Non cuocerli troppo: appena la polpa diventa opaca sono pronti, oltre diventano gommosi. Ottimi con pane tostato per raccogliere il sughetto.",
+  "tags": [
+   "pesce",
+   "griglia",
+   "veloce",
+   "proteico",
+   "estate"
+  ],
+  "kcalPerServing": 280,
+  "proteinPerServing": 32,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Gamberoni",
+    "alternative": "Mazzancolle o scampi"
+   },
+   {
+    "ingredient": "Prezzemolo",
+    "alternative": "Coriandolo fresco"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 404,
+  "slug": "cozze-gratinate",
+  "title": "Cozze gratinate",
+  "category": "antipasti",
+  "description": "Cozze gratinate con pangrattato dorato, aglio e prezzemolo: croccanti fuori, morbide e saporite dentro.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Cozze",
+    "note": "fresche, pulite",
+    "qty": 1000,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "tritato",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "a spicchi per servire",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Apri le cozze",
+    "text": "Metti le cozze pulite in una pentola larga con il vino, copri e cuoci a fuoco vivo 3-4 minuti finché si aprono. Scarta quelle rimaste chiuse.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Prepara la gratinatura",
+    "text": "Mescola pangrattato, parmigiano, aglio, prezzemolo, pepe e olio fino a ottenere briciole umide.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Farcisci",
+    "text": "Togli la valva vuota di ogni cozza, disponi quelle con il frutto su una teglia e copri con la gratinatura premendo leggermente.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Gratina",
+    "text": "Inforna a 200 °C statico per 8-10 minuti, finché la superficie è dorata e croccante.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Servi",
+    "text": "Servi subito con spicchi di limone.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Filtra e conserva un po' del liquido delle cozze: un cucchiaio sulla gratinatura la rende più saporita e meno secca.",
+  "tags": [
+   "pesce",
+   "forno",
+   "antipasto",
+   "mediterraneo"
+  ],
+  "kcalPerServing": 320,
+  "proteinPerServing": 24,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Parmigiano grattugiato",
+    "alternative": "Pecorino romano, in quantità minore"
+   },
+   {
+    "ingredient": "Pangrattato",
+    "alternative": "Pane raffermo sbriciolato grossolanamente"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 405,
+  "slug": "vongole-in-padella-con-pomodorini",
+  "title": "Vongole in padella con pomodorini",
+  "category": "secondi",
+  "description": "Vongole in padella con pomodorini dolci, aglio e basilico: un sughetto leggero perfetto col pane tostato.",
+  "baseServings": 4,
+  "totalMinutes": 90,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Vongole",
+    "note": "spurgate in acqua salata",
+    "qty": 1000,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodorini",
+    "note": "tagliati a metà",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "a fettine",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Basilico",
+    "note": "foglie",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "facoltativo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Spurga le vongole",
+    "text": "Lasciale almeno 1 ora in acqua fredda salata, poi sciacquale bene per eliminare la sabbia.",
+    "timerMinutes": 60
+   },
+   {
+    "title": "Soffriggi",
+    "text": "Scalda olio, aglio e peperoncino in una padella larga 1 minuto senza bruciare l'aglio.",
+    "timerMinutes": 1
+   },
+   {
+    "title": "Apri le vongole",
+    "text": "Aggiungi le vongole e il vino, copri e cuoci a fuoco vivo 4-5 minuti finché si aprono. Scarta quelle chiuse.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Aggiungi i pomodorini",
+    "text": "Unisci i pomodorini e cuoci altri 3-4 minuti, finché appassiscono e il sughetto si addensa leggermente. Regola di sale solo alla fine.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Servi",
+    "text": "Spegni, aggiungi basilico spezzettato e servi con pane tostato.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se resta sabbia, togli le vongole e filtra il sughetto con un colino fine prima di rimetterle in padella.",
+  "tags": [
+   "pesce",
+   "padella",
+   "veloce",
+   "estate"
+  ],
+  "kcalPerServing": 300,
+  "proteinPerServing": 26,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Vongole",
+    "alternative": "Cozze o telline"
+   },
+   {
+    "ingredient": "Basilico",
+    "alternative": "Prezzemolo tritato"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 406,
+  "slug": "baccala-mantecato-con-polenta",
+  "title": "Baccalà mantecato con polenta",
+  "category": "antipasti",
+  "description": "Baccalà mantecato cremoso alla veneziana, montato con olio a filo e servito su polenta morbida o crostini.",
+  "baseServings": 4,
+  "totalMinutes": 60,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Stoccafisso ammollato",
+    "note": "già dissalato e ammollato",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "delicato, da aggiungere a filo",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "schiacciato",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "per la cottura",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Polenta istantanea",
+    "note": "",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "per la polenta",
+    "qty": 800,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "per guarnire",
+    "qty": 10,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci il pesce",
+    "text": "Metti lo stoccafisso in pentola con latte, acqua a coprire, alloro e aglio. Porta a sobbollire e cuoci 25-30 minuti finché si sfalda.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Pulisci",
+    "text": "Scola conservando il liquido, togli pelle e lische e sminuzza la polpa ancora calda.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Manteca",
+    "text": "Lavora la polpa con una frusta o un cucchiaio di legno aggiungendo l'olio a filo, come per una maionese, e qualche cucchiaio di liquido di cottura finché diventa cremoso e bianco. Regola sale e pepe.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Prepara la polenta",
+    "text": "Cuoci la polenta istantanea in acqua salata secondo confezione, mescolando, e tienila morbida.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Servi",
+    "text": "Servi il baccalà mantecato tiepido sulla polenta morbida, con prezzemolo e un filo d'olio già contato nella dose.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "La mantecatura richiede pazienza: olio a filo e pesce tiepido sono il segreto della crema. Si conserva 2 giorni in frigo.",
+  "tags": [
+   "pesce",
+   "veneto",
+   "tradizionale",
+   "polenta"
+  ],
+  "kcalPerServing": 480,
+  "proteinPerServing": 30,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Stoccafisso ammollato",
+    "alternative": "Baccalà dissalato"
+   },
+   {
+    "ingredient": "Polenta istantanea",
+    "alternative": "Crostini di pane tostato"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 407,
+  "slug": "cacciucco-alla-livornese-con-pane-tostato",
+  "title": "Cacciucco alla livornese con pane tostato",
+  "category": "piatti_unici",
+  "description": "Cacciucco livornese ricco e piccante, con pesci misti in salsa di pomodoro e pane tostato strofinato d'aglio.",
+  "baseServings": 4,
+  "totalMinutes": 70,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pesce misto da zuppa",
+    "note": "scorfano, gallinella, palombo a pezzi",
+    "qty": 1000,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cozze",
+    "note": "pulite",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Gamberoni",
+    "note": "",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Polpo",
+    "note": "a pezzi",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino rosso",
+    "note": "",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pane casereccio",
+    "note": "a fette da tostare",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffritto e polpo",
+    "text": "Rosola cipolla, aglio e peperoncino nell'olio 5 minuti. Aggiungi il polpo, sfuma col vino e cuoci 20 minuti a fuoco dolce.",
+    "timerMinutes": 25
+   },
+   {
+    "title": "Salsa",
+    "text": "Unisci la passata e un bicchiere d'acqua, sala e fai sobbollire 15 minuti.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Pesci a scalare",
+    "text": "Aggiungi prima i pesci più sodi, dopo 8 minuti quelli delicati, infine cozze e gamberoni. Cuoci altri 6-8 minuti finché le cozze si aprono.",
+    "timerMinutes": 16
+   },
+   {
+    "title": "Pane tostato",
+    "text": "Tosta il pane e strofinalo con uno spicchio d'aglio.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Servi",
+    "text": "Metti il pane nelle fondine, versa sopra cacciucco e brodo bollente, completa con prezzemolo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il cacciucco vuole pesci diversi e cottura a scalare: mai mescolare con violenza, scuoti solo la pentola. Il giorno dopo è ancora più buono.",
+  "tags": [
+   "pesce",
+   "toscana",
+   "tradizionale",
+   "zuppa"
+  ],
+  "kcalPerServing": 620,
+  "proteinPerServing": 42,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Pesce misto da zuppa",
+    "alternative": "Filetti sodi come merluzzo e rana pescatrice"
+   },
+   {
+    "ingredient": "Polpo",
+    "alternative": "Seppie a strisce"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 408,
+  "slug": "burger-di-ceci-e-zucchine",
+  "title": "Burger di ceci e zucchine",
+  "category": "piatti_unici",
+  "description": "Burger vegetariani di ceci e zucchine, croccanti fuori e morbidi dentro, perfetti nel panino o con insalata.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Ceci cotti",
+    "note": "scolati e sciacquati",
+    "qty": 480,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "grattugiate",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "piccola, tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "grattugiato",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Paprika affumicata",
+    "note": "",
+    "qty": 1,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare leggermente",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per rosolare",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Strizza le zucchine",
+    "text": "Sala le zucchine grattugiate, lascia 10 minuti e strizzale molto bene in un canovaccio.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Impasta",
+    "text": "Schiaccia i ceci con una forchetta lasciandone alcuni interi. Unisci zucchine, uovo, cipolla, aglio, paprika, pangrattato, sale e pepe. Riposa 10 minuti in frigo.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Forma e infarina",
+    "text": "Forma 4 burger compatti e infarinali leggermente su entrambi i lati: la velatura aiuta la crosticina e tiene insieme il burger in padella.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Rosola",
+    "text": "Cuoci in padella con l'olio a fuoco medio 5-6 minuti per lato, finché sono dorati e croccanti.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Servi",
+    "text": "Servi nel panino con insalata e salsa yogurt, oppure con verdure grigliate.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se l'impasto è morbido aggiungi un cucchiaio di pangrattato e lascia riposare ancora. Si congelano crudi già formati, separati da carta forno.",
+  "tags": [
+   "vegetariano",
+   "legumi",
+   "padella",
+   "meal prep"
+  ],
+  "kcalPerServing": 460,
+  "proteinPerServing": 18,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Ceci cotti",
+    "alternative": "Fagioli cannellini cotti"
+   },
+   {
+    "ingredient": "Uova",
+    "alternative": "2 cucchiai di farina di ceci e poca acqua"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 409,
+  "slug": "polpette-di-fagioli-rossi-e-noci",
+  "title": "Polpette di fagioli rossi e noci",
+  "category": "secondi",
+  "description": "Polpette vegetariane di fagioli rossi e noci, saporite e consistenti, rosolate in padella con una leggera infarinatura.",
+  "baseServings": 4,
+  "totalMinutes": 45,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fagioli rossi cotti",
+    "note": "scolati e sciacquati",
+    "qty": 480,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noci",
+    "note": "tritate grossolanamente",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla rossa",
+    "note": "tritata finemente",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "tritato",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsa di soia",
+    "note": "",
+    "qty": 1,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare leggermente",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per rosolare",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara l'impasto",
+    "text": "Schiaccia i fagioli lasciando un po' di consistenza. Unisci noci, pangrattato, uovo, cipolla, aglio, rosmarino, salsa di soia, sale e pepe.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Riposa",
+    "text": "Lascia riposare 15 minuti in frigo: l'impasto si compatta e le polpette non si rompono.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Forma e infarina",
+    "text": "Forma polpette grandi come una noce e infarinale leggermente, scuotendo l'eccesso: in cottura la farina crea una crosticina e rende più cremoso l'eventuale sughetto.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Rosola",
+    "text": "Rosola in padella con l'olio a fuoco medio 8-10 minuti, girandole spesso, finché sono dorate su tutti i lati.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Servi",
+    "text": "Servi con salsa di pomodoro, yogurt alle erbe o un'insalata croccante.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Ottime anche al sugo: dopo la rosolatura, finisci la cottura 5 minuti in salsa di pomodoro, che la leggera infarinatura renderà più cremosa.",
+  "tags": [
+   "vegetariano",
+   "legumi",
+   "polpette",
+   "padella"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 20,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Fagioli rossi cotti",
+    "alternative": "Fagioli borlotti cotti"
+   },
+   {
+    "ingredient": "Noci",
+    "alternative": "Nocciole o mandorle tritate"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 410,
+  "slug": "curry-di-lenticchie-verdi-e-patate",
+  "title": "Curry di lenticchie verdi e patate",
+  "category": "piatti_unici",
+  "description": "Curry vegetariano di lenticchie verdi e patate con latte di cocco e spezie: caldo, avvolgente e completo col riso.",
+  "baseServings": 4,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Lenticchie verdi secche",
+    "note": "sciacquate",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a cubetti",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "tritato",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zenzero fresco",
+    "note": "grattugiato",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Curry in polvere",
+    "note": "",
+    "qty": 2,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte di cocco",
+    "note": "",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "",
+    "qty": 700,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Coriandolo",
+    "note": "o prezzemolo",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffriggi le spezie",
+    "text": "Rosola cipolla nell'olio 5 minuti, aggiungi aglio, zenzero e curry per 1 minuto finché profumano.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Cuoci lenticchie e patate",
+    "text": "Unisci lenticchie, patate, passata e brodo. Copri e cuoci 25-30 minuti finché lenticchie e patate sono tenere.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Rendi cremoso",
+    "text": "Aggiungi il latte di cocco, sala e cuoci altri 5 minuti senza bollire forte.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Servi",
+    "text": "Servi con riso basmati o pane naan, coriandolo sopra e un filo di succo di lime se piace.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Le lenticchie verdi tengono la cottura: se le vuoi più disfatte allunga di 10 minuti con poca acqua in più. Si conserva 3 giorni in frigo.",
+  "tags": [
+   "vegetariano",
+   "legumi",
+   "etnica",
+   "curry"
+  ],
+  "kcalPerServing": 580,
+  "proteinPerServing": 20,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Lenticchie verdi secche",
+    "alternative": "Lenticchie rosse, con 15 minuti di cottura in meno"
+   },
+   {
+    "ingredient": "Latte di cocco",
+    "alternative": "Yogurt greco aggiunto a fuoco spento"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 411,
+  "slug": "dahl-di-piselli-spezzati-e-curcuma",
+  "title": "Dahl di piselli spezzati e curcuma",
+  "category": "piatti_unici",
+  "description": "Dahl cremoso di piselli spezzati e curcuma con soffritto speziato: semplice, economico e molto proteico.",
+  "baseServings": 4,
+  "totalMinutes": 55,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Piselli spezzati secchi",
+    "note": "gialli o verdi, sciacquati",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Curcuma",
+    "note": "",
+    "qty": 2,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cumino",
+    "note": "semi o polvere",
+    "qty": 1,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zenzero fresco",
+    "note": "grattugiato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "",
+    "qty": 900,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Coriandolo",
+    "note": "o prezzemolo",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci i piselli",
+    "text": "Metti piselli, curcuma e acqua in pentola. Porta a bollore, schiuma e cuoci coperto 35-40 minuti mescolando ogni tanto, finché si disfano in crema.",
+    "timerMinutes": 40
+   },
+   {
+    "title": "Soffritto speziato",
+    "text": "In padella scalda l'olio, rosola cipolla 5 minuti, poi aglio, zenzero e cumino 1 minuto.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Unisci",
+    "text": "Versa il soffritto nel dahl, sala e cuoci altri 5 minuti. Regola la densità con acqua calda.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Servi",
+    "text": "Spegni, aggiungi succo di limone e coriandolo. Servi con riso o pane piatto.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Addensandosi in frigo diventa quasi una crema spalmabile: allungalo con acqua calda quando lo riscaldi. Congela benissimo.",
+  "tags": [
+   "vegetariano",
+   "legumi",
+   "etnica",
+   "meal prep"
+  ],
+  "kcalPerServing": 480,
+  "proteinPerServing": 22,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Piselli spezzati secchi",
+    "alternative": "Lenticchie rosse decorticate"
+   },
+   {
+    "ingredient": "Coriandolo",
+    "alternative": "Prezzemolo fresco"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 412,
+  "slug": "ceci-in-umido-con-spinaci-e-pomodoro",
+  "title": "Ceci in umido con spinaci e pomodoro",
+  "category": "piatti_unici",
+  "description": "Ceci in umido con spinaci e pomodoro, aglio e paprika: un piatto unico vegetariano pronto con ingredienti di dispensa.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Ceci cotti",
+    "note": "scolati, conserva un po' di liquido",
+    "qty": 720,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Spinaci freschi",
+    "note": "lavati",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Paprika affumicata",
+    "note": "",
+    "qty": 1,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pane casereccio",
+    "note": "tostato, per servire",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffriggi",
+    "text": "Rosola cipolla nell'olio 5 minuti, aggiungi aglio e paprika per 30 secondi.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Salsa e ceci",
+    "text": "Unisci passata e ceci con mezzo bicchiere del loro liquido. Cuoci 12-15 minuti finché la salsa si addensa.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Spinaci",
+    "text": "Aggiungi gli spinaci a manciate e cuoci 2-3 minuti finché appassiscono. Sala e pepa.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Servi",
+    "text": "Servi in fondina con pane tostato e, se vuoi, un cucchiaio di yogurt sopra.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Schiaccia qualche cece con la forchetta nella salsa: la rende più cremosa senza aggiungere nulla.",
+  "tags": [
+   "vegetariano",
+   "legumi",
+   "padella",
+   "veloce"
+  ],
+  "kcalPerServing": 460,
+  "proteinPerServing": 19,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Spinaci freschi",
+    "alternative": "Bietole o cavolo nero a strisce"
+   },
+   {
+    "ingredient": "Ceci cotti",
+    "alternative": "Fagioli cannellini cotti"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 413,
+  "slug": "ceci-e-bietole-in-umido-con-limone",
+  "title": "Ceci e bietole in umido con limone",
+  "category": "piatti_unici",
+  "description": "Ceci e bietole in umido con limone e aglio: fresco, leggero e saporito, da mangiare col pane o col riso.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Ceci cotti",
+    "note": "scolati",
+    "qty": 720,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Bietole",
+    "note": "coste a tocchetti e foglie a strisce",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "a fettine",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo e scorza",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "facoltativo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffriggi",
+    "text": "Rosola cipolla nell'olio 5 minuti, aggiungi aglio e peperoncino 1 minuto.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Coste e ceci",
+    "text": "Unisci le coste delle bietole, i ceci e il brodo. Copri e cuoci 10 minuti.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Foglie",
+    "text": "Aggiungi le foglie a strisce e cuoci altri 4-5 minuti finché sono tenere ma verdi.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Limone e servi",
+    "text": "Spegni, unisci succo e scorza di limone, regola di sale e servi con pane tostato o riso.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il limone va aggiunto a fuoco spento: mantiene profumo e colore vivo delle bietole.",
+  "tags": [
+   "vegetariano",
+   "legumi",
+   "veloce",
+   "mediterraneo"
+  ],
+  "kcalPerServing": 430,
+  "proteinPerServing": 18,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Bietole",
+    "alternative": "Spinaci o cicoria"
+   },
+   {
+    "ingredient": "Ceci cotti",
+    "alternative": "Fagioli borlotti cotti"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 414,
+  "slug": "lenticchie-stufate-con-verdure-e-alloro",
+  "title": "Lenticchie stufate con verdure e alloro",
+  "category": "contorni",
+  "description": "Lenticchie stufate con verdure e alloro, morbide e profumate: contorno sostanzioso o base per piatti unici.",
+  "baseServings": 4,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Lenticchie secche",
+    "note": "sciacquate",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a dadini",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "a dadini",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "",
+    "qty": 800,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffritto",
+    "text": "Rosola cipolla, carote e sedano nell'olio 6-7 minuti finché si ammorbidiscono.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Cuoci le lenticchie",
+    "text": "Aggiungi lenticchie, passata, alloro e brodo. Copri e cuoci 25-30 minuti, aggiungendo acqua calda se asciuga troppo.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Regola",
+    "text": "Sala solo a fine cottura, pepa e lascia riposare 5 minuti: devono restare umide, non asciutte.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Servi",
+    "text": "Servi come contorno, su polenta o con un uovo in camicia sopra.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Salare a fine cottura aiuta le lenticchie a restare tenere. In frigo durano 4 giorni e si riscaldano con un goccio d'acqua.",
+  "tags": [
+   "vegetariano",
+   "legumi",
+   "contorno",
+   "meal prep"
+  ],
+  "kcalPerServing": 340,
+  "proteinPerServing": 16,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Lenticchie secche",
+    "alternative": "Lenticchie rosse, con cottura più breve"
+   },
+   {
+    "ingredient": "Passata di pomodoro",
+    "alternative": "Pomodorini schiacciati"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 415,
+  "slug": "insalata-di-ceci-carote-sedano-e-yogurt-alle-erbe",
+  "title": "Insalata di ceci, carote, sedano e yogurt alle erbe",
+  "category": "piatti_unici",
+  "description": "Insalata di ceci croccanti con carote, sedano e yogurt alle erbe: fresca, proteica e perfetta da portare via.",
+  "baseServings": 4,
+  "totalMinutes": 25,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Ceci cotti",
+    "note": "scolati e asciugati",
+    "qty": 720,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a julienne",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "a fettine sottili",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt greco",
+    "note": "",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Erba cipollina",
+    "note": "o prezzemolo, tritati",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Paprika",
+    "note": "",
+    "qty": 1,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Tosta i ceci",
+    "text": "Asciuga bene i ceci, condiscili con olio, paprika e sale e tostali in padella a fuoco vivo 8-10 minuti finché sono dorati. Lascia intiepidire.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Salsa yogurt",
+    "text": "Mescola yogurt, succo di limone, erbe, sale e pepe.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Componi",
+    "text": "Unisci ceci, carote e sedano, versa la salsa e mescola delicatamente.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Servi",
+    "text": "Servi subito o dopo 15 minuti di riposo in frigo, con pane integrale.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Asciugare i ceci è fondamentale per farli croccanti. La salsa si può preparare il giorno prima.",
+  "tags": [
+   "vegetariano",
+   "legumi",
+   "insalata",
+   "meal prep",
+   "veloce"
+  ],
+  "kcalPerServing": 420,
+  "proteinPerServing": 18,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Yogurt greco",
+    "alternative": "Yogurt di soia denso"
+   },
+   {
+    "ingredient": "Sedano",
+    "alternative": "Finocchio a fettine sottili"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 416,
+  "slug": "farro-con-verdure-grigliate-e-scamorza",
+  "title": "Farro con verdure grigliate e scamorza",
+  "category": "piatti_unici",
+  "description": "Farro con verdure grigliate e scamorza affumicata che si scioglie appena: rustico, completo e buono anche tiepido.",
+  "baseServings": 4,
+  "totalMinutes": 45,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Farro perlato",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "a fette",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoni",
+    "note": "a falde",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Melanzane",
+    "note": "a fette",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Scamorza affumicata",
+    "note": "a cubetti",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Basilico",
+    "note": "",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 35,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "facoltativo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci il farro",
+    "text": "Cuoci il farro perlato in acqua salata 20-25 minuti, scolalo e condiscilo con metà olio.",
+    "timerMinutes": 25
+   },
+   {
+    "title": "Griglia le verdure",
+    "text": "Griglia zucchine, peperoni e melanzane su piastra calda 4-5 minuti per lato, poi tagliale a pezzi e condisci con olio, aglio, sale e pepe.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Unisci",
+    "text": "Mescola farro ancora caldo, verdure e scamorza: il calore la ammorbidisce senza scioglierla del tutto.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Servi",
+    "text": "Completa con basilico spezzettato e servi tiepido o a temperatura ambiente.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Ottimo il giorno dopo: tiralo fuori dal frigo 20 minuti prima e ravvivalo con basilico fresco.",
+  "tags": [
+   "vegetariano",
+   "cereali",
+   "griglia",
+   "meal prep"
+  ],
+  "kcalPerServing": 590,
+  "proteinPerServing": 23,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Farro perlato",
+    "alternative": "Orzo perlato"
+   },
+   {
+    "ingredient": "Scamorza affumicata",
+    "alternative": "Provola o feta sbriciolata"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 417,
+  "slug": "quinoa-con-broccoli-ceci-e-tahina",
+  "title": "Quinoa con broccoli, ceci e tahina",
+  "category": "piatti_unici",
+  "description": "Quinoa con broccoli, ceci speziati e salsa tahina al limone: piatto unico vegetariano completo e colorato.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Quinoa",
+    "note": "sciacquata",
+    "qty": 280,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Broccoli",
+    "note": "a cimette",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ceci cotti",
+    "note": "scolati",
+    "qty": 480,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Tahina",
+    "note": "",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Paprika affumicata",
+    "note": "",
+    "qty": 1,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "grattugiato",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "per la quinoa, più poca per la salsa",
+    "qty": 450,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci la quinoa",
+    "text": "Cuoci la quinoa in acqua salata coperta 15 minuti, poi riposa 5 minuti e sgrana con la forchetta.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Broccoli e ceci",
+    "text": "Salta broccoli e ceci in padella con olio, paprika e sale 8-10 minuti, finché i broccoli sono teneri e i ceci dorati.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Salsa tahina",
+    "text": "Mescola tahina, succo di limone, aglio, sale e acqua fredda poco alla volta fino a una salsa fluida.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Componi",
+    "text": "Disponi quinoa, broccoli e ceci nelle ciotole e versa sopra la salsa tahina.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Sciacqua sempre la quinoa: toglie il sapore amaro della saponina. La salsa tahina si addensa in frigo, allungala con acqua.",
+  "tags": [
+   "vegetariano",
+   "legumi",
+   "cereali",
+   "proteico"
+  ],
+  "kcalPerServing": 560,
+  "proteinPerServing": 21,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Quinoa",
+    "alternative": "Couscous o bulgur"
+   },
+   {
+    "ingredient": "Tahina",
+    "alternative": "Burro di arachidi diluito con limone"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 418,
+  "slug": "couscous-con-verdure-speziate-e-mandorle",
+  "title": "Couscous con verdure speziate e mandorle",
+  "category": "piatti_unici",
+  "description": "Couscous con verdure speziate e mandorle tostate: profumato, veloce e perfetto anche freddo il giorno dopo.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Couscous",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "a cubetti",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a cubetti",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoni",
+    "note": "a cubetti",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla rossa",
+    "note": "a spicchi",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Mandorle",
+    "note": "a lamelle o tritate",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Curry in polvere",
+    "note": "",
+    "qty": 1,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale caldo",
+    "note": "",
+    "qty": 350,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Verdure speziate",
+    "text": "Salta cipolla e verdure nell'olio a fuoco vivo 10-12 minuti con curry e sale: devono restare leggermente croccanti.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Couscous",
+    "text": "Versa il brodo bollente sul couscous, copri 5 minuti, poi sgrana con la forchetta.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Mandorle",
+    "text": "Tosta le mandorle in padella asciutta 2-3 minuti finché profumano.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Unisci e servi",
+    "text": "Mescola couscous, verdure, mandorle e prezzemolo. Servi caldo o tiepido.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Sgrana il couscous con una forchetta e mai col cucchiaio: resta leggero e separato.",
+  "tags": [
+   "vegetariano",
+   "cereali",
+   "etnica",
+   "veloce"
+  ],
+  "kcalPerServing": 540,
+  "proteinPerServing": 16,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Couscous",
+    "alternative": "Bulgur fine"
+   },
+   {
+    "ingredient": "Mandorle",
+    "alternative": "Pinoli o semi di girasole"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 419,
+  "slug": "riso-integrale-con-edamame-e-verdure",
+  "title": "Riso integrale con edamame e verdure",
+  "category": "piatti_unici",
+  "description": "Riso integrale saltato con edamame e verdure, zenzero e salsa di soia: leggero, proteico e colorato.",
+  "baseServings": 4,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Riso integrale",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Edamame sgusciati",
+    "note": "surgelati",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a julienne",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "a cubetti",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipollotto",
+    "note": "a rondelle",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zenzero fresco",
+    "note": "grattugiato",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsa di soia",
+    "note": "",
+    "qty": 3,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Semi di sesamo",
+    "note": "",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci il riso",
+    "text": "Cuoci il riso integrale in acqua salata 35-40 minuti, scolalo e allargalo su un piatto perché si asciughi.",
+    "timerMinutes": 40
+   },
+   {
+    "title": "Salta le verdure",
+    "text": "In padella larga o wok scalda l'olio, salta carote e zucchine 5 minuti, aggiungi edamame e zenzero altri 3 minuti.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Riso e soia",
+    "text": "Unisci il riso e la salsa di soia, salta a fuoco vivo 3-4 minuti mescolando.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Servi",
+    "text": "Completa con cipollotto e semi di sesamo tostati.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Col riso integrale cotto il giorno prima e freddo da frigo la saltatura viene ancora meglio, come per il riso alla cantonese.",
+  "tags": [
+   "vegetariano",
+   "cereali",
+   "etnica",
+   "proteico"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 20,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Edamame sgusciati",
+    "alternative": "Piselli surgelati"
+   },
+   {
+    "ingredient": "Riso integrale",
+    "alternative": "Riso basmati, con cottura più breve"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 420,
+  "slug": "tofu-in-padella-con-funghi-e-salsa-di-soia",
+  "title": "Tofu in padella con funghi e salsa di soia",
+  "category": "secondi",
+  "description": "Tofu dorato in padella con funghi e salsa di soia: croccante fuori, saporito e pronto in pochi minuti.",
+  "baseServings": 4,
+  "totalMinutes": 30,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Tofu compatto",
+    "note": "a cubetti",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Funghi champignon",
+    "note": "a fette",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsa di soia",
+    "note": "",
+    "qty": 4,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "tritato",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zenzero fresco",
+    "note": "grattugiato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Amido di mais",
+    "note": "per velare il tofu",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipollotto",
+    "note": "a rondelle",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Asciuga il tofu",
+    "text": "Premi il tofu tra carta da cucina 10 minuti, taglialo a cubetti e velalo con l'amido di mais.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Dora il tofu",
+    "text": "Rosola il tofu nell'olio a fuoco medio-alto 8-10 minuti girandolo, finché è dorato e croccante. Metti da parte.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Funghi",
+    "text": "Nella stessa padella salta i funghi a fuoco vivo 6-7 minuti finché perdono l'acqua e si dorano. Aggiungi aglio e zenzero 1 minuto.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Glassa e servi",
+    "text": "Rimetti il tofu, versa la salsa di soia e salta 1-2 minuti finché si lucida. Completa con cipollotto e pepe.",
+    "timerMinutes": 2
+   }
+  ],
+  "notes": "Tofu ben asciutto e padella calda sono il segreto della crosticina. Servi con riso o verdure saltate.",
+  "tags": [
+   "vegetariano",
+   "proteico",
+   "padella",
+   "veloce",
+   "etnica"
+  ],
+  "kcalPerServing": 380,
+  "proteinPerServing": 24,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Tofu compatto",
+    "alternative": "Tempeh a cubetti"
+   },
+   {
+    "ingredient": "Funghi champignon",
+    "alternative": "Funghi pleurotus o shiitake"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 421,
+  "slug": "tempeh-in-umido-con-pomodoro-e-olive",
+  "title": "Tempeh in umido con pomodoro e olive",
+  "category": "secondi",
+  "description": "Tempeh in umido con pomodoro, olive e origano: saporito e consistente, ottimo col pane o con la polenta.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Tempeh",
+    "note": "a cubetti",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olive nere",
+    "note": "denocciolate",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Origano secco",
+    "note": "",
+    "qty": 1,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Basilico",
+    "note": "",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola il tempeh",
+    "text": "Rosola i cubetti di tempeh nell'olio 6-8 minuti finché sono dorati. Metti da parte.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Salsa",
+    "text": "Nella stessa padella rosola cipolla e aglio 5 minuti, aggiungi passata, olive, origano, sale e pepe e cuoci 10 minuti.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Umido",
+    "text": "Rimetti il tempeh nella salsa e cuoci altri 8-10 minuti, finché assorbe il sugo.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Servi",
+    "text": "Spegni, aggiungi basilico e servi con pane tostato o polenta.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se il tempeh ti sembra amaro, sbollentalo 5 minuti in acqua prima di rosolarlo: diventa più delicato e assorbe meglio la salsa.",
+  "tags": [
+   "vegetariano",
+   "proteico",
+   "padella",
+   "mediterraneo"
+  ],
+  "kcalPerServing": 440,
+  "proteinPerServing": 26,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Tempeh",
+    "alternative": "Tofu compatto ben asciugato"
+   },
+   {
+    "ingredient": "Olive nere",
+    "alternative": "Capperi dissalati"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 422,
+  "slug": "seitan-in-padella-con-funghi-e-rosmarino",
+  "title": "Seitan in padella con funghi e rosmarino",
+  "category": "secondi",
+  "description": "Seitan in padella con funghi, rosmarino e un tocco di vino bianco: rustico, proteico e molto saporito.",
+  "baseServings": 4,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Seitan",
+    "note": "a strisce o cubetti",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Funghi champignon",
+    "note": "a fette",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "a fettine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "tritato",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco secco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Funghi",
+    "text": "Salta i funghi nell'olio a fuoco vivo 7-8 minuti finché perdono l'acqua e si dorano. Metti da parte.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Seitan",
+    "text": "Nella stessa padella rosola cipolla 4 minuti, aggiungi seitan e rosmarino e dora 6-7 minuti.",
+    "timerMinutes": 11
+   },
+   {
+    "title": "Sfuma",
+    "text": "Versa il vino, lascia evaporare 2 minuti, rimetti i funghi con aglio, sale e pepe e cuoci altri 3 minuti.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Servi",
+    "text": "Completa con prezzemolo e servi con patate o polenta.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Non cuocere troppo il seitan: appena dorato resta morbido, oltre diventa gommoso.",
+  "tags": [
+   "vegetariano",
+   "proteico",
+   "padella"
+  ],
+  "kcalPerServing": 420,
+  "proteinPerServing": 34,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Seitan",
+    "alternative": "Tempeh a strisce"
+   },
+   {
+    "ingredient": "Funghi champignon",
+    "alternative": "Funghi pleurotus"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 423,
+  "slug": "melanzane-ripiene-di-riso-e-verdure",
+  "title": "Melanzane ripiene di riso e verdure",
+  "category": "piatti_unici",
+  "description": "Barchette di melanzana morbide e profumate, ripiene di riso, pomodorini e zucchine con una crosticina dorata di parmigiano.",
+  "baseServings": 4,
+  "totalMinutes": 65,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Melanzane",
+    "note": "grandi, circa 700 g in tutto",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Riso Arborio",
+    "note": "",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodorini",
+    "note": "a metà",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "a dadini piccoli",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Basilico",
+    "note": "foglie",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 400,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara le melanzane",
+    "text": "Taglia le melanzane a metà per il lungo, incidi la polpa e scavala lasciando circa 1 cm di bordo. Sala le barchette e lasciale capovolte 15 minuti, poi asciugale.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Cuoci il ripieno",
+    "text": "Rosola cipolla e aglio in 20 g di olio per 3 minuti. Aggiungi la polpa di melanzana a dadini e le zucchine, cuoci 8 minuti, poi unisci i pomodorini e cuoci altri 5 minuti.",
+    "timerMinutes": 16
+   },
+   {
+    "title": "Aggiungi il riso",
+    "text": "Versa il riso, tostalo 1 minuto e aggiungi il brodo caldo poco alla volta. Cuoci 12 minuti: deve restare molto al dente perché finirà in forno.",
+    "timerMinutes": 13
+   },
+   {
+    "title": "Farcisci",
+    "text": "Fuori dal fuoco unisci basilico spezzettato e metà parmigiano. Riempi le barchette premendo bene e completa con il parmigiano rimasto e i 10 g di olio restanti.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Inforna",
+    "text": "Cuoci a 190 °C statico per 25-30 minuti, finché le melanzane sono tenere e la superficie è dorata. Riposa 5 minuti prima di servire.",
+    "timerMinutes": 30
+   }
+  ],
+  "notes": "Si conservano in frigo fino a 2 giorni e si scaldano bene in forno a 180 °C per 12 minuti. Se le melanzane sono piccole, fanne 6 metà e riduci il riso a 130 g.",
+  "tags": [
+   "vegetariano",
+   "forno",
+   "piatto unico",
+   "estate"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 13,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Riso Arborio",
+    "alternative": "riso Carnaroli o riso a chicco lungo"
+   },
+   {
+    "ingredient": "Parmigiano grattugiato",
+    "alternative": "pecorino dolce o pangrattato tostato"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 424,
+  "slug": "peperoni-ripieni-di-couscous-e-feta",
+  "title": "Peperoni ripieni di couscous e feta",
+  "category": "piatti_unici",
+  "description": "Peperoni dolci e teneri ripieni di couscous speziato, pomodorini, olive e feta: un piatto unico colorato, buono anche tiepido.",
+  "baseServings": 4,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Peperoni",
+    "note": "rossi e gialli, circa 800 g",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Couscous",
+    "note": "precotto",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Feta",
+    "note": "sbriciolata",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodorini",
+    "note": "a quarti",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olive nere",
+    "note": "denocciolate e tagliate",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla rossa",
+    "note": "piccola, tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo e scorza",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "bollente, per il couscous",
+    "qty": 220,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Paprika dolce",
+    "note": "",
+    "qty": 1,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara i peperoni",
+    "text": "Taglia la calotta ai peperoni, elimina semi e filamenti e sala leggermente l'interno. Tieni le calotte per coprirli in cottura.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Idrata il couscous",
+    "text": "Versa il couscous in una ciotola con paprika e un pizzico di sale, copri con l'acqua bollente, chiudi e lascia riposare 5 minuti. Sgrana con una forchetta.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Condisci il ripieno",
+    "text": "Rosola la cipolla in 15 g di olio per 4 minuti. Uniscila al couscous con pomodorini, olive, feta, prezzemolo, succo e scorza di limone e l'olio rimasto.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Farcisci",
+    "text": "Riempi i peperoni senza pressare troppo, rimetti le calotte e disponili in una pirofila con 100 ml di acqua sul fondo.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Inforna",
+    "text": "Cuoci a 190 °C statico per 30-35 minuti, finché i peperoni sono teneri. Togli le calotte negli ultimi 5 minuti per dorare la superficie.",
+    "timerMinutes": 35
+   }
+  ],
+  "notes": "Ottimi anche il giorno dopo, a temperatura ambiente o scaldati 10 minuti in forno. Per renderli più proteici aggiungi 150 g di ceci cotti al ripieno.",
+  "tags": [
+   "vegetariano",
+   "forno",
+   "piatto unico",
+   "mediterraneo"
+  ],
+  "kcalPerServing": 560,
+  "proteinPerServing": 17,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Feta",
+    "alternative": "primo sale o caprino stagionato"
+   },
+   {
+    "ingredient": "Couscous",
+    "alternative": "quinoa cotta o bulgur"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 425,
+  "slug": "zucchine-ripiene-di-ricotta-e-basilico",
+  "title": "Zucchine ripiene di ricotta e basilico",
+  "category": "piatti_unici",
+  "description": "Zucchine tenere farcite con ricotta cremosa, basilico e parmigiano: leggere ma sazianti, perfette con pane tostato.",
+  "baseServings": 4,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "grandi, circa 800 g",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ricotta vaccina",
+    "note": "ben scolata",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Basilico",
+    "note": "foglie",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "solo scorza grattugiata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio piccolo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Scava le zucchine",
+    "text": "Taglia le zucchine a metà per il lungo e scavale con un cucchiaino lasciando circa 8 mm di bordo. Trita grossolanamente la polpa.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Salta la polpa",
+    "text": "Rosola l'aglio in 15 g di olio, aggiungi la polpa tritata e cuoci a fuoco vivo 6-8 minuti finché l'acqua evapora. Sala, pepa e fai intiepidire.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Prepara la crema",
+    "text": "Mescola ricotta, uovo, parmigiano, metà pangrattato, basilico spezzettato, scorza di limone e la polpa cotta. Assaggia e regola di sale.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Farcisci",
+    "text": "Riempi le barchette di zucchina, spolvera con il pangrattato rimasto e irrorale con i 10 g di olio restanti.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Inforna",
+    "text": "Cuoci a 190 °C statico per 25-30 minuti, finché le zucchine sono tenere e la superficie è dorata. Riposa 5 minuti.",
+    "timerMinutes": 30
+   }
+  ],
+  "notes": "Se la ricotta è molto umida, scolala in un colino per 30 minuti: il ripieno resterà compatto. In frigo durano 2 giorni.",
+  "tags": [
+   "vegetariano",
+   "forno",
+   "leggero",
+   "estate"
+  ],
+  "kcalPerServing": 390,
+  "proteinPerServing": 21,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Ricotta vaccina",
+    "alternative": "ricotta di pecora o robiola"
+   },
+   {
+    "ingredient": "Basilico",
+    "alternative": "menta o prezzemolo"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 426,
+  "slug": "cavolfiore-al-forno-con-paprika-e-yogurt",
+  "title": "Cavolfiore al forno con paprika e yogurt",
+  "category": "contorni",
+  "description": "Cimette di cavolfiore arrostite e speziate, servite su una salsa fresca di yogurt e limone: un contorno che ruba la scena.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Cavolfiore",
+    "note": "circa 900 g",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt greco",
+    "note": "intero, per la salsa",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Paprika affumicata",
+    "note": "",
+    "qty": 2,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio in polvere",
+    "note": "",
+    "qty": 1,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 35,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara il cavolfiore",
+    "text": "Dividi il cavolfiore in cimette simili e asciugale bene: così arrostiscono invece di lessarsi.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Condisci",
+    "text": "Mescola le cimette con olio, paprika, aglio in polvere, sale e pepe, massaggiando per distribuire le spezie.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Arrostisci",
+    "text": "Disponi su una teglia in un solo strato e cuoci a 210 °C statico per 25-30 minuti, girando a metà, finché i bordi sono dorati e croccanti.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Prepara la salsa",
+    "text": "Mescola yogurt, succo di limone, metà prezzemolo e un pizzico di sale.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Servi",
+    "text": "Spalma la salsa sul piatto, adagia il cavolfiore caldo e completa con il prezzemolo rimasto.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Con 400 g di ceci cotti aggiunti in teglia negli ultimi 15 minuti diventa un piatto unico vegetariano. Avanzi ottimi freddi in insalata.",
+  "tags": [
+   "vegetariano",
+   "forno",
+   "contorno",
+   "speziato"
+  ],
+  "kcalPerServing": 240,
+  "proteinPerServing": 11,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Yogurt greco",
+    "alternative": "yogurt bianco denso o skyr"
+   },
+   {
+    "ingredient": "Paprika affumicata",
+    "alternative": "paprika dolce più un pizzico di peperoncino"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 427,
+  "slug": "broccoli-gratinati-con-besciamella-leggera",
+  "title": "Broccoli gratinati con besciamella leggera",
+  "category": "contorni",
+  "description": "Broccoli teneri avvolti da una besciamella leggera e gratinati con parmigiano: il classico contorno che piace a tutti.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Broccoli",
+    "note": "cimette",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "parzialmente scremato",
+    "qty": 400,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per la besciamella",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noce moscata",
+    "note": "grattugiata",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "per la pirofila",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Sbollenta i broccoli",
+    "text": "Cuoci le cimette in acqua salata bollente per 4 minuti: devono restare sode. Scolale e raffreddale subito sotto l'acqua fredda.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Prepara la besciamella",
+    "text": "Sciogli il burro, unisci la farina e cuoci 1 minuto mescolando. Versa il latte freddo a filo e cuoci 5-6 minuti finché vela il cucchiaio. Sala e aggiungi noce moscata.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Assembla",
+    "text": "Ungi la pirofila con l'olio, disponi i broccoli, copri con la besciamella e spolvera con il parmigiano.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Gratina",
+    "text": "Cuoci a 200 °C statico per 15-18 minuti, poi 3 minuti sotto il grill per la crosticina dorata.",
+    "timerMinutes": 21
+   }
+  ],
+  "notes": "Per una versione più ricca aggiungi 100 g di prosciutto cotto a dadini tra i broccoli (non sarà più vegetariana). Si conserva 2 giorni in frigo.",
+  "tags": [
+   "vegetariano",
+   "forno",
+   "contorno",
+   "gratinato"
+  ],
+  "kcalPerServing": 260,
+  "proteinPerServing": 14,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Broccoli",
+    "alternative": "cavolfiore o broccolo romanesco"
+   },
+   {
+    "ingredient": "Latte",
+    "alternative": "bevanda di soia non zuccherata"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 428,
+  "slug": "frittata-di-verdure-al-forno",
+  "title": "Frittata di verdure al forno",
+  "category": "secondi",
+  "description": "Frittata alta e morbida con zucchine, peperoni e spinaci, cotta in forno senza girarla: buona calda, tiepida o in panino.",
+  "baseServings": 4,
+  "totalMinutes": 45,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 8,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "circa 200 g, a dadini",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoni",
+    "note": "rosso, a dadini",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Spinaci",
+    "note": "freschi",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "piccola, affettata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "",
+    "qty": 60,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci le verdure",
+    "text": "Rosola la cipolla in 15 g di olio per 3 minuti, aggiungi peperone e zucchina e cuoci 8 minuti. Unisci gli spinaci e falli appassire 2 minuti; sala e lascia intiepidire.",
+    "timerMinutes": 13
+   },
+   {
+    "title": "Sbatti le uova",
+    "text": "Sbatti uova, latte, parmigiano, sale e pepe senza montarle troppo.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Unisci",
+    "text": "Mescola le verdure alle uova e versa in una pirofila da 24 cm unta con l'olio rimasto.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Inforna",
+    "text": "Cuoci a 180 °C statico per 22-25 minuti, finché il centro è appena rappreso. Riposa 5 minuti prima di tagliare.",
+    "timerMinutes": 25
+   }
+  ],
+  "notes": "In frigo dura 3 giorni: perfetta per meal prep e panini post-turno. Cambia verdure con la stagione, ma cuocile sempre prima per non annacquare le uova.",
+  "tags": [
+   "vegetariano",
+   "forno",
+   "proteico",
+   "meal prep"
+  ],
+  "kcalPerServing": 330,
+  "proteinPerServing": 22,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Spinaci",
+    "alternative": "bietole o cime di rapa sbollentate"
+   },
+   {
+    "ingredient": "Parmigiano grattugiato",
+    "alternative": "pecorino dolce o scamorza a dadini"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 429,
+  "slug": "torta-salata-porri-ricotta-e-timo",
+  "title": "Torta salata porri, ricotta e timo",
+  "category": "piatti_unici",
+  "description": "Sfoglia croccante, porri dolci e ricotta profumata al timo: una torta salata elegante da servire con un'insalata verde.",
+  "baseServings": 6,
+  "totalMinutes": 60,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pasta sfoglia",
+    "note": "rotolo rotondo da 230 g",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Porri",
+    "note": "circa 450 g, a rondelle",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ricotta vaccina",
+    "note": "scolata",
+    "qty": 350,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Timo fresco",
+    "note": "foglioline",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Stufa i porri",
+    "text": "Cuoci i porri in olio a fuoco dolce per 12-15 minuti con un pizzico di sale, finché sono morbidi e dolci. Fai intiepidire.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Prepara il ripieno",
+    "text": "Mescola ricotta, uova, parmigiano, timo, sale e pepe, poi incorpora i porri.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Fodera lo stampo",
+    "text": "Stendi la sfoglia in una tortiera da 26 cm con la sua carta, bucherella il fondo e versa il ripieno livellandolo.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Inforna",
+    "text": "Cuoci a 190 °C statico, nella parte bassa del forno, per 30-35 minuti finché la sfoglia è dorata anche sotto. Riposa 10 minuti.",
+    "timerMinutes": 35
+   }
+  ],
+  "notes": "Si conserva 2-3 giorni in frigo e si scalda a 180 °C per 10 minuti per far tornare croccante la sfoglia. Buona anche a temperatura ambiente.",
+  "tags": [
+   "vegetariano",
+   "forno",
+   "torta salata"
+  ],
+  "kcalPerServing": 470,
+  "proteinPerServing": 16,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Porri",
+    "alternative": "cipolle bianche o scalogni"
+   },
+   {
+    "ingredient": "Timo fresco",
+    "alternative": "rosmarino tritato finissimo"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 430,
+  "slug": "quiche-ai-funghi-e-taleggio",
+  "title": "Quiche ai funghi e taleggio",
+  "category": "piatti_unici",
+  "description": "Base friabile e ripieno cremoso di funghi trifolati e taleggio fondente: una quiche ricca, da cena con insalata amara.",
+  "baseServings": 6,
+  "totalMinutes": 75,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pasta brisée",
+    "note": "rotolo da 230 g",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Funghi champignon",
+    "note": "a fettine",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Taleggio",
+    "note": "senza crosta, a dadini",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Panna fresca",
+    "note": "",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Trifola i funghi",
+    "text": "Rosola l'aglio in olio, aggiungi i funghi a fuoco vivo e cuoci 10-12 minuti finché l'acqua evapora e sono dorati. Sala alla fine, unisci il prezzemolo e fai intiepidire.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Prepara la base",
+    "text": "Fodera una tortiera da 26 cm con la brisée, bucherella il fondo e cuoci in bianco a 190 °C per 10 minuti con pesi o fagioli secchi.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Prepara la crema",
+    "text": "Sbatti uova, panna, latte, sale e pepe.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Assembla e inforna",
+    "text": "Distribuisci funghi e taleggio sulla base, versa la crema e cuoci a 180 °C statico per 30-35 minuti, finché il centro è appena tremolante. Riposa 10 minuti.",
+    "timerMinutes": 35
+   }
+  ],
+  "notes": "Con funghi porcini surgelati (300 g) diventa più intensa: saltali finché sono ben asciutti. In frigo dura 3 giorni.",
+  "tags": [
+   "vegetariano",
+   "forno",
+   "torta salata",
+   "funghi"
+  ],
+  "kcalPerServing": 560,
+  "proteinPerServing": 19,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Taleggio",
+    "alternative": "fontina o gorgonzola dolce"
+   },
+   {
+    "ingredient": "Funghi champignon",
+    "alternative": "funghi misti o porcini"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 431,
+  "slug": "hummus-di-fagioli-cannellini-e-rosmarino",
+  "title": "Hummus di fagioli cannellini e rosmarino",
+  "category": "antipasti",
+  "description": "Crema vellutata di cannellini, tahina e rosmarino: più delicata dell'hummus classico, perfetta con verdure crude e pane tostato.",
+  "baseServings": 4,
+  "totalMinutes": 15,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fagioli cannellini cotti",
+    "note": "scolati e sciacquati",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Tahina",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino fresco",
+    "note": "aghi tritati finissimi",
+    "qty": 3,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio piccolo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "più un filo per servire",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "fredda, da regolare",
+    "qty": 60,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Paprika dolce",
+    "note": "per servire",
+    "qty": 1,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Frulla la base",
+    "text": "Metti nel mixer cannellini, tahina, succo di limone, aglio, rosmarino e sale. Frulla 1 minuto.",
+    "timerMinutes": 1
+   },
+   {
+    "title": "Rendi vellutato",
+    "text": "Con il mixer in funzione aggiungi l'olio a filo e poi l'acqua fredda poco alla volta, frullando 2-3 minuti finché è liscio e spumoso.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Assaggia e servi",
+    "text": "Regola di sale e limone, stendi in un piatto creando un solco con il cucchiaio, completa con paprika e un filo d'olio.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "In frigo, coperto con un filo d'olio, dura 4 giorni. Servilo con carote, sedano, finocchi e focaccia calda.",
+  "tags": [
+   "vegetariano",
+   "antipasto",
+   "veloce",
+   "senza cottura"
+  ],
+  "kcalPerServing": 290,
+  "proteinPerServing": 11,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Fagioli cannellini cotti",
+    "alternative": "ceci cotti o fagioli borlotti"
+   },
+   {
+    "ingredient": "Tahina",
+    "alternative": "burro di mandorle o yogurt greco"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 432,
+  "slug": "falafel-al-forno-con-salsa-yogurt-e-insalata",
+  "title": "Falafel al forno con salsa yogurt e insalata",
+  "category": "piatti_unici",
+  "description": "Falafel speziati e croccanti fuori, morbidi dentro, cotti in forno e serviti con salsa yogurt, insalata e pita calda.",
+  "baseServings": 4,
+  "totalMinutes": 55,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Ceci secchi",
+    "note": "ammollati 12 ore, non cotti",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "piccola",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Coriandolo fresco",
+    "note": "oppure altro prezzemolo",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cumino in polvere",
+    "note": "",
+    "qty": 2,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina di ceci",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt greco",
+    "note": "per la salsa",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Insalata mista",
+    "note": "",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodorini",
+    "note": "a metà",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pane pita",
+    "note": "da scaldare",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 35,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Frulla l'impasto",
+    "text": "Scola bene i ceci ammollati e frullali con cipolla, erbe, aglio, cumino e sale a impulsi: deve restare granuloso, non una crema.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Riposa",
+    "text": "Unisci la farina di ceci e lascia riposare in frigo 20 minuti: si compatterà.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Forma e inforna",
+    "text": "Forma 16 polpettine schiacciate, disponile su teglia con carta forno, spennellale con l'olio e cuoci a 200 °C statico per 22-25 minuti, girandole a metà.",
+    "timerMinutes": 25
+   },
+   {
+    "title": "Prepara salsa e insalata",
+    "text": "Mescola yogurt, succo di limone e sale. Condisci insalata e pomodorini con un pizzico di sale.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Servi",
+    "text": "Scalda le pita 2 minuti in forno e servi falafel, salsa e insalata per farcire a piacere.",
+    "timerMinutes": 2
+   }
+  ],
+  "notes": "L'impasto crudo si conserva 2 giorni in frigo; i falafel cotti si scaldano in forno a 190 °C per 8 minuti. Non usare ceci in scatola: si sfaldano.",
+  "tags": [
+   "vegetariano",
+   "forno",
+   "etnica",
+   "proteico"
+  ],
+  "kcalPerServing": 620,
+  "proteinPerServing": 24,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Farina di ceci",
+    "alternative": "farina 00 o pangrattato"
+   },
+   {
+    "ingredient": "Yogurt greco",
+    "alternative": "salsa tahina e limone"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 433,
+  "slug": "spezzatino-di-manzo-con-patate-in-pentola-a-pressione",
+  "title": "Spezzatino di manzo con patate in pentola a pressione",
+  "category": "secondi",
+  "description": "Manzo tenerissimo in un sugo denso e patate che assorbono tutto il sapore: il comfort food invernale, in metà tempo.",
+  "baseServings": 4,
+  "totalMinutes": 75,
+  "pressureMinutes": 37,
+  "pressureNote": "37 minuti dal fischio in due tempi: 30 per la carne, poi 7 dopo aver aggiunto le patate; sfiato rapido a ogni apertura.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Manzo per spezzatino",
+    "note": "a cubi da 4 cm",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a tocchi grandi",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a rondelle spesse",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "costa, a pezzetti",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino rosso",
+    "note": "",
+    "qty": 120,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di carne",
+    "note": "caldo",
+    "qty": 250,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare la carne",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "rametti",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola la carne",
+    "text": "Infarina leggermente i cubi di manzo e rosolali in olio ben caldo in due riprese, 4-5 minuti per parte, finché sono ben dorati. Mettili da parte.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Prepara il fondo",
+    "text": "Nella stessa pentola appassisci cipolla, carote e sedano per 5 minuti. Sfuma con il vino e lascia evaporare l'alcol.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Cottura a pressione della carne",
+    "text": "Rimetti la carne con passata, brodo e rosmarino: il liquido deve arrivare a metà carne, senza superare metà pentola da 5 litri. Chiudi, porta a pressione e cuoci 30 minuti DAL FISCHIO a fuoco basso. Sfiata rapidamente.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Aggiungi le patate",
+    "text": "Apri, unisci le patate e sala. Richiudi, riporta a pressione e cuoci altri 7 minuti DAL FISCHIO, poi sfiata rapidamente.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Riduci il sugo",
+    "text": "Se il sugo è lento, fai bollire scoperto 3-5 minuti mescolando. Regola di sale e pepe e servi caldo.",
+    "timerMinutes": 5
+   }
+  ],
+  "notes": "In frigo dura 3 giorni ed è ancora più buono il giorno dopo; si congela bene senza patate, da aggiungere fresche allo scongelamento.",
+  "tags": [
+   "pentola a pressione",
+   "secondo",
+   "invernale",
+   "meal prep"
+  ],
+  "kcalPerServing": 680,
+  "proteinPerServing": 52,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Manzo per spezzatino",
+    "alternative": "muscolo o cappello del prete"
+   },
+   {
+    "ingredient": "Vino rosso",
+    "alternative": "brodo con un cucchiaio di aceto"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 434,
+  "slug": "pollo-in-umido-con-peperoni-in-pentola-a-pressione",
+  "title": "Pollo in umido con peperoni in pentola a pressione",
+  "category": "secondi",
+  "description": "Pollo morbido e peperoni dolci in un sugo ristretto da scarpetta: un secondo casalingo pronto in fretta, senza asciugare la carne.",
+  "baseServings": 4,
+  "totalMinutes": 50,
+  "pressureMinutes": 17,
+  "pressureNote": "17 minuti dal fischio in due tempi: 12 per il pollo, poi 5 dopo aver aggiunto i peperoni; sfiato rapido a ogni apertura.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pollo a pezzi",
+    "note": "cosce e sovracosce con pelle",
+    "qty": 1000,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoni",
+    "note": "rossi e gialli, a falde larghe",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "affettata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Origano secco",
+    "note": "",
+    "qty": 1,
+    "unit": "cucchiai"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola il pollo",
+    "text": "Sala il pollo e rosolalo in olio ben caldo dalla parte della pelle per 6-7 minuti, poi giralo per altri 3 minuti. Mettilo da parte.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Prepara il fondo",
+    "text": "Nella stessa pentola appassisci cipolla e aglio per 4 minuti, sfuma con il vino bianco e lascia evaporare.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Cottura a pressione",
+    "text": "Rimetti il pollo con la passata e l'origano, senza superare metà pentola da 5 litri. Chiudi, porta a pressione e cuoci 12 minuti DAL FISCHIO a fuoco basso. Sfiata rapidamente.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Aggiungi i peperoni",
+    "text": "Apri, unisci i peperoni a falde larghe e richiudi: altri 5 minuti DAL FISCHIO, poi sfiato rapido. Così restano dolci ma non si disfano.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Riduci e servi",
+    "text": "Fai restringere il sugo scoperto 3-4 minuti, regola di sale e pepe e servi con pane o polenta.",
+    "timerMinutes": 4
+   }
+  ],
+  "notes": "Se usi solo petto di pollo riduci la prima cottura a 8 minuti dal fischio. In frigo dura 2 giorni; togli la pelle per una versione più leggera.",
+  "tags": [
+   "pentola a pressione",
+   "secondo",
+   "pollo"
+  ],
+  "kcalPerServing": 590,
+  "proteinPerServing": 48,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Pollo a pezzi",
+    "alternative": "cosce di tacchino a pezzi"
+   },
+   {
+    "ingredient": "Peperoni",
+    "alternative": "zucchine a tocchi grossi"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 435,
+  "slug": "costine-di-maiale-con-crauti-in-pentola-a-pressione",
+  "title": "Costine di maiale con crauti in pentola a pressione",
+  "category": "secondi",
+  "description": "Costine tenere che si staccano dall'osso, cotte con crauti aciduli e ginepro: un piatto robusto in stile alpino, senza ore di forno.",
+  "baseServings": 4,
+  "totalMinutes": 60,
+  "pressureMinutes": 28,
+  "pressureNote": "28 minuti dal fischio a fuoco basso, poi sfiato naturale di 10 minuti prima di aprire.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Costine di maiale",
+    "note": "tagliate a pezzi",
+    "qty": 1200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Crauti",
+    "note": "scolati, sciacquati se troppo acidi",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "affettata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Mele",
+    "note": "a spicchi, per smorzare l'acidità",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco",
+    "note": "",
+    "qty": 120,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di carne",
+    "note": "caldo",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Bacche di ginepro",
+    "note": "schiacciate",
+    "qty": 6,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola le costine",
+    "text": "Sala e pepa le costine e rosolale in olio ben caldo 4-5 minuti per parte, finché sono dorate. Metti da parte.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Prepara la base",
+    "text": "Appassisci la cipolla nella stessa pentola per 4 minuti, aggiungi crauti, mela, ginepro e alloro e sfuma con il vino.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Cottura a pressione",
+    "text": "Adagia le costine sui crauti, versa il brodo senza superare metà pentola da 5 litri. Chiudi, porta a pressione e cuoci 28 minuti DAL FISCHIO a fuoco basso. Lascia sfiatare naturalmente 10 minuti, poi apri.",
+    "timerMinutes": 38
+   },
+   {
+    "title": "Servi",
+    "text": "Regola di sale e pepe e servi le costine sui crauti con il loro fondo. Ottime con purè o polenta.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "I crauti già cotti in busta vanno bene: riduci il brodo a 150 ml. In frigo dura 3 giorni e si scalda dolcemente coperto.",
+  "tags": [
+   "pentola a pressione",
+   "secondo",
+   "trentino",
+   "invernale"
+  ],
+  "kcalPerServing": 720,
+  "proteinPerServing": 46,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Costine di maiale",
+    "alternative": "stinco di maiale a pezzi"
+   },
+   {
+    "ingredient": "Crauti",
+    "alternative": "cavolo cappuccio affettato con 2 cucchiai di aceto"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 436,
+  "slug": "brasato-di-vitello-in-pentola-a-pressione",
+  "title": "Brasato di vitello in pentola a pressione",
+  "category": "secondi",
+  "description": "Brasato morbido e profumato al vino, con verdure che diventano una salsa vellutata: da affettare e servire con polenta o purè.",
+  "baseServings": 6,
+  "totalMinutes": 85,
+  "pressureMinutes": 45,
+  "pressureNote": "45 minuti dal fischio a fuoco basso, poi sfiato naturale di 10 minuti prima di aprire.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Vitello per brasato",
+    "note": "un pezzo unico, es. cappello del prete",
+    "qty": 1200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolle",
+    "note": "affettate",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a pezzi",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "coste, a pezzi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino rosso",
+    "note": "",
+    "qty": 300,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di carne",
+    "note": "caldo",
+    "qty": 300,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "rametti",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola la carne",
+    "text": "Asciuga e infarina leggermente il vitello, poi rosolalo in olio ben caldo 4-5 minuti per lato finché è ben sigillato. Metti da parte.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Prepara il fondo",
+    "text": "Appassisci cipolle, carote e sedano per 6 minuti, sfuma con il vino rosso e lascia evaporare l'alcol per 3 minuti.",
+    "timerMinutes": 9
+   },
+   {
+    "title": "Cottura a pressione",
+    "text": "Rimetti la carne con brodo, passata, alloro e rosmarino: il liquido deve arrivare a circa un terzo della carne, senza superare metà pentola da 5 litri. Chiudi, porta a pressione e cuoci 45 minuti DAL FISCHIO a fuoco basso. Lascia sfiatare naturalmente 10 minuti.",
+    "timerMinutes": 55
+   },
+   {
+    "title": "Prepara la salsa",
+    "text": "Togli la carne e tienila in caldo. Frulla le verdure con il fondo, poi fai restringere la salsa 5 minuti se serve; regola di sale.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Affetta e servi",
+    "text": "Affetta il brasato contro fibra, nappalo con la salsa calda e servi subito.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Ancora più buono il giorno dopo: conservalo affettato nella sua salsa fino a 3 giorni in frigo. Si congela bene in porzioni.",
+  "tags": [
+   "pentola a pressione",
+   "secondo",
+   "domenica",
+   "meal prep"
+  ],
+  "kcalPerServing": 620,
+  "proteinPerServing": 58,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Vitello per brasato",
+    "alternative": "manzo per brasato, stesso tempo"
+   },
+   {
+    "ingredient": "Vino rosso",
+    "alternative": "vino bianco secco"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 437,
+  "slug": "lenticchie-con-verdure-in-pentola-a-pressione",
+  "title": "Lenticchie con verdure in pentola a pressione",
+  "category": "piatti_unici",
+  "description": "Lenticchie cremose con carote, sedano e pomodoro: un piatto unico vegetariano economico, proteico e perfetto da preparare in quantità.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": 13,
+  "pressureNote": "13 minuti dal fischio a fuoco basso, poi sfiato rapido; sala solo a fine cottura.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Lenticchie secche",
+    "note": "piccole, sciacquate",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a dadini",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "coste, a dadini",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "",
+    "qty": 900,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara il soffritto",
+    "text": "Rosola cipolla, carote e sedano in olio per 5 minuti direttamente nella pentola a pressione.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Aggiungi lenticchie e liquidi",
+    "text": "Unisci lenticchie, passata, acqua e alloro. Non superare metà pentola da 5 litri: i legumi schiumano e gonfiano.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cottura a pressione",
+    "text": "Chiudi, porta a pressione e cuoci 13 minuti DAL FISCHIO a fuoco basso. Sfiata rapidamente per non sfaldarle.",
+    "timerMinutes": 13
+   },
+   {
+    "title": "Manteca e servi",
+    "text": "Togli l'alloro, sala solo ora, pepa e mescola: devono essere cremose ma con i chicchi interi. Se serve, fai bollire scoperto 2-3 minuti.",
+    "timerMinutes": 3
+   }
+  ],
+  "notes": "In frigo durano 4 giorni e si congelano benissimo in porzioni. Servile con pane tostato, riso o un uovo in camicia sopra.",
+  "tags": [
+   "pentola a pressione",
+   "vegetariano",
+   "piatto unico",
+   "meal prep",
+   "proteico"
+  ],
+  "kcalPerServing": 480,
+  "proteinPerServing": 24,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Lenticchie secche",
+    "alternative": "lenticchie rosse decorticate, 8 minuti dal fischio"
+   },
+   {
+    "ingredient": "Passata di pomodoro",
+    "alternative": "pomodorini schiacciati"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 438,
+  "slug": "zuppa-di-ceci-e-rosmarino-in-pentola-a-pressione",
+  "title": "Zuppa di ceci e rosmarino in pentola a pressione",
+  "category": "primi",
+  "description": "Ceci teneri in un brodo profumato di rosmarino e aglio, con una parte frullata per renderla cremosa: semplice e sostanziosa.",
+  "baseServings": 4,
+  "totalMinutes": 55,
+  "pressureMinutes": 28,
+  "pressureNote": "28 minuti dal fischio a fuoco basso per ceci ammollati, poi sfiato naturale di 10 minuti; sala a fine cottura.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Ceci secchi",
+    "note": "ammollati 12 ore",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a dadini",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "rametti",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "",
+    "qty": 1200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 35,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara il soffritto",
+    "text": "Rosola cipolla, carota e aglio in 25 g di olio per 5 minuti nella pentola a pressione.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Aggiungi ceci e liquidi",
+    "text": "Unisci i ceci scolati dall'ammollo, passata, acqua e rosmarino. Non superare metà pentola da 5 litri: i legumi schiumano.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cottura a pressione",
+    "text": "Chiudi, porta a pressione e cuoci 28 minuti DAL FISCHIO a fuoco basso. Lascia sfiatare naturalmente 10 minuti, poi apri.",
+    "timerMinutes": 38
+   },
+   {
+    "title": "Rendi cremosa",
+    "text": "Togli il rosmarino, frulla due mestoli di zuppa e rimescola. Sala, pepa e completa con i 10 g di olio rimasti a crudo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "In frigo dura 4 giorni; si congela in porzioni fino a 3 mesi. Con pasta corta cotta a parte diventa una pasta e ceci completa.",
+  "tags": [
+   "pentola a pressione",
+   "vegetariano",
+   "zuppa",
+   "meal prep"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 20,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Ceci secchi",
+    "alternative": "ceci in scatola scolati, 8 minuti dal fischio"
+   },
+   {
+    "ingredient": "Rosmarino",
+    "alternative": "salvia o alloro"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 439,
+  "slug": "zuppa-di-cavolo-nero-patate-e-cannellini-in-pentola-a-pressione",
+  "title": "Zuppa di cavolo nero, patate e cannellini in pentola a pressione",
+  "category": "primi",
+  "description": "Zuppa rustica toscana con cavolo nero, patate e cannellini cremosi: densa, scura e perfetta con pane tostato strofinato d'aglio.",
+  "baseServings": 4,
+  "totalMinutes": 65,
+  "pressureMinutes": 26,
+  "pressureNote": "26 minuti dal fischio in due tempi: 18 per i cannellini ammollati, poi 8 dopo aver aggiunto patate e cavolo nero; sfiato rapido a ogni apertura.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fagioli cannellini secchi",
+    "note": "ammollati 12 ore",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cavolo nero",
+    "note": "foglie senza costa centrale, a strisce",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a cubi",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a dadini",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "",
+    "qty": 1100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 35,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara il soffritto",
+    "text": "Rosola cipolla, carota e aglio in 25 g di olio per 5 minuti nella pentola a pressione.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Cuoci i fagioli",
+    "text": "Aggiungi cannellini scolati, passata e acqua, senza superare metà pentola da 5 litri. Chiudi, porta a pressione e cuoci 18 minuti DAL FISCHIO a fuoco basso. Sfiata rapidamente.",
+    "timerMinutes": 18
+   },
+   {
+    "title": "Aggiungi verdure e patate",
+    "text": "Apri, unisci patate e cavolo nero e sala. Richiudi, riporta a pressione e cuoci altri 8 minuti DAL FISCHIO, poi sfiato rapido.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Riposa e servi",
+    "text": "Lascia riposare 5 minuti, schiaccia qualche patata per addensare e completa con i 10 g di olio rimasti a crudo e pepe.",
+    "timerMinutes": 5
+   }
+  ],
+  "notes": "Il giorno dopo è ancora più buona; in frigo dura 4 giorni. Per la versione ribollita, cuocila il giorno dopo con pane raffermo a strati.",
+  "tags": [
+   "pentola a pressione",
+   "vegetariano",
+   "zuppa",
+   "toscana",
+   "meal prep"
+  ],
+  "kcalPerServing": 500,
+  "proteinPerServing": 19,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Fagioli cannellini secchi",
+    "alternative": "cannellini in scatola, aggiunti con le patate"
+   },
+   {
+    "ingredient": "Cavolo nero",
+    "alternative": "cavolo riccio o verza"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 440,
+  "slug": "risotto-ai-funghi-in-pentola-a-pressione",
+  "title": "Risotto ai funghi in pentola a pressione",
+  "category": "primi",
+  "description": "Risotto cremoso ai funghi in pochi minuti dal fischio, mantecato con burro e parmigiano: la scorciatoia che non si sente.",
+  "baseServings": 4,
+  "totalMinutes": 30,
+  "pressureMinutes": 7,
+  "pressureNote": "7 minuti dal fischio a fuoco basso, poi sfiato rapido e mantecatura immediata.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Riso Carnaroli",
+    "note": "",
+    "qty": 320,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Funghi champignon",
+    "note": "a fettine",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "piccola, tritata fine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 750,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "freddo, per mantecare",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Salta i funghi",
+    "text": "Rosola i funghi in olio a fuoco vivo per 6-8 minuti finché l'acqua evapora e sono dorati. Sala alla fine e metti da parte metà per guarnire.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Tosta il riso",
+    "text": "Nella stessa pentola appassisci la cipolla 3 minuti, aggiungi il riso e tostalo 2 minuti mescolando. Sfuma con il vino e lascia evaporare.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Cottura a pressione",
+    "text": "Versa il brodo caldo e i funghi non tenuti da parte, mescola una volta. Chiudi, porta a pressione e cuoci 7 minuti DAL FISCHIO a fuoco basso. Sfiata rapidamente.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Manteca",
+    "text": "Apri e mescola energicamente 1-2 minuti: se è asciutto aggiungi un mestolo di brodo caldo. Fuori dal fuoco incorpora burro freddo e parmigiano, copri e riposa 2 minuti.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Servi",
+    "text": "Servi all'onda con i funghi tenuti da parte, prezzemolo e pepe.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Con 200 g di porcini surgelati al posto di metà champignon diventa più intenso. Va mangiato subito: il risotto non aspetta.",
+  "tags": [
+   "pentola a pressione",
+   "vegetariano",
+   "primo",
+   "funghi",
+   "veloce"
+  ],
+  "kcalPerServing": 640,
+  "proteinPerServing": 16,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Riso Carnaroli",
+    "alternative": "riso Arborio"
+   },
+   {
+    "ingredient": "Funghi champignon",
+    "alternative": "funghi misti o porcini"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 441,
+  "slug": "orzotto-con-verdure-in-pentola-a-pressione",
+  "title": "Orzotto con verdure in pentola a pressione",
+  "category": "primi",
+  "description": "Orzo perlato cremoso come un risotto, con zucchine, carote e piselli: saporito, ricco di fibre e senza stare a mescolare.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": 18,
+  "pressureNote": "18 minuti dal fischio a fuoco basso, poi sfiato rapido; piselli aggiunti a pentola aperta.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Orzo perlato",
+    "note": "sciacquato",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "a dadini",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a dadini",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Piselli surgelati",
+    "note": "",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 900,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "per mantecare",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara le verdure",
+    "text": "Rosola cipolla, carote e zucchina in olio per 6 minuti nella pentola a pressione.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Tosta l'orzo",
+    "text": "Aggiungi l'orzo sciacquato e tostalo 2 minuti mescolando, finché i chicchi sono lucidi.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Cottura a pressione",
+    "text": "Versa il brodo caldo, mescola e chiudi senza superare i due terzi della pentola da 5 litri. Porta a pressione e cuoci 18 minuti DAL FISCHIO a fuoco basso. Sfiata rapidamente.",
+    "timerMinutes": 18
+   },
+   {
+    "title": "Aggiungi i piselli",
+    "text": "Apri, unisci i piselli e cuoci scoperto 3 minuti mescolando: l'orzotto deve risultare cremoso e all'onda.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Manteca e servi",
+    "text": "Fuori dal fuoco incorpora burro e parmigiano, regola di sale e pepe e servi subito.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "In frigo dura 3 giorni: scaldalo con un po' di brodo o acqua mescolando. Ottimo anche con funghi o zucca al posto delle zucchine.",
+  "tags": [
+   "pentola a pressione",
+   "vegetariano",
+   "primo",
+   "meal prep"
+  ],
+  "kcalPerServing": 580,
+  "proteinPerServing": 17,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Orzo perlato",
+    "alternative": "farro perlato, stesso tempo"
+   },
+   {
+    "ingredient": "Piselli surgelati",
+    "alternative": "fagiolini a pezzetti"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 442,
+  "slug": "polenta-con-salsiccia-in-pentola-a-pressione",
+  "title": "Polenta con salsiccia in pentola a pressione",
+  "category": "piatti_unici",
+  "description": "Polenta morbida e senza grumi dalla pentola a pressione, coperta da salsiccia rosolata in un sugo di pomodoro ristretto.",
+  "baseServings": 4,
+  "totalMinutes": 45,
+  "pressureMinutes": 13,
+  "pressureNote": "13 minuti dal fischio a fuoco bassissimo, poi sfiato naturale di 10 minuti senza aprire.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Farina di mais per polenta",
+    "note": "bramata",
+    "qty": 280,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "per la polenta",
+    "qty": 1200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsiccia di maiale",
+    "note": "a pezzi da 4-5 cm",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "affettata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino bianco",
+    "note": "",
+    "qty": 80,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "per mantecare la polenta",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola la salsiccia",
+    "text": "Rosola i pezzi di salsiccia in olio in una padella larga 6-8 minuti, finché sono dorati. Toglili e appassisci la cipolla nel fondo per 4 minuti.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Prepara il sugo",
+    "text": "Sfuma con il vino, aggiungi la passata, rimetti la salsiccia e cuoci a fuoco dolce 15 minuti, finché il sugo è ristretto. Sala poco: la salsiccia è già saporita.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Cuoci la polenta a pressione",
+    "text": "Porta a bollore l'acqua salata nella pentola a pressione, versa la farina a pioggia mescolando con una frusta. Chiudi, porta a pressione e cuoci 13 minuti DAL FISCHIO a fuoco bassissimo. Lascia sfiatare naturalmente 10 minuti senza aprire: la polenta finisce di gonfiarsi e non schizza.",
+    "timerMinutes": 23
+   },
+   {
+    "title": "Manteca e servi",
+    "text": "Apri, mescola energicamente incorporando burro e parmigiano. Servi la polenta morbida con la salsiccia e il suo sugo sopra.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "La polenta avanzata si rassoda: tagliala a fette e grigliala il giorno dopo. Non riempire la pentola oltre metà: la polenta schiuma.",
+  "tags": [
+   "pentola a pressione",
+   "piatto unico",
+   "trentino",
+   "invernale"
+  ],
+  "kcalPerServing": 780,
+  "proteinPerServing": 34,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Salsiccia di maiale",
+    "alternative": "luganega o salsiccia di tacchino"
+   },
+   {
+    "ingredient": "Farina di mais per polenta",
+    "alternative": "polenta istantanea, senza pressione"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 443,
+  "slug": "brodo-di-manzo-in-pentola-a-pressione",
+  "title": "Brodo di manzo in pentola a pressione",
+  "category": "basi",
+  "description": "Brodo limpido e saporito, pronto in metà tempo: perfetto per tortellini, risotti e minestre, da congelare a porzioni.",
+  "baseServings": 8,
+  "totalMinutes": 85,
+  "pressureMinutes": 50,
+  "pressureNote": "50 minuti dal fischio, poi 15 minuti di calo naturale della pressione prima di sfiatare e filtrare.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Manzo per brodo",
+    "note": "biancostato o muscolo, in un pezzo",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Osso di manzo",
+    "note": "con midollo, facoltativo ma dà corpo",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "pelate, a pezzi",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "a pezzi, con le foglie",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "sbucciata, a metà",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodoro",
+    "note": "maturo, a metà",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "un mazzetto legato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero in grani",
+    "note": "leggermente schiacciato",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "fredda",
+    "qty": 2500,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "da aggiungere a fine cottura",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara carne e verdure",
+    "text": "Metti nella pentola da 5 litri carne, osso, verdure, prezzemolo, alloro e pepe. Copri con l'acqua fredda senza superare i due terzi della pentola.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Porta a pressione",
+    "text": "Chiudi il coperchio, porta a pressione a fiamma alta e, dal fischio, abbassa la fiamma al minimo che mantiene la pressione.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci dal fischio",
+    "text": "Cuoci 50 minuti dal fischio. Non aprire e non spostare la valvola durante la cottura.",
+    "timerMinutes": 50
+   },
+   {
+    "title": "Sfiata e filtra",
+    "text": "Spegni e lascia calare la pressione da sola per 15 minuti, poi sfiata il resto. Filtra il brodo con un colino fine e sala solo ora.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Sgrassa e conserva",
+    "text": "Lascia raffreddare, togli il grasso solidificato in superficie e dividi in contenitori da 500 ml.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Si conserva 3 giorni in frigo o 3 mesi in freezer. La carne lessa è ottima a fette con salsa verde o mostarda.",
+  "tags": [
+   "pentola a pressione",
+   "basi",
+   "meal prep",
+   "brodo"
+  ],
+  "kcalPerServing": 90,
+  "proteinPerServing": 8,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Manzo per brodo",
+    "alternative": "Gallina o pollo intero a pezzi, per un brodo più delicato"
+   },
+   {
+    "ingredient": "Osso di manzo",
+    "alternative": "Omettilo e aumenta la carne di 200 g"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 444,
+  "slug": "fagioli-borlotti-con-cotiche-in-pentola-a-pressione",
+  "title": "Fagioli borlotti con cotiche in pentola a pressione",
+  "category": "secondi",
+  "description": "Fagioli cremosi e cotiche morbide in un sugo denso al pomodoro: il piatto rustico che scalda davvero, con pane tostato accanto.",
+  "baseServings": 4,
+  "totalMinutes": 70,
+  "pressureMinutes": 28,
+  "pressureNote": "28 minuti dal fischio, poi 10 minuti di calo naturale della pressione; sala solo alla fine.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fagioli borlotti secchi",
+    "note": "ammollati 12 ore e scolati",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cotiche di maiale",
+    "note": "già pulite, a strisce larghe",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata fine",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a dadini",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "a dadini",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi schiacciati",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "facoltativo",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "a fine cottura",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "calda, a coprire appena",
+    "qty": 800,
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Sbollenta le cotiche",
+    "text": "Copri le cotiche con acqua fredda, porta a bollore e cuoci 10 minuti, poi scolale: toglie l'eccesso di grasso e impurità.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Soffriggi",
+    "text": "Nella pentola a pressione scalda l'olio e soffriggi cipolla, carota, sedano e aglio 5 minuti a fuoco medio.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Unisci tutto",
+    "text": "Aggiungi cotiche, fagioli scolati, passata, alloro, peperoncino e acqua calda fino a coprire appena. Non superare metà pentola: i legumi schiumano.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci dal fischio",
+    "text": "Chiudi, porta a pressione e cuoci 28 minuti dal fischio a fiamma bassa.",
+    "timerMinutes": 28
+   },
+   {
+    "title": "Sfiata e aggiusta",
+    "text": "Lascia calare la pressione da sola 10 minuti, apri, sala e fai restringere scoperto 5 minuti se il sugo è lento. Servi con un filo d'olio a crudo.",
+    "timerMinutes": 10
+   }
+  ],
+  "notes": "L'ammollo di 12 ore non è conteggiato nei tempi. Ancora più buoni il giorno dopo; si congelano bene fino a 2 mesi.",
+  "tags": [
+   "pentola a pressione",
+   "secondi",
+   "legumi",
+   "rustico"
+  ],
+  "kcalPerServing": 620,
+  "proteinPerServing": 32,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Fagioli borlotti secchi",
+    "alternative": "Fagioli cannellini secchi, stessi tempi"
+   },
+   {
+    "ingredient": "Cotiche di maiale",
+    "alternative": "Pancetta tesa a cubetti, rosolata col soffritto"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 445,
+  "slug": "vellutata-di-porri-e-patate-in-pentola-a-pressione",
+  "title": "Vellutata di porri e patate in pentola a pressione",
+  "category": "primi",
+  "description": "Vellutata setosa e delicata, pronta in mezz'ora: porri dolci, patate che legano e un cucchiaio di yogurt a finire.",
+  "baseServings": 4,
+  "totalMinutes": 30,
+  "pressureMinutes": 9,
+  "pressureNote": "9 minuti dal fischio, poi sfiato rapido e frullata a immersione.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Porri",
+    "note": "solo parte bianca e verde chiaro, a rondelle",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "pelate, a cubetti",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "a fettine",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "oppure olio",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per finire a crudo",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo vegetale",
+    "note": "caldo",
+    "qty": 900,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt greco",
+    "note": "per servire",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Erba cipollina",
+    "note": "tritata",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "macinato fresco",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Stufa i porri",
+    "text": "Nella pentola a pressione sciogli il burro e stufa porri e cipolla 5 minuti a fuoco dolce, senza farli colorire.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Aggiungi patate e brodo",
+    "text": "Unisci le patate e il brodo caldo. Mescola e porta quasi a bollore.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci dal fischio",
+    "text": "Chiudi, porta a pressione e cuoci 9 minuti dal fischio a fiamma bassa.",
+    "timerMinutes": 9
+   },
+   {
+    "title": "Sfiata e frulla",
+    "text": "Sfiata con cautela, apri e frulla a immersione fino a una crema liscia. Aggiusta di sale e pepe.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Servi",
+    "text": "Versa nelle ciotole con un cucchiaio di yogurt greco, erba cipollina e l'olio a crudo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Ottima anche fredda d'estate, allungata con poco brodo. In frigo dura 3 giorni; riscaldala senza farla bollire forte.",
+  "tags": [
+   "pentola a pressione",
+   "primi",
+   "vegetariano",
+   "vellutata"
+  ],
+  "kcalPerServing": 320,
+  "proteinPerServing": 9,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Porri",
+    "alternative": "Cipollotti, in uguale peso"
+   },
+   {
+    "ingredient": "Yogurt greco",
+    "alternative": "Panna fresca, 80 ml, per una versione più ricca"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 446,
+  "slug": "patate-e-fagiolini-in-pentola-a-pressione",
+  "title": "Patate e fagiolini in pentola a pressione",
+  "category": "contorni",
+  "description": "Il contorno più semplice, cotto al vapore in pochi minuti: patate tenere, fagiolini verdi e olio buono a crudo.",
+  "baseServings": 4,
+  "totalMinutes": 20,
+  "pressureMinutes": 6,
+  "pressureNote": "6 minuti dal fischio, poi sfiato immediato per mantenere i fagiolini verdi.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "pelate, a pezzi regolari",
+    "qty": 700,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Fagiolini",
+    "note": "spuntati, interi o a metà",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio, facoltativo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "a crudo, di qualità",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo, facoltativo",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "per il vapore",
+    "qty": 250,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara il cestello",
+    "text": "Versa l'acqua nella pentola da 5 litri e inserisci il cestello per la cottura a vapore.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Disponi le verdure",
+    "text": "Metti le patate nel cestello e sopra i fagiolini con l'aglio. Sala leggermente.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci dal fischio",
+    "text": "Chiudi, porta a pressione e cuoci 6 minuti dal fischio a fiamma bassa.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Sfiata e condisci",
+    "text": "Sfiata subito per fermare la cottura, rovescia in una ciotola e condisci con olio, prezzemolo e succo di limone. Servi tiepido.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Perfette anche fredde in insalata con tonno e uova sode il giorno dopo. Se le patate sono piccole e intere, aggiungi 2 minuti.",
+  "tags": [
+   "pentola a pressione",
+   "contorni",
+   "vegetariano",
+   "veloce"
+  ],
+  "kcalPerServing": 260,
+  "proteinPerServing": 6,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Fagiolini",
+    "alternative": "Broccoli a cimette, stessi tempi"
+   },
+   {
+    "ingredient": "Patate",
+    "alternative": "Patate novelle con la buccia, ben lavate"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 447,
+  "slug": "pere-speziate-in-pentola-a-pressione",
+  "title": "Pere speziate in pentola a pressione",
+  "category": "dolci",
+  "description": "Pere intere morbide in uno sciroppo di vino, cannella e chiodi di garofano: dessert elegante con quasi zero fatica.",
+  "baseServings": 4,
+  "totalMinutes": 25,
+  "pressureMinutes": 6,
+  "pressureNote": "6 minuti dal fischio, poi 5 minuti di calo naturale e riduzione dello sciroppo a pentola aperta.",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pere",
+    "note": "sode, tipo Kaiser o Abate, pelate con il picciolo",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vino rosso",
+    "note": "oppure succo d'uva per la versione analcolica",
+    "qty": 400,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero",
+    "note": "",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cannella",
+    "note": "stecca",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Chiodi di garofano",
+    "note": "",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "scorza a strisce e succo",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt greco",
+    "note": "per servire, facoltativo",
+    "qty": 200,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara lo sciroppo",
+    "text": "Nella pentola a pressione unisci vino, acqua, zucchero, cannella, chiodi di garofano e scorza di limone. Scalda mescolando finché lo zucchero si scioglie.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Aggiungi le pere",
+    "text": "Disponi le pere in piedi nello sciroppo e irrorale con il succo di limone.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci dal fischio",
+    "text": "Chiudi, porta a pressione e cuoci 6 minuti dal fischio a fiamma bassa: devono restare intere e tenere.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Sfiata e restringi",
+    "text": "Lascia calare la pressione 5 minuti, apri, solleva le pere e fai restringere lo sciroppo scoperto 5 minuti finché vela il cucchiaio.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Servi",
+    "text": "Versa lo sciroppo caldo sulle pere e accompagna con yogurt greco freddo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Si conservano 3 giorni in frigo nel loro sciroppo e sono ottime anche a temperatura ambiente. Se le pere sono molto mature, scendi a 4 minuti dal fischio.",
+  "tags": [
+   "pentola a pressione",
+   "dolci",
+   "vegetariano",
+   "frutta"
+  ],
+  "kcalPerServing": 280,
+  "proteinPerServing": 3,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Vino rosso",
+    "alternative": "Succo d'uva rossa, riducendo lo zucchero a 50 g"
+   },
+   {
+    "ingredient": "Pere",
+    "alternative": "Mele sode tipo Golden, pelate e a metà"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 448,
+  "slug": "uova-strapazzate-con-salmone-affumicato-e-pane-integrale",
+  "title": "Uova strapazzate con salmone affumicato e pane integrale",
+  "category": "piatti_unici",
+  "description": "Post-turno proteico in 15 minuti: uova cremose a fuoco dolce, salmone affumicato e pane integrale tostato.",
+  "baseServings": 2,
+  "totalMinutes": 15,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "a temperatura ambiente",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salmone affumicato",
+    "note": "a striscioline",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pane integrale",
+    "note": "4 fette",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "per la padella",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "o panna, per uova più cremose",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Erba cipollina",
+    "note": "tritata",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "poco, il salmone è già sapido",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Sbatti le uova",
+    "text": "Sbatti uova, latte, sale e pepe con una forchetta, senza montarle.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Tosta il pane",
+    "text": "Tosta le fette di pane integrale e tienile in caldo.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci dolcemente",
+    "text": "Sciogli il burro in padella antiaderente a fuoco basso, versa le uova e mescola lentamente con una spatola 3-4 minuti: toglile dal fuoco ancora lucide e cremose.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Assembla",
+    "text": "Distribuisci le uova sul pane, adagia sopra il salmone, qualche goccia di limone ed erba cipollina. Servi subito.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il segreto è il fuoco basso e toglierle prima che sembrino pronte: finiscono di cuocere col calore residuo.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "padella"
+  ],
+  "kcalPerServing": 480,
+  "proteinPerServing": 32,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Salmone affumicato",
+    "alternative": "Trota affumicata o bresaola a striscioline"
+   },
+   {
+    "ingredient": "Pane integrale",
+    "alternative": "Pane di segale o ai cereali"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 449,
+  "slug": "frittata-veloce-con-tonno-e-zucchine",
+  "title": "Frittata veloce con tonno e zucchine",
+  "category": "secondi",
+  "description": "Frittata alta e saporita con tonno e zucchine grattugiate: proteica, economica e pronta in meno di 20 minuti.",
+  "baseServings": 2,
+  "totalMinutes": 18,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Tonno in scatola",
+    "note": "sgocciolato, al naturale o sott'olio ben scolato",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "grattugiate e strizzate",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipollotto",
+    "note": "a rondelle",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per la padella",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara le zucchine",
+    "text": "Grattugia le zucchine, salale leggermente, lasciale 5 minuti e strizzale bene in un canovaccio: così la frittata non si annacqua.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Sbatti il composto",
+    "text": "Sbatti le uova con parmigiano, sale e pepe, poi unisci tonno sbriciolato, zucchine, cipollotto e prezzemolo.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci in padella",
+    "text": "Scalda l'olio in una padella da 20 cm, versa il composto, copri e cuoci a fuoco basso 7 minuti finché i bordi si staccano.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Gira e finisci",
+    "text": "Gira la frittata con un piatto e cuoci altri 3 minuti scoperta. Riposa 2 minuti prima di tagliare.",
+    "timerMinutes": 3
+   }
+  ],
+  "notes": "Buona anche fredda il giorno dopo, in panino o a cubetti nell'insalata. Non esagerare col sale: tonno e parmigiano sono già sapidi.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "padella"
+  ],
+  "kcalPerServing": 460,
+  "proteinPerServing": 38,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Tonno in scatola",
+    "alternative": "Salmone in scatola o sgombro"
+   },
+   {
+    "ingredient": "Zucchine",
+    "alternative": "Spinaci saltati e strizzati, 150 g"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 450,
+  "slug": "omelette-con-ricotta-spinaci-e-pomodorini",
+  "title": "Omelette con ricotta, spinaci e pomodorini",
+  "category": "secondi",
+  "description": "Omelette morbida ripiena di ricotta cremosa, spinaci e pomodorini saltati: leggera, proteica e pronta in un quarto d'ora.",
+  "baseServings": 2,
+  "totalMinutes": 15,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ricotta",
+    "note": "ben scolata",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Spinaci freschi",
+    "note": "lavati",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodorini",
+    "note": "a metà",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio, facoltativo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Salta le verdure",
+    "text": "In padella con metà olio e l'aglio salta pomodorini e spinaci 3 minuti, finché gli spinaci appassiscono. Sala e metti da parte.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Prepara la ricotta",
+    "text": "Mescola ricotta, parmigiano, sale e pepe fino a una crema.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci l'omelette",
+    "text": "Sbatti le uova con sale, versale nella padella calda con il resto dell'olio e cuoci a fuoco medio-basso 3 minuti, tirando i bordi verso il centro.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Farcisci e piega",
+    "text": "Quando la superficie è ancora lucida, distribuisci ricotta e verdure su metà omelette, piega a mezzaluna e lascia riposare 1 minuto prima di servire.",
+    "timerMinutes": 1
+   }
+  ],
+  "notes": "Per una versione più sostanziosa aggiungi una fetta di pane tostato a testa. La ricotta va scolata bene o bagna l'omelette.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "vegetariano",
+   "padella"
+  ],
+  "kcalPerServing": 430,
+  "proteinPerServing": 28,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Ricotta",
+    "alternative": "Fiocchi di latte o robiola"
+   },
+   {
+    "ingredient": "Spinaci freschi",
+    "alternative": "Bietole tenere o rucola aggiunta a crudo"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 451,
+  "slug": "insalata-di-tacchino-mele-noci-e-yogurt",
+  "title": "Insalata di tacchino, mele, noci e yogurt",
+  "category": "piatti_unici",
+  "description": "Insalata fresca e croccante con tacchino grigliato, mela, noci e dressing allo yogurt: proteica senza accendere quasi nulla.",
+  "baseServings": 2,
+  "totalMinutes": 15,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fesa di tacchino",
+    "note": "a fettine sottili",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Mele",
+    "note": "1 mela croccante, a fettine",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noci",
+    "note": "gherigli spezzettati",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt greco",
+    "note": "per il dressing",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Insalata mista",
+    "note": "lavata e asciugata",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "a fettine sottili",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Senape",
+    "note": "1 cucchiaino nel dressing",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Griglia il tacchino",
+    "text": "Condisci le fettine con sale e pepe e cuocile in padella ben calda con metà olio 3 minuti per lato. Lasciale riposare 2 minuti, poi tagliale a strisce.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Prepara il dressing",
+    "text": "Mescola yogurt greco, succo di limone, senape, il resto dell'olio, sale e pepe.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Componi l'insalata",
+    "text": "In una ciotola unisci insalata, mela, sedano e noci. Adagia sopra il tacchino tiepido.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Condisci",
+    "text": "Versa il dressing, mescola appena e servi subito, finché la mela è croccante.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il dressing si può preparare in anticipo e tenere 2 giorni in frigo. Bagna la mela con limone se la tagli in anticipo.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "insalata"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 42,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Fesa di tacchino",
+    "alternative": "Petto di pollo a fettine, stessi tempi"
+   },
+   {
+    "ingredient": "Noci",
+    "alternative": "Mandorle a lamelle tostate"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 452,
+  "slug": "wrap-con-tacchino-hummus-e-verdure",
+  "title": "Wrap con tacchino, hummus e verdure",
+  "category": "piatti_unici",
+  "description": "Wrap morbido con hummus cremoso, tacchino e verdure croccanti: si assembla in 10 minuti e sazia come un pasto vero.",
+  "baseServings": 2,
+  "totalMinutes": 15,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Tortilla di grano",
+    "note": "grandi, circa 120 g in totale",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Fesa di tacchino affettata",
+    "note": "cotta, tipo affettato",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Hummus",
+    "note": "pronto o fatto in casa",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a julienne",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cetriolo",
+    "note": "a bastoncini",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Insalata",
+    "note": "foglie croccanti",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodoro",
+    "note": "a fette sottili, scolato",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo, facoltativo",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Scalda le tortillas",
+    "text": "Scalda le tortillas 30 secondi per lato in padella asciutta: diventano flessibili e non si rompono.",
+    "timerMinutes": 1
+   },
+   {
+    "title": "Spalma l'hummus",
+    "text": "Spalma l'hummus su tutta la superficie, lasciando un bordo libero di 2 cm.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Farcisci",
+    "text": "Disponi al centro insalata, tacchino, carote, cetriolo e pomodoro. Pepe e qualche goccia di limone.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Arrotola",
+    "text": "Piega i lati verso l'interno e arrotola stretto dal basso. Taglia a metà in diagonale e servi.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Perfetto anche da portare al lavoro: avvolgilo nella pellicola e tienilo in frigo fino a 12 ore, con il pomodoro ben scolato.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "wrap"
+  ],
+  "kcalPerServing": 540,
+  "proteinPerServing": 34,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Fesa di tacchino affettata",
+    "alternative": "Pollo arrosto avanzato sfilacciato"
+   },
+   {
+    "ingredient": "Hummus",
+    "alternative": "Formaggio spalmabile leggero con erbe"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 453,
+  "slug": "piadina-con-prosciutto-crudo-mozzarella-e-rucola",
+  "title": "Piadina con prosciutto crudo, mozzarella e rucola",
+  "category": "piatti_unici",
+  "description": "La piadina classica in versione post-turno: crudo saporito, mozzarella filante e rucola fresca, pronta in 10 minuti.",
+  "baseServings": 2,
+  "totalMinutes": 10,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Piadina romagnola",
+    "note": "circa 240 g in totale",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prosciutto crudo",
+    "note": "a fette sottili",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Mozzarella",
+    "note": "ben scolata, a fette",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rucola",
+    "note": "lavata e asciugata",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodoro",
+    "note": "a fette sottili, facoltativo",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "a crudo sulla rucola",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Scalda la piadina",
+    "text": "Scalda le piadine in padella antiaderente 1 minuto per lato, finché si ammorbidiscono e fanno qualche bollicina.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Sciogli la mozzarella",
+    "text": "Disponi la mozzarella su metà di ogni piadina, copri la padella e lascia 1 minuto a fuoco basso finché fila appena.",
+    "timerMinutes": 1
+   },
+   {
+    "title": "Farcisci",
+    "text": "Fuori dal fuoco aggiungi prosciutto crudo, pomodoro e rucola condita con olio e pepe.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Piega e servi",
+    "text": "Piega a mezzaluna, premi leggermente e servi subito, ancora calda.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il crudo va aggiunto fuori dal fuoco: resta morbido e non diventa salatissimo. Scola bene mozzarella e pomodoro per non bagnare la piadina.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "piadina"
+  ],
+  "kcalPerServing": 680,
+  "proteinPerServing": 36,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Prosciutto crudo",
+    "alternative": "Speck o bresaola"
+   },
+   {
+    "ingredient": "Mozzarella",
+    "alternative": "Stracchino o squacquerone, senza scaldarlo"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 454,
+  "slug": "toast-con-uovo-avocado-e-semi",
+  "title": "Toast con uovo, avocado e semi",
+  "category": "colazioni",
+  "description": "Toast sostanzioso con avocado schiacciato, uovo all'occhio di bue e semi croccanti: colazione o post-turno che tiene fino al pasto dopo.",
+  "baseServings": 2,
+  "totalMinutes": 12,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pane integrale",
+    "note": "4 fette spesse",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Avocado",
+    "note": "1 maturo",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Semi misti",
+    "note": "zucca, girasole, lino",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per le uova",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "in scaglie, facoltativo",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Tosta il pane",
+    "text": "Tosta le fette di pane finché sono dorate e croccanti ai bordi.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Schiaccia l'avocado",
+    "text": "Schiaccia la polpa con succo di limone, sale e pepe, lasciandola grossolana.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci le uova",
+    "text": "In padella con l'olio cuoci le uova all'occhio di bue 3 minuti, con il tuorlo ancora morbido.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Assembla",
+    "text": "Spalma l'avocado sul pane, adagia l'uovo, cospargi di semi e peperoncino. Servi subito.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se l'avocado è duro, lascialo 2 giorni a temperatura ambiente vicino a una mela. I semi tostati 1 minuto in padella asciutta sono ancora più buoni.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "vegetariano",
+   "colazione"
+  ],
+  "kcalPerServing": 560,
+  "proteinPerServing": 20,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Avocado",
+    "alternative": "Hummus o ricotta schiacciata con limone"
+   },
+   {
+    "ingredient": "Uova",
+    "alternative": "Uova strapazzate morbide"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 455,
+  "slug": "bowl-di-riso-tonno-edamame-e-cetriolo",
+  "title": "Bowl di riso, tonno, edamame e cetriolo",
+  "category": "piatti_unici",
+  "description": "Bowl fresca in stile poke, senza pesce crudo: riso tiepido, tonno, edamame proteici e cetriolo croccante con salsa di soia e sesamo.",
+  "baseServings": 2,
+  "totalMinutes": 18,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Riso basmati",
+    "note": "crudo, oppure 400 g già cotto",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Tonno in scatola",
+    "note": "sgocciolato",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Edamame",
+    "note": "sgusciati, surgelati",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cetriolo",
+    "note": "a cubetti",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a julienne",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsa di soia",
+    "note": "",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di sesamo",
+    "note": "",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Semi di sesamo",
+    "note": "",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo, o lime",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipollotto",
+    "note": "a rondelle",
+    "qty": 30,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci il riso",
+    "text": "Cuoci il basmati in acqua salata 10-12 minuti, scolalo e lascialo riposare coperto 2 minuti.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Sbollenta gli edamame",
+    "text": "Sbollenta gli edamame surgelati 3 minuti in acqua salata e scolali.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Prepara la salsa",
+    "text": "Mescola salsa di soia, olio di sesamo e succo di limone.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Componi le bowl",
+    "text": "Dividi il riso nelle ciotole e disponi sopra a settori tonno, edamame, cetriolo e carote.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Condisci",
+    "text": "Versa la salsa, cospargi sesamo e cipollotto e servi tiepido o a temperatura ambiente.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Con riso già cotto del meal prep scendi a 8 minuti totali. Ottima anche fredda il giorno dopo, con la salsa a parte.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "etnica",
+   "bowl"
+  ],
+  "kcalPerServing": 610,
+  "proteinPerServing": 40,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Tonno in scatola",
+    "alternative": "Salmone affumicato a pezzi o sgombro"
+   },
+   {
+    "ingredient": "Edamame",
+    "alternative": "Piselli sbollentati"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 456,
+  "slug": "couscous-veloce-con-gamberi-e-piselli",
+  "title": "Couscous veloce con gamberi e piselli",
+  "category": "piatti_unici",
+  "description": "Couscous che si gonfia da solo mentre salti gamberi e piselli: profumo di limone e prezzemolo, pronto in 18 minuti.",
+  "baseServings": 2,
+  "totalMinutes": 18,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Couscous precotto",
+    "note": "",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Gamberi sgusciati",
+    "note": "freschi o surgelati scongelati",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Piselli",
+    "note": "surgelati",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipollotto",
+    "note": "a rondelle",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "scorza grattugiata e succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "bollente, per il couscous",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Gonfia il couscous",
+    "text": "Versa acqua bollente salata e metà olio sul couscous, copri e lascia riposare 5 minuti, poi sgrana con una forchetta.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Salta piselli e cipollotto",
+    "text": "In padella con il resto dell'olio e l'aglio salta cipollotto e piselli 4 minuti.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Cuoci i gamberi",
+    "text": "Aggiungi i gamberi e cuoci 2-3 minuti, finché diventano rosa e si arricciano. Sala e pepa.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Unisci e profuma",
+    "text": "Versa il couscous in padella, mescola fuori dal fuoco con scorza e succo di limone e prezzemolo. Servi subito.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Non cuocere troppo i gamberi: diventano gommosi. Se sono surgelati, scongelali in acqua fredda 10 minuti e asciugali bene.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "padella"
+  ],
+  "kcalPerServing": 560,
+  "proteinPerServing": 36,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Gamberi sgusciati",
+    "alternative": "Calamari ad anelli, 3-4 minuti in padella"
+   },
+   {
+    "ingredient": "Couscous precotto",
+    "alternative": "Bulgur precotto, stessi tempi"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 457,
+  "slug": "pasta-integrale-con-crema-di-cannellini-rosmarino-e-pangrattato",
+  "title": "Pasta integrale con crema di cannellini, rosmarino e pangrattato",
+  "category": "primi",
+  "description": "Pasta integrale avvolta in una crema di cannellini al rosmarino, con pangrattato croccante sopra: proteica senza carne.",
+  "baseServings": 2,
+  "totalMinutes": 20,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pasta integrale",
+    "note": "corta, tipo mezze maniche",
+    "qty": 180,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Fagioli cannellini",
+    "note": "in scatola, sgocciolati e sciacquati",
+    "qty": 240,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pangrattato",
+    "note": "grossolano",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Rosmarino",
+    "note": "aghi tritati",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "scorza grattugiata",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "facoltativo",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci la pasta",
+    "text": "Cuoci la pasta integrale in acqua salata secondo i tempi sulla confezione, conservando una tazza di acqua di cottura.",
+    "timerMinutes": 11
+   },
+   {
+    "title": "Tosta il pangrattato",
+    "text": "In padella con 10 g di olio tosta il pangrattato con metà rosmarino 3 minuti, finché è dorato. Metti da parte.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Frulla la crema",
+    "text": "Frulla cannellini, resto dell'olio, aglio, rosmarino, scorza di limone, sale e pepe con poca acqua di cottura, fino a una crema liscia.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Manteca",
+    "text": "Scola la pasta nella padella con la crema, manteca 1 minuto aggiungendo acqua di cottura finché lucida.",
+    "timerMinutes": 1
+   },
+   {
+    "title": "Servi",
+    "text": "Impiatta con pangrattato croccante sopra e parmigiano se piace.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "La crema di cannellini si prepara in anticipo e dura 3 giorni in frigo: ottima anche su pane tostato.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "vegetariano",
+   "primi"
+  ],
+  "kcalPerServing": 640,
+  "proteinPerServing": 24,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Fagioli cannellini",
+    "alternative": "Ceci in scatola, per una crema più rustica"
+   },
+   {
+    "ingredient": "Pasta integrale",
+    "alternative": "Pasta di legumi, per ancora più proteine"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 458,
+  "slug": "gnocchi-in-padella-con-salsiccia-e-broccoli",
+  "title": "Gnocchi in padella con salsiccia e broccoli",
+  "category": "primi",
+  "description": "Gnocchi dorati in padella senza bollirli, con salsiccia sbriciolata e broccoli: croccanti fuori, morbidi dentro.",
+  "baseServings": 2,
+  "totalMinutes": 18,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Gnocchi di patate",
+    "note": "freschi da banco frigo",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsiccia",
+    "note": "senza budello, sbriciolata",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Broccoli",
+    "note": "cimette piccole",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "facoltativo",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano grattugiato",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "calda, per sfumare",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "poco, la salsiccia è sapida",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Rosola la salsiccia",
+    "text": "In una padella larga rosola la salsiccia sbriciolata 5 minuti, finché è dorata. Toglila e lascia il fondo di cottura.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Cuoci i broccoli",
+    "text": "Nella stessa padella con olio e aglio salta i broccoli 4 minuti con un goccio d'acqua, finché teneri ma verdi.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Dora gli gnocchi",
+    "text": "Aggiungi gli gnocchi crudi e l'acqua calda, copri 3 minuti, poi scopri e falli dorare 3 minuti senza mescolare troppo.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Unisci e servi",
+    "text": "Rimetti la salsiccia, salta tutto 1 minuto, spegni e completa con parmigiano e peperoncino.",
+    "timerMinutes": 1
+   }
+  ],
+  "notes": "Gli gnocchi da banco frigo in padella vengono croccanti: non serve bollirli. Se i broccoli sono grossi, sbollentali 2 minuti prima.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "padella"
+  ],
+  "kcalPerServing": 720,
+  "proteinPerServing": 32,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Salsiccia",
+    "alternative": "Pancetta affumicata a cubetti"
+   },
+   {
+    "ingredient": "Broccoli",
+    "alternative": "Cime di rapa o cavolo nero a strisce"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 459,
+  "slug": "pollo-saltato-con-verdure-e-salsa-di-soia",
+  "title": "Pollo saltato con verdure e salsa di soia",
+  "category": "secondi",
+  "description": "Striscioline di pollo saltate a fiamma alta con verdure croccanti e salsa di soia: il salto in padella che salva la serata.",
+  "baseServings": 2,
+  "totalMinutes": 20,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Petto di pollo",
+    "note": "a striscioline",
+    "qty": 350,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoni",
+    "note": "a listarelle",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "a bastoncini",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a julienne",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipollotto",
+    "note": "a rondelle",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsa di soia",
+    "note": "",
+    "qty": 40,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di semi",
+    "note": "per saltare a fiamma alta",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zenzero fresco",
+    "note": "grattugiato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio tritato",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Semi di sesamo",
+    "note": "facoltativi",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Marina il pollo",
+    "text": "Condisci le striscioline con metà salsa di soia, zenzero e pepe. Lascia riposare mentre tagli le verdure.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Salta il pollo",
+    "text": "In padella o wok ben calda con metà olio salta il pollo 5 minuti a fiamma alta, finché dorato. Metti da parte.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Salta le verdure",
+    "text": "Nella stessa padella con il resto dell'olio salta peperoni, carote e zucchine 5 minuti: devono restare croccanti.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Glassa e servi",
+    "text": "Rimetti il pollo, aggiungi aglio, cipollotto e il resto della soia, salta 2 minuti finché lucido. Sesamo sopra e servi, anche con riso.",
+    "timerMinutes": 2
+   }
+  ],
+  "notes": "Padella rovente e ingredienti asciutti: è il segreto per non far bollire tutto nel suo sugo. Taglia le verdure in pezzi simili.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "etnica",
+   "padella"
+  ],
+  "kcalPerServing": 480,
+  "proteinPerServing": 44,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Petto di pollo",
+    "alternative": "Fesa di tacchino a striscioline"
+   },
+   {
+    "ingredient": "Peperoni",
+    "alternative": "Fagiolini a pezzi o funghi a fette"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 460,
+  "slug": "tacchino-saltato-con-peperoni-e-riso-basmati",
+  "title": "Tacchino saltato con peperoni e riso basmati",
+  "category": "piatti_unici",
+  "description": "Tacchino a cubetti con peperoni dolci e paprika, servito su basmati profumato: completo, proteico e pronto in 20 minuti.",
+  "baseServings": 2,
+  "totalMinutes": 20,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fesa di tacchino",
+    "note": "a cubetti",
+    "qty": 350,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Riso basmati",
+    "note": "crudo",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoni",
+    "note": "rossi e gialli, a listarelle",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla rossa",
+    "note": "a fettine",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Paprika dolce",
+    "note": "1 cucchiaino",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci il basmati",
+    "text": "Cuoci il riso basmati in acqua salata 10-12 minuti, scolalo e lascialo riposare coperto.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Salta i peperoni",
+    "text": "Intanto in padella con metà olio salta peperoni e cipolla 6 minuti a fiamma viva, finché morbidi ai bordi.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Cuoci il tacchino",
+    "text": "Aggiungi il resto dell'olio, il tacchino condito con paprika, sale e pepe e l'aglio. Cuoci 6 minuti mescolando, finché dorato e cotto dentro.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Servi",
+    "text": "Dividi il basmati nei piatti, adagia sopra tacchino e peperoni con il loro sugo e completa con prezzemolo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Riso e padella vanno in parallelo: così in 20 minuti è tutto in tavola. Controlla che il tacchino sia cotto fino al centro.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "padella"
+  ],
+  "kcalPerServing": 620,
+  "proteinPerServing": 46,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Fesa di tacchino",
+    "alternative": "Petto di pollo a cubetti"
+   },
+   {
+    "ingredient": "Riso basmati",
+    "alternative": "Couscous precotto, per scendere a 12 minuti"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 461,
+  "slug": "manzo-saltato-con-broccoli-e-zenzero",
+  "title": "Manzo saltato con broccoli e zenzero",
+  "category": "secondi",
+  "description": "Manzo tenero saltato con broccoli e zenzero, glassato con salsa di soia: proteico, veloce e con le verdure ancora croccanti.",
+  "baseServings": 2,
+  "totalMinutes": 20,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Manzo a fettine",
+    "note": "controfiletto o scamone, a striscioline contro fibra",
+    "qty": 350,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Broccoli",
+    "note": "cimette",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipollotto",
+    "note": "a rondelle",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsa di soia",
+    "note": "",
+    "qty": 40,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di semi",
+    "note": "per la padella rovente",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zenzero fresco",
+    "note": "grattugiato",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi tritati",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Miele",
+    "note": "per la glassa, facoltativo",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Semi di sesamo",
+    "note": "facoltativi",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara la glassa",
+    "text": "Mescola salsa di soia, miele, zenzero, aglio e pepe. Condisci il manzo con metà glassa.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Sbollenta i broccoli",
+    "text": "Sbollenta i broccoli 2 minuti in acqua salata e scolali: resteranno verdi e croccanti in padella.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Salta il manzo",
+    "text": "In padella rovente con l'olio salta il manzo 3 minuti a fiamma alta, senza affollarlo. Metti da parte.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Glassa tutto",
+    "text": "Nella stessa padella salta broccoli e cipollotto 3 minuti, rimetti il manzo con il resto della glassa e salta 1 minuto finché lucido. Sesamo sopra.",
+    "timerMinutes": 4
+   }
+  ],
+  "notes": "Taglia il manzo contro fibra e cuocilo poco: resta tenero. Se la padella è piccola, saltalo in due volte per farlo dorare davvero.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "etnica",
+   "padella"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 42,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Manzo a fettine",
+    "alternative": "Fesa di tacchino a striscioline, cuocendola 2 minuti in più"
+   },
+   {
+    "ingredient": "Broccoli",
+    "alternative": "Fagiolini a pezzi o taccole"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 462,
+  "slug": "salmone-in-padella-con-asparagi-e-limone",
+  "title": "Salmone in padella con asparagi e limone",
+  "category": "secondi",
+  "description": "Filetto di salmone con la pelle croccante, asparagi saltati e limone: elegante, proteico e pronto in meno di 20 minuti.",
+  "baseServings": 2,
+  "totalMinutes": 18,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Salmone",
+    "note": "2 filetti con la pelle",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Asparagi",
+    "note": "parte tenera, a pezzi",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "metà a fette, metà succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio schiacciato",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara il salmone",
+    "text": "Asciuga bene i filetti con carta da cucina e salali dal lato della pelle: è il segreto della croccantezza.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci dalla pelle",
+    "text": "In padella calda con metà olio adagia il salmone dalla parte della pelle e cuoci 6 minuti senza toccarlo, premendo leggermente il primo minuto.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Salta gli asparagi",
+    "text": "Intanto in un'altra padella o ai lati salta gli asparagi con il resto dell'olio e l'aglio 5 minuti, finché teneri ma croccanti.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Gira e finisci",
+    "text": "Gira il salmone e cuoci 1 minuto dall'altro lato. Spegni, aggiungi succo di limone, fette di limone e prezzemolo. Servi subito.",
+    "timerMinutes": 1
+   }
+  ],
+  "notes": "Il centro deve restare appena rosato e succoso: se lo cuoci troppo diventa asciutto. Ottimo con patate lesse o riso basmati.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "padella",
+   "pesce"
+  ],
+  "kcalPerServing": 560,
+  "proteinPerServing": 36,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Salmone",
+    "alternative": "Filetto di trota salmonata o branzino"
+   },
+   {
+    "ingredient": "Asparagi",
+    "alternative": "Fagiolini o zucchine a bastoncini"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 463,
+  "slug": "filetti-di-pesce-bianco-in-padella-con-capperi-e-limone",
+  "title": "Filetti di pesce bianco in padella con capperi e limone",
+  "category": "secondi",
+  "description": "Filetti dorati in pochi minuti, con una salsina al limone e capperi che li rende freschi e saporiti. Perfetti dopo il turno, con verdure o pane per raccogliere il sughetto.",
+  "baseServings": 2,
+  "totalMinutes": 15,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Filetti di pesce bianco",
+    "note": "merluzzo, orata o spigola, ben asciugati",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "per infarinare leggermente",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Capperi",
+    "note": "sciacquati e sgocciolati",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo e scorza grattugiata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio schiacciato",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara i filetti",
+    "text": "Asciuga bene i filetti con carta da cucina, salali, pepali e infarinali leggermente scuotendo l'eccesso.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Rosola",
+    "text": "Scalda l'olio con l'aglio in una padella ampia. Cuoci i filetti 3-4 minuti per lato, a seconda dello spessore, finché sono dorati e si sfaldano appena.",
+    "timerMinutes": 7
+   },
+   {
+    "title": "Salsa al limone",
+    "text": "Togli l'aglio, aggiungi capperi, succo di limone e 2-3 cucchiai di acqua calda. Fai sobbollire 1 minuto irrorando il pesce.",
+    "timerMinutes": 1
+   },
+   {
+    "title": "Servi",
+    "text": "Spegni, unisci scorza di limone e prezzemolo e servi subito con il sughetto.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se i filetti sono surgelati, scongelali in frigo e asciugali molto bene: è il segreto per non farli lessare in padella.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "padella",
+   "pesce"
+  ],
+  "kcalPerServing": 320,
+  "proteinPerServing": 39,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Filetti di pesce bianco",
+    "alternative": "Filetti di salmone in padella, cuocendoli 1 minuto in più per lato"
+   },
+   {
+    "ingredient": "Capperi",
+    "alternative": "Olive taggiasche denocciolate a rondelle"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 464,
+  "slug": "insalata-di-fagioli-cannellini-tonno-e-cipolla-rossa",
+  "title": "Insalata di fagioli cannellini, tonno e cipolla rossa",
+  "category": "piatti_unici",
+  "description": "Un'insalata completa e proteica, pronta senza accendere i fornelli: fagioli cremosi, tonno e cipolla rossa marinata nel limone.",
+  "baseServings": 2,
+  "totalMinutes": 10,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fagioli cannellini cotti",
+    "note": "sgocciolati e sciacquati",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Tonno sott'olio",
+    "note": "sgocciolato, in pezzi grandi",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla rossa",
+    "note": "a fettine sottilissime",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodorini",
+    "note": "a metà",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Marina la cipolla",
+    "text": "Metti la cipolla in una ciotola con il succo di limone e un pizzico di sale, lasciala riposare 5 minuti: diventerà più dolce e digeribile.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Unisci",
+    "text": "Aggiungi fagioli, pomodorini e prezzemolo e mescola delicatamente.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Tonno e condimento",
+    "text": "Unisci il tonno a pezzi grandi senza romperlo troppo, versa l'olio, regola di sale e pepe.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Servi",
+    "text": "Servi subito, oppure lascia riposare 10 minuti in frigo perché i sapori si leghino.",
+    "timerMinutes": 10
+   }
+  ],
+  "notes": "Si conserva in frigo fino a 2 giorni in un contenitore chiuso; aggiungi il prezzemolo al momento per mantenerlo verde.",
+  "tags": [
+   "post-turno",
+   "proteico",
+   "veloce",
+   "senza cottura",
+   "meal prep"
+  ],
+  "kcalPerServing": 500,
+  "proteinPerServing": 38,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Fagioli cannellini cotti",
+    "alternative": "Ceci cotti o fagioli borlotti cotti"
+   },
+   {
+    "ingredient": "Tonno sott'olio",
+    "alternative": "Sgombro in scatola sgocciolato"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 465,
+  "slug": "skyr-con-mango-cocco-e-semi-di-chia",
+  "title": "Skyr con mango, cocco e semi di chia",
+  "category": "colazioni",
+  "description": "Skyr denso e proteico con mango maturo, cocco tostato e chia: una colazione fresca, dolce il giusto e pronta in cinque minuti.",
+  "baseServings": 2,
+  "totalMinutes": 5,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Skyr",
+    "note": "naturale",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Mango",
+    "note": "polpa a cubetti",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cocco in scaglie",
+    "note": "leggermente tostato",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Semi di chia",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Miele",
+    "note": "facoltativo",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lime",
+    "note": "scorza e qualche goccia di succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Menta",
+    "note": "foglioline, facoltative",
+    "qty": 5,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara il mango",
+    "text": "Taglia il mango a cubetti e tienilo da parte; se è molto maturo, conservalo in frigo fino al momento di servire.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Tosta il cocco",
+    "text": "Tosta le scaglie di cocco in padella asciutta per 1-2 minuti finché profumano e dorano ai bordi.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Prepara lo skyr",
+    "text": "Mescola lo skyr con miele, scorza di lime e semi di chia e dividilo in due ciotole.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Completa",
+    "text": "Distribuisci sopra il mango a cubetti, il cocco tostato e la menta e servi subito.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se lo prepari la sera prima, i semi di chia si idratano e la consistenza diventa più cremosa: aggiungi mango e cocco al mattino.",
+  "tags": [
+   "post-turno",
+   "colazione",
+   "proteico",
+   "veloce",
+   "senza cottura",
+   "vegetariano"
+  ],
+  "kcalPerServing": 320,
+  "proteinPerServing": 25,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Skyr",
+    "alternative": "Yogurt greco 0% ben denso"
+   },
+   {
+    "ingredient": "Mango",
+    "alternative": "Pesca matura o ananas fresco a cubetti"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 466,
+  "slug": "fiocchi-di-latte-con-ananas-noci-e-semi",
+  "title": "Fiocchi di latte con ananas, noci e semi",
+  "category": "colazioni",
+  "description": "Fiocchi di latte freschi con ananas succoso, noci croccanti e semi misti: tanta proteina e un bel contrasto tra cremoso e croccante.",
+  "baseServings": 2,
+  "totalMinutes": 5,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fiocchi di latte",
+    "note": "",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ananas",
+    "note": "fresco, a cubetti",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noci",
+    "note": "a pezzetti",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Semi misti",
+    "note": "zucca, girasole e lino",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Miele",
+    "note": "facoltativo",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "scorza grattugiata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Menta",
+    "note": "foglioline, facoltative",
+    "qty": 5,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara l'ananas",
+    "text": "Taglia l'ananas a cubetti eliminando torsolo e buccia e tienilo da parte.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Sgocciola",
+    "text": "Se i fiocchi di latte sono molto acquosi, lasciali sgocciolare 2 minuti in un colino.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Assembla",
+    "text": "Dividili in due ciotole, aggiungi l'ananas a cubetti e la scorza di limone.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Completa",
+    "text": "Cospargi con noci e semi, un filo di miele se vuoi e la menta. Servi freddo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Ottimo anche come spuntino proteico post-turno: si prepara in un contenitore e si conserva in frigo per 1 giorno, con noci e semi aggiunti all'ultimo.",
+  "tags": [
+   "post-turno",
+   "colazione",
+   "proteico",
+   "veloce",
+   "senza cottura",
+   "vegetariano"
+  ],
+  "kcalPerServing": 400,
+  "proteinPerServing": 27,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Fiocchi di latte",
+    "alternative": "Ricotta vaccina ben sgocciolata"
+   },
+   {
+    "ingredient": "Ananas",
+    "alternative": "Pesche sciroppate sgocciolate o mango"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 467,
+  "slug": "smoothie-proteico-con-latte-banana-e-avena",
+  "title": "Smoothie proteico con latte, banana e avena",
+  "category": "bevande",
+  "description": "Uno smoothie denso e saziante da bere dopo il turno o a colazione, con avena, banana e yogurt greco per la quota proteica.",
+  "baseServings": 2,
+  "totalMinutes": 5,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "freddo",
+    "qty": 500,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Banana",
+    "note": "2 banane mature, meglio se congelate a pezzi",
+    "qty": 240,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Fiocchi di avena",
+    "note": "",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt greco",
+    "note": "0%",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro di arachidi",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cannella",
+    "note": "un pizzico",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ghiaccio",
+    "note": "facoltativo, se la banana non è congelata",
+    "qty": 100,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara la banana",
+    "text": "Sbuccia le banane e tagliale a pezzi; se sono congelate, lasciale 2 minuti a temperatura ambiente per frullarle più facilmente.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Ammorbidisci l'avena",
+    "text": "Metti avena e latte nel frullatore e lascia riposare 2 minuti: si frullerà più liscia.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Frulla",
+    "text": "Aggiungi banana, yogurt greco, burro di arachidi, cannella e ghiaccio. Frulla 1 minuto finché è cremoso e senza grumi.",
+    "timerMinutes": 1
+   },
+   {
+    "title": "Servi",
+    "text": "Versa in due bicchieri grandi e bevi subito, prima che l'avena addensi troppo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Congela le banane troppo mature a pezzi: lo smoothie verrà freddo e denso come un milkshake, senza bisogno di ghiaccio.",
+  "tags": [
+   "post-turno",
+   "colazione",
+   "proteico",
+   "veloce",
+   "senza cottura",
+   "vegetariano"
+  ],
+  "kcalPerServing": 535,
+  "proteinPerServing": 27,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Latte",
+    "alternative": "Bevanda di avena o di soia"
+   },
+   {
+    "ingredient": "Burro di arachidi",
+    "alternative": "Burro di mandorle o tahina"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 468,
+  "slug": "riso-basmati-per-la-settimana",
+  "title": "Riso basmati per la settimana",
+  "category": "basi",
+  "description": "Riso basmati profumato e sgranato, cotto in quantità per accompagnare curry, pollo, verdure e insalate per diversi giorni.",
+  "baseServings": 8,
+  "totalMinutes": 25,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Riso basmati",
+    "note": "",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "per la cottura",
+    "qty": 750,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "scorza a strisce, senza parte bianca",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": 10,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Sciacqua",
+    "text": "Sciacqua il riso in acqua fredda finché l'acqua resta quasi limpida, poi scolalo bene.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci per assorbimento",
+    "text": "Metti riso, acqua, sale, alloro e scorza di limone in una pentola con coperchio. Porta a bollore, abbassa al minimo e cuoci 12 minuti senza aprire.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Riposo",
+    "text": "Spegni e lascia riposare coperto 10 minuti: il vapore finisce la cottura e i chicchi restano separati.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Sgrana e raffredda",
+    "text": "Togli alloro e limone, sgrana con una forchetta con l'olio, poi stendi il riso su un vassoio per raffreddarlo in fretta.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Conservazione: in frigo in contenitori chiusi fino a 4 giorni, oppure in freezer in porzioni fino a 2 mesi. Raffreddalo rapidamente e riscalda solo la porzione che mangi, finché è ben caldo.",
+  "tags": [
+   "meal prep",
+   "base",
+   "vegetariano"
+  ],
+  "kcalPerServing": 230,
+  "proteinPerServing": 4,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Riso basmati",
+    "alternative": "Riso jasmine, stessa quantità di acqua"
+   },
+   {
+    "ingredient": "Alloro",
+    "alternative": "Un baccello di cardamomo leggermente schiacciato"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 469,
+  "slug": "farro-cotto-per-insalate-e-zuppe",
+  "title": "Farro cotto per insalate e zuppe",
+  "category": "basi",
+  "description": "Farro perlato cotto al dente in quantità: la base pronta per insalate fredde, zuppe, minestre e piatti unici della settimana.",
+  "baseServings": 8,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Farro perlato",
+    "note": "",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "per la cottura",
+    "qty": 1500,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per condirlo appena scolato",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi schiacciati",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": 12,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Sciacqua",
+    "text": "Sciacqua il farro sotto l'acqua fredda e scolalo.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci",
+    "text": "Mettilo in pentola con acqua, aglio e alloro. Porta a bollore, sala e cuoci 25-30 minuti finché è tenero ma ancora al dente.",
+    "timerMinutes": 28
+   },
+   {
+    "title": "Scola e condisci",
+    "text": "Scola bene, togli aglio e alloro e condisci subito con l'olio: così i chicchi non si attaccano.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Raffredda",
+    "text": "Stendilo su un vassoio per farlo raffreddare in fretta prima di riporlo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Conservazione: in frigo fino a 5 giorni in contenitori chiusi, oppure in freezer in porzioni fino a 3 mesi; scongelalo in frigo o aggiungilo surgelato a zuppe e minestre.",
+  "tags": [
+   "meal prep",
+   "base",
+   "vegetariano"
+  ],
+  "kcalPerServing": 235,
+  "proteinPerServing": 9,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Farro perlato",
+    "alternative": "Orzo perlato, controllando la cottura qualche minuto prima"
+   },
+   {
+    "ingredient": "Alloro",
+    "alternative": "Rosmarino, un rametto"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 470,
+  "slug": "ceci-cotti-in-quantita",
+  "title": "Ceci cotti in quantità",
+  "category": "basi",
+  "description": "Ceci secchi cotti in abbondanza, teneri e saporiti: pronti per hummus, insalate, curry, zuppe e pasta e ceci senza aprire scatolette.",
+  "baseServings": 8,
+  "totalMinutes": 780,
+  "pressureMinutes": 25,
+  "pressureNote": "25 minuti dal fischio, poi sfiato naturale",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Ceci secchi",
+    "note": "",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "per ammollo e cottura",
+    "qty": 2500,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "per condirli appena scolati",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi schiacciati",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Bicarbonato",
+    "note": "facoltativo, nell'ammollo",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "da aggiungere a fine cottura",
+    "qty": 12,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Ammollo",
+    "text": "Copri i ceci con abbondante acqua fredda e il bicarbonato e lasciali in ammollo 12 ore.",
+    "timerMinutes": 720
+   },
+   {
+    "title": "Sciacqua e prepara",
+    "text": "Scola, sciacqua bene e mettili nella pentola a pressione da 5 litri con acqua fresca a coprirli di 3-4 cm, aglio e alloro, senza superare metà pentola.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cottura a pressione",
+    "text": "Chiudi, porta a pressione e cuoci 25 minuti dal fischio a fiamma bassa. Lascia sfiatare naturalmente, poi apri e controlla: devono schiacciarsi tra le dita.",
+    "timerMinutes": 25
+   },
+   {
+    "title": "Sala e condisci",
+    "text": "Sala solo a fine cottura, scola tenendo da parte un po' di acqua di cottura e condisci con l'olio.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Raffredda",
+    "text": "Falli raffreddare rapidamente in una ciotola larga prima di riporli con un po' della loro acqua.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Conservazione: in frigo nella loro acqua fino a 5 giorni, oppure in freezer in porzioni con un po' di liquido fino a 3 mesi. L'acqua di cottura è ottima per hummus e zuppe.",
+  "tags": [
+   "meal prep",
+   "base",
+   "pentola a pressione",
+   "vegetariano",
+   "proteico"
+  ],
+  "kcalPerServing": 250,
+  "proteinPerServing": 12,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Ceci secchi",
+    "alternative": "Ceci in scatola sgocciolati, circa 1100 g, da sciacquare bene"
+   },
+   {
+    "ingredient": "Alloro",
+    "alternative": "Salvia, 4-5 foglie"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 471,
+  "slug": "lenticchie-cotte-per-la-settimana",
+  "title": "Lenticchie cotte per la settimana",
+  "category": "basi",
+  "description": "Lenticchie tenere e ben condite, cotte in quantità per zuppe, insalate, ragù vegetali e contorni proteici di tutta la settimana.",
+  "baseServings": 8,
+  "totalMinutes": 35,
+  "pressureMinutes": 12,
+  "pressureNote": "12 minuti dal fischio, poi sfiato naturale",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Lenticchie secche",
+    "note": "piccole, senza ammollo",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "",
+    "qty": 1500,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carota",
+    "note": "a dadini piccoli",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sedano",
+    "note": "a dadini piccoli",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Alloro",
+    "note": "foglie",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": 12,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffritto",
+    "text": "Scalda l'olio e fai appassire cipolla, carota e sedano per 5 minuti a fiamma dolce.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Aggiungi le lenticchie",
+    "text": "Unisci le lenticchie sciacquate, l'acqua e l'alloro e mescola.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cottura a pressione",
+    "text": "Chiudi la pentola a pressione, porta a pressione e cuoci 12 minuti dal fischio a fiamma bassa, senza riempire la pentola oltre metà.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Sfiata e sala",
+    "text": "Lascia sfiatare naturalmente, apri, sala e fai sobbollire 2 minuti se le vuoi più asciutte; più brodose se serviranno per una zuppa.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Raffredda",
+    "text": "Togli l'alloro e fai raffreddare rapidamente prima di riporle.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Conservazione: in frigo fino a 5 giorni in contenitori chiusi, oppure in freezer in porzioni fino a 3 mesi. Con un filo d'olio e aceto diventano subito un'insalata proteica.",
+  "tags": [
+   "meal prep",
+   "base",
+   "pentola a pressione",
+   "vegetariano",
+   "proteico"
+  ],
+  "kcalPerServing": 280,
+  "proteinPerServing": 17,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Lenticchie secche",
+    "alternative": "Lenticchie rosse decorticate, con 8 minuti dal fischio e tendenza a disfarsi"
+   },
+   {
+    "ingredient": "Alloro",
+    "alternative": "Rosmarino, un rametto"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 472,
+  "slug": "verdure-al-forno-in-teglia-grande",
+  "title": "Verdure al forno in teglia grande",
+  "category": "contorni",
+  "description": "Una teglia grande di verdure arrostite e caramellate, da usare tutta la settimana in piatti unici, panini, frittate e contorni.",
+  "baseServings": 8,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Patate",
+    "note": "a spicchi o cubotti",
+    "qty": 800,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "a rondelle spesse",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoni",
+    "note": "rossi e gialli, a falde",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Melanzane",
+    "note": "a cubotti",
+    "qty": 500,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a bastoncini",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolle rosse",
+    "note": "a spicchi",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Paprika dolce",
+    "note": "",
+    "qty": 8,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Origano secco",
+    "note": "",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Scalda il forno",
+    "text": "Accendi il forno a 210 °C statico e rivesti due teglie grandi con carta forno.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Condisci",
+    "text": "Metti tutte le verdure in una ciotola capiente con olio, paprika, origano, sale e pepe e mescola bene con le mani.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Distribuisci",
+    "text": "Stendi le verdure in un solo strato sulle teglie: se sono ammassate si lessano invece di arrostire.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Arrostisci",
+    "text": "Cuoci 35-40 minuti, girando una volta a metà, finché patate e carote sono tenere e i bordi dorati.",
+    "timerMinutes": 38
+   },
+   {
+    "title": "Raffredda",
+    "text": "Lascia intiepidire sulle teglie, poi riponi in contenitori.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Conservazione: in frigo fino a 4 giorni; si riscaldano in padella o al forno a 200 °C per 10 minuti. In freezer perdono consistenza: meglio evitarlo, salvo per vellutate.",
+  "tags": [
+   "meal prep",
+   "base",
+   "forno",
+   "vegetariano"
+  ],
+  "kcalPerServing": 220,
+  "proteinPerServing": 5,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Patate",
+    "alternative": "Patate dolci a cubotti, controllando la cottura prima"
+   },
+   {
+    "ingredient": "Melanzane",
+    "alternative": "Zucca a cubotti in autunno e inverno"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 473,
+  "slug": "pollo-grigliato-da-usare-in-piu-piatti",
+  "title": "Pollo grigliato da usare in più piatti",
+  "category": "secondi",
+  "description": "Petti di pollo marinati e grigliati in quantità, succosi e pronti da affettare per insalate, panini, piatti unici e schiscette.",
+  "baseServings": 6,
+  "totalMinutes": 45,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Petto di pollo",
+    "note": "6 petti o fette spesse",
+    "qty": 1200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt greco",
+    "note": "per la marinatura",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo e scorza",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi grattugiati",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Paprika dolce",
+    "note": "",
+    "qty": 8,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Origano secco",
+    "note": "",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": 12,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Marina",
+    "text": "Mescola yogurt, olio, limone, aglio, paprika, origano, sale e pepe. Ricopri il pollo e lascialo marinare in frigo almeno 30 minuti, meglio 2-4 ore.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Prepara la piastra",
+    "text": "Scalda bene una piastra o padella antiaderente. Scola il pollo dalla marinatura in eccesso.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Griglia",
+    "text": "Cuoci 6-7 minuti per lato, senza muoverlo troppo, finché è dorato e cotto al centro; per fette molto spesse aggiungi 2 minuti.",
+    "timerMinutes": 14
+   },
+   {
+    "title": "Riposo e taglio",
+    "text": "Lascia riposare 5 minuti coperto, poi affetta o lascia intero a seconda dell'uso.",
+    "timerMinutes": 5
+   }
+  ],
+  "notes": "Conservazione: in frigo fino a 3-4 giorni in contenitori chiusi, oppure in freezer a fette fino a 2 mesi. Affettalo solo quando serve, così resta più succoso.",
+  "tags": [
+   "meal prep",
+   "base",
+   "proteico",
+   "padella"
+  ],
+  "kcalPerServing": 280,
+  "proteinPerServing": 46,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Petto di pollo",
+    "alternative": "Sovracosce disossate senza pelle, con qualche minuto di cottura in più"
+   },
+   {
+    "ingredient": "Yogurt greco",
+    "alternative": "Latte intero con succo di limone"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 474,
+  "slug": "uova-sode-perfette",
+  "title": "Uova sode perfette",
+  "category": "basi",
+  "description": "Uova sode con tuorlo giallo e cremoso, senza alone grigio: la base per insalate, panini e spuntini proteici della settimana.",
+  "baseServings": 6,
+  "totalMinutes": 20,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "a temperatura ambiente",
+    "qty": 12,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua",
+    "note": "per coprirle",
+    "qty": 1500,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aceto di vino bianco",
+    "note": "facoltativo, aiuta se un guscio si rompe",
+    "qty": 15,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ghiaccio",
+    "note": "per il bagno freddo",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato, facoltativo per servire",
+    "qty": 5,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Porta a bollore",
+    "text": "Metti le uova in una pentola, coprile con acqua fredda di 2-3 cm, aggiungi sale e aceto e porta a bollore dolce.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci",
+    "text": "Appena bolle, spegni, copri con il coperchio e lascia riposare 10 minuti: il tuorlo resta giallo e appena cremoso.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Bagno freddo",
+    "text": "Trasferisci le uova in acqua e ghiaccio per 5 minuti: si sbucciano meglio e la cottura si ferma.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Sbuccia o riponi",
+    "text": "Sbuccia quelle che usi subito battendole su tutto il guscio; le altre riponile con il guscio.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Conservazione: con il guscio in frigo fino a 5 giorni; sbucciate, in contenitore chiuso con carta da cucina umida, fino a 2 giorni. Non congelarle.",
+  "tags": [
+   "meal prep",
+   "base",
+   "proteico",
+   "vegetariano"
+  ],
+  "kcalPerServing": 140,
+  "proteinPerServing": 12,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Uova",
+    "alternative": "Uova di quaglia, con 4 minuti di riposo coperto"
+   },
+   {
+    "ingredient": "Aceto di vino bianco",
+    "alternative": "Succo di limone, un cucchiaio"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 475,
+  "slug": "salsa-al-pomodoro-base",
+  "title": "Salsa al pomodoro base",
+  "category": "basi",
+  "description": "Una salsa al pomodoro semplice e profumata, cotta in quantità: la base per pasta, pizza, uova in purgatorio e mille piatti della settimana.",
+  "baseServings": 8,
+  "totalMinutes": 45,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pomodori pelati",
+    "note": "4 scatole, schiacciati con le mani",
+    "qty": 1600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata fine",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carota",
+    "note": "grattugiata fine",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi schiacciati",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Basilico",
+    "note": "foglie",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero",
+    "note": "facoltativo, se il pomodoro è acido",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": 15,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Soffritto",
+    "text": "Scalda l'olio e fai appassire cipolla e carota 8 minuti a fiamma dolce, poi aggiungi l'aglio per 1 minuto.",
+    "timerMinutes": 9
+   },
+   {
+    "title": "Pomodoro",
+    "text": "Unisci i pelati schiacciati con il loro succo, sala e mescola.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cottura lenta",
+    "text": "Cuoci a fuoco basso con coperchio socchiuso per 30 minuti, mescolando ogni tanto, finché la salsa si addensa e l'olio affiora appena.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Finitura",
+    "text": "Togli l'aglio, aggiusta di sale e zucchero se serve e unisci il basilico spezzettato a mano.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Raffredda",
+    "text": "Fai raffreddare rapidamente in una ciotola larga prima di riporla.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Conservazione: in frigo fino a 5 giorni, oppure in freezer in porzioni fino a 3 mesi. Una porzione da circa 200 g condisce abbondantemente pasta per due.",
+  "tags": [
+   "meal prep",
+   "base",
+   "vegetariano"
+  ],
+  "kcalPerServing": 110,
+  "proteinPerServing": 2,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Pomodori pelati",
+    "alternative": "Passata di pomodoro, stessa quantità, con 5 minuti di cottura in meno"
+   },
+   {
+    "ingredient": "Basilico",
+    "alternative": "Origano secco, un cucchiaino, aggiunto in cottura"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 476,
+  "slug": "pesto-di-rucola-e-mandorle",
+  "title": "Pesto di rucola e mandorle",
+  "category": "basi",
+  "description": "Un pesto fresco e leggermente piccante, pronto in cinque minuti per pasta, verdure grigliate, panini e insalate di farro.",
+  "baseServings": 6,
+  "totalMinutes": 10,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Rucola",
+    "note": "lavata e asciugata bene",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Mandorle",
+    "note": "pelate, leggermente tostate",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Parmigiano Reggiano",
+    "note": "grattugiato",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio piccolo, senz'anima",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua fredda",
+    "note": "per regolare la consistenza",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": 5,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Tosta le mandorle",
+    "text": "Tosta le mandorle in padella asciutta 2-3 minuti finché profumano, poi falle raffreddare.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Frulla a scatti",
+    "text": "Frulla rucola, mandorle, parmigiano, aglio, limone e sale a scatti brevi, aggiungendo l'olio a filo.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Regola",
+    "text": "Unisci acqua fredda poco alla volta finché il pesto è cremoso ma non liquido. Assaggia e aggiusta di sale e limone.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Riponi",
+    "text": "Trasferisci in un barattolo e copri la superficie con un velo d'olio.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Conservazione: in frigo fino a 5 giorni con un velo d'olio sopra, oppure in freezer in cubetti o porzioni fino a 2 mesi. Per la pasta, allungalo con acqua di cottura calda.",
+  "tags": [
+   "meal prep",
+   "base",
+   "veloce",
+   "senza cottura",
+   "vegetariano"
+  ],
+  "kcalPerServing": 275,
+  "proteinPerServing": 7,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Rucola",
+    "alternative": "Spinacino fresco, per un pesto più dolce"
+   },
+   {
+    "ingredient": "Mandorle",
+    "alternative": "Noci o pinoli, stessa quantità"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 477,
+  "slug": "vinaigrette-allo-yogurt-e-limone",
+  "title": "Vinaigrette allo yogurt e limone",
+  "category": "basi",
+  "description": "Una salsa fresca e leggera allo yogurt, da tenere in frigo per insalate, verdure, pollo grigliato e patate: cremosa senza essere pesante.",
+  "baseServings": 6,
+  "totalMinutes": 5,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt greco",
+    "note": "0%",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo e scorza",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Miele",
+    "note": "",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Senape",
+    "note": "di Digione",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio piccolo grattugiato",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "tritato, o erba cipollina",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Acqua fredda",
+    "note": "per regolare la consistenza",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": 5,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Mescola la base",
+    "text": "In una ciotola unisci yogurt, senape, miele, aglio, scorza e succo di limone.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Emulsiona",
+    "text": "Versa l'olio a filo mescolando con una frusta finché la salsa è liscia e lucida.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Regola",
+    "text": "Aggiungi acqua fredda poco alla volta fino alla consistenza desiderata, unisci prezzemolo, sale e pepe e assaggia.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Riposa",
+    "text": "Lascia riposare in frigo 15 minuti prima di usarla: i sapori si legano.",
+    "timerMinutes": 15
+   }
+  ],
+  "notes": "Conservazione: in frigo in barattolo chiuso fino a 5 giorni; mescola prima dell'uso. Ottima anche come salsa per panini e piadine al posto della maionese.",
+  "tags": [
+   "meal prep",
+   "base",
+   "veloce",
+   "senza cottura",
+   "vegetariano"
+  ],
+  "kcalPerServing": 110,
+  "proteinPerServing": 5,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Yogurt greco",
+    "alternative": "Skyr naturale, con un po' più di acqua per allungarlo"
+   },
+   {
+    "ingredient": "Prezzemolo",
+    "alternative": "Aneto o erba cipollina tritati"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 478,
+  "slug": "porridge-con-mele-cannella-e-noci",
+  "title": "Porridge con mele, cannella e noci",
+  "category": "colazioni",
+  "description": "Porridge caldo e cremoso con mela cotta, cannella e noci croccanti: la colazione che profuma di torta di mele e sazia a lungo.",
+  "baseServings": 2,
+  "totalMinutes": 12,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fiocchi di avena",
+    "note": "",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "",
+    "qty": 400,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Mele",
+    "note": "2 mele a cubetti",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noci",
+    "note": "a pezzetti",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Miele",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cannella",
+    "note": "in polvere",
+    "qty": 3,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "per le mele",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "un pizzico",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Cuoci le mele",
+    "text": "Sciogli il burro in un pentolino, aggiungi mele e metà cannella e cuoci 4-5 minuti finché sono tenere e dorate.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Porridge",
+    "text": "In un altro pentolino unisci avena, latte, sale e cannella rimasta. Cuoci mescolando 5 minuti finché è cremoso.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Riposo",
+    "text": "Spegni e lascia riposare 2 minuti: si addensa ancora.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Servi",
+    "text": "Versa nelle ciotole, completa con mele calde, noci e miele.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se lo vuoi più proteico, mescola a fine cottura 100 g di yogurt greco per ciotola; se lo prepari la sera, riscalda con un goccio di latte.",
+  "tags": [
+   "colazione",
+   "vegetariano",
+   "veloce"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 16,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Mele",
+    "alternative": "Pere mature a cubetti"
+   },
+   {
+    "ingredient": "Latte",
+    "alternative": "Bevanda di avena, stessa quantità"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 479,
+  "slug": "overnight-oats-con-cacao-e-banana",
+  "title": "Overnight oats con cacao e banana",
+  "category": "colazioni",
+  "description": "Avena lasciata riposare tutta la notte con cacao, banana e yogurt greco: al mattino è pronta, cremosa e proteica, da mangiare fredda.",
+  "baseServings": 2,
+  "totalMinutes": 490,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fiocchi di avena",
+    "note": "",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "",
+    "qty": 300,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt greco",
+    "note": "0%",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Banana",
+    "note": "2 banane mature, una schiacciata e una a rondelle",
+    "qty": 240,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cacao amaro",
+    "note": "in polvere",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Semi di chia",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Miele",
+    "note": "facoltativo",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cannella",
+    "note": "un pizzico",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Mescola",
+    "text": "In una ciotola schiaccia una banana, aggiungi avena, latte, yogurt, cacao, chia, miele e cannella e mescola bene.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Riposo notturno",
+    "text": "Copri e lascia in frigo almeno 6 ore, meglio tutta la notte: l'avena si ammorbidisce e i semi di chia addensano.",
+    "timerMinutes": 480
+   },
+   {
+    "title": "Regola",
+    "text": "Al mattino mescola: se è troppo denso, allunga con un goccio di latte.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Servi",
+    "text": "Dividi in due ciotole o barattoli e completa con la seconda banana a rondelle.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Si conserva in frigo fino a 3 giorni in barattoli chiusi: preparane più porzioni la domenica per le colazioni della settimana.",
+  "tags": [
+   "colazione",
+   "meal prep",
+   "proteico",
+   "senza cottura",
+   "vegetariano"
+  ],
+  "kcalPerServing": 520,
+  "proteinPerServing": 26,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Banana",
+    "alternative": "Pera matura schiacciata e frutti di bosco sopra"
+   },
+   {
+    "ingredient": "Yogurt greco",
+    "alternative": "Skyr naturale, stessa quantità"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 480,
+  "slug": "crepes-proteiche-con-ricotta-e-fragole",
+  "title": "Crêpes proteiche con ricotta e fragole",
+  "category": "colazioni",
+  "description": "Crêpes sottili e morbide con albumi nell'impasto, farcite con ricotta cremosa e fragole fresche: colazione da weekend, proteica e golosa.",
+  "baseServings": 2,
+  "totalMinutes": 25,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Albumi",
+    "note": "",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ricotta vaccina",
+    "note": "ben sgocciolata",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Fragole",
+    "note": "a fettine",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Miele",
+    "note": "nella ricotta e sopra",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "per la padella, o olio in pari quantità",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "scorza grattugiata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "un pizzico",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Impasto",
+    "text": "Frulla o sbatti farina, uova, albumi, latte e sale finché è liscio e senza grumi. Lascia riposare 10 minuti.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Farcitura",
+    "text": "Mescola la ricotta con metà miele e scorza di limone finché è cremosa.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci le crêpes",
+    "text": "Scalda una padella antiaderente con un velo di burro. Versa un mestolino di impasto, ruota la padella e cuoci 1 minuto per lato; ripeti fino a esaurire l'impasto, circa 6 crêpes.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Farcisci",
+    "text": "Spalma ogni crêpe con ricotta, aggiungi fragole, piega in quattro e completa con miele e altre fragole.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Le crêpes cotte si conservano in frigo 2 giorni impilate con carta forno tra una e l'altra; riscaldane 20 secondi in padella prima di farcirle.",
+  "tags": [
+   "colazione",
+   "proteico",
+   "padella",
+   "vegetariano"
+  ],
+  "kcalPerServing": 540,
+  "proteinPerServing": 28,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Fragole",
+    "alternative": "Frutti di bosco misti"
+   },
+   {
+    "ingredient": "Ricotta vaccina",
+    "alternative": "Yogurt greco ben denso con miele"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 481,
+  "slug": "french-toast-con-ricotta-e-miele",
+  "title": "French toast con ricotta e miele",
+  "category": "colazioni",
+  "description": "Fette di pane dorate in padella nell'uovo e latte, servite calde con ricotta fresca e miele: semplice, profumato di cannella e molto saziante.",
+  "baseServings": 2,
+  "totalMinutes": 15,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pane brioche",
+    "note": "4 fette spesse, meglio del giorno prima",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ricotta vaccina",
+    "note": "",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Miele",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "per la padella",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cannella",
+    "note": "in polvere",
+    "qty": 3,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vaniglia",
+    "note": "estratto, qualche goccia",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "un pizzico",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Bagna",
+    "text": "Sbatti uova, latte, cannella, vaniglia e sale in un piatto fondo. Immergi le fette di pane 20 secondi per lato, senza inzupparle troppo.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Dora in padella",
+    "text": "Sciogli il burro in una padella antiaderente e cuoci le fette 2-3 minuti per lato finché sono dorate e gonfie.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Prepara la ricotta",
+    "text": "Mescola la ricotta con metà miele finché è cremosa.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Servi",
+    "text": "Metti due fette per piatto, aggiungi cucchiaiate di ricotta e il miele rimasto a filo. Servi subito, caldissimo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Funziona benissimo anche con pane integrale in cassetta un po' raffermo; con frutti di bosco freschi sopra diventa ancora più buono.",
+  "tags": [
+   "colazione",
+   "proteico",
+   "padella",
+   "veloce",
+   "vegetariano"
+  ],
+  "kcalPerServing": 515,
+  "proteinPerServing": 21,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Pane brioche",
+    "alternative": "Pane integrale in cassetta a fette spesse"
+   },
+   {
+    "ingredient": "Ricotta vaccina",
+    "alternative": "Yogurt greco denso con miele"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 482,
+  "slug": "uova-in-camicia-su-pane-integrale-e-avocado",
+  "title": "Uova in camicia su pane integrale e avocado",
+  "category": "colazioni",
+  "description": "Pane integrale tostato, avocado schiacciato al limone e uova in camicia con tuorlo fondente: una colazione salata completa e proteica.",
+  "baseServings": 2,
+  "totalMinutes": 15,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pane integrale",
+    "note": "2 fette grandi o 4 piccole",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Avocado",
+    "note": "polpa di 1 avocado grande maturo",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "freschissime",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine di oliva",
+    "note": "a crudo, facoltativo",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aceto di vino bianco",
+    "note": "nell'acqua di cottura",
+    "qty": 15,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "in fiocchi",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pepe nero",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Avocado",
+    "text": "Schiaccia l'avocado con succo di limone, sale e pepe, lasciandolo un po' grossolano.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Tosta il pane",
+    "text": "Tosta le fette di pane e spalmale con l'avocado.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Uova in camicia",
+    "text": "Porta a sobbollire una pentola d'acqua con l'aceto, crea un vortice e cala un uovo alla volta sgusciato in una tazzina. Cuoci 3 minuti, poi scola con una schiumarola.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Assembla",
+    "text": "Adagia le uova sul pane, sala, pepa, aggiungi peperoncino e un filo d'olio e servi subito, rompendo il tuorlo a tavola.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se le uova non sono freschissime, scolale prima in un colino fine per 30 secondi: perderanno la parte acquosa e la camicia verrà compatta.",
+  "tags": [
+   "colazione",
+   "proteico",
+   "veloce",
+   "vegetariano"
+  ],
+  "kcalPerServing": 545,
+  "proteinPerServing": 21,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Avocado",
+    "alternative": "Ricotta schiacciata con limone ed erbe"
+   },
+   {
+    "ingredient": "Pane integrale",
+    "alternative": "Pane di segale o ai cereali"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 483,
+  "slug": "toast-con-ricotta-pere-e-noci",
+  "title": "Toast con ricotta, pere e noci",
+  "category": "colazioni",
+  "description": "Pane tostato croccante, ricotta cremosa, pere dolci e noci: una colazione elegante ma pronta in dieci minuti.",
+  "baseServings": 2,
+  "totalMinutes": 10,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Pane integrale",
+    "note": "4 fette spesse",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ricotta",
+    "note": "ben scolata",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pere",
+    "note": "matura ma soda, a fettine sottili",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Noci",
+    "note": "gherigli spezzettati",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Miele",
+    "note": "per finire",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo e scorza",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cannella",
+    "note": "un pizzico",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "un pizzico nella ricotta",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Tosta il pane",
+    "text": "Tosta le fette in padella asciutta o nel tostapane finché sono dorate e croccanti ai bordi.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Prepara la ricotta",
+    "text": "Mescola la ricotta con succo e scorza di limone, un pizzico di sale e cannella, finché diventa cremosa.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Componi",
+    "text": "Spalma la ricotta abbondante sul pane caldo, disponi sopra le fettine di pera leggermente sovrapposte.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Finisci",
+    "text": "Completa con noci spezzettate e un filo di miele. Servi subito, finché il pane è croccante.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se la pera è molto matura, salta il miele o riducilo a metà. Ottimo anche con pane ai cereali o di segale.",
+  "tags": [
+   "colazione",
+   "veloce",
+   "vegetariano",
+   "autunno"
+  ],
+  "kcalPerServing": 540,
+  "proteinPerServing": 16,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Ricotta",
+    "alternative": "formaggio caprino fresco o yogurt greco denso"
+   },
+   {
+    "ingredient": "Pere",
+    "alternative": "mele a fettine sottili o fichi freschi"
+   },
+   {
+    "ingredient": "Noci",
+    "alternative": "mandorle tostate o nocciole"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 484,
+  "slug": "smoothie-mango-yogurt-e-avena",
+  "title": "Smoothie mango, yogurt e avena",
+  "category": "bevande",
+  "description": "Denso e fresco, con mango dolce e yogurt greco: sazia come una colazione e si prepara nel frullatore in cinque minuti.",
+  "baseServings": 2,
+  "totalMinutes": 5,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Mango",
+    "note": "polpa matura, anche surgelata",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt greco",
+    "note": "al naturale",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Fiocchi d'avena",
+    "note": "",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "freddo",
+    "qty": 200,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Miele",
+    "note": "facoltativo, secondo la dolcezza del mango",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lime",
+    "note": "succo",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Ghiaccio",
+    "note": "cubetti, se il mango non è surgelato",
+    "qty": 6,
+    "unit": "pz"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Carica il frullatore",
+    "text": "Metti nel bicchiere mango, yogurt, avena, latte, succo di lime e miele.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Frulla",
+    "text": "Frulla 1-2 minuti alla massima velocità, aggiungendo il ghiaccio a metà, finché è liscio e senza grumi d'avena.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Assaggia",
+    "text": "Assaggia: se è troppo denso aggiungi un goccio di latte, se serve più dolcezza poco miele, e frulla altri 10 secondi.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Servi",
+    "text": "Versa in due bicchieri alti e bevi subito, finché è freddo e cremoso.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Con mango surgelato viene più denso, quasi un gelato morbido da mangiare al cucchiaio. Non conservarlo: l'avena lo addensa troppo.",
+  "tags": [
+   "colazione",
+   "veloce",
+   "vegetariano",
+   "proteico",
+   "frullatore"
+  ],
+  "kcalPerServing": 320,
+  "proteinPerServing": 17,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Mango",
+    "alternative": "pesche, ananas o frutti di bosco surgelati"
+   },
+   {
+    "ingredient": "Latte",
+    "alternative": "bevanda vegetale o acqua fredda"
+   },
+   {
+    "ingredient": "Miele",
+    "alternative": "sciroppo d'acero o niente, se il mango è dolce"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 485,
+  "slug": "barrette-avena-miele-e-semi",
+  "title": "Barrette avena, miele e semi",
+  "category": "colazioni",
+  "description": "Barrette casalinghe morbide e sazianti, perfette da portare al lavoro o tenere in borsa per lo spuntino.",
+  "baseServings": 8,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Fiocchi d'avena",
+    "note": "",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Miele",
+    "note": "",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro di arachidi",
+    "note": "100% arachidi, mescolato bene",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Semi misti",
+    "note": "zucca, girasole e lino",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uvetta",
+    "note": "",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di cocco",
+    "note": "sciolto",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cannella",
+    "note": "1 cucchiaino",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "un pizzico",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Scalda il legante",
+    "text": "In un pentolino scalda a fuoco basso miele, burro di arachidi e olio di cocco finché sono fluidi e amalgamati.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Mescola",
+    "text": "Versa sui fiocchi d'avena con semi, uvetta, cannella e sale. Mescola finché ogni fiocco è lucido e rivestito.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Compatta",
+    "text": "Rovescia in una teglia 20x20 cm foderata di carta forno e pressa forte con il dorso di un cucchiaio bagnato: è il passaggio che le tiene insieme.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci",
+    "text": "Inforna a 170 °C statico per 18-20 minuti, finché i bordi sono dorati.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Taglia da fredde",
+    "text": "Lascia raffreddare completamente in teglia, poi taglia in 8 barrette con un coltello seghettato.",
+    "timerMinutes": 15
+   }
+  ],
+  "notes": "Si conservano 5 giorni in un contenitore ermetico a temperatura ambiente, o 2 settimane in frigo. Da calde si sbriciolano: aspetta che siano fredde per tagliarle.",
+  "tags": [
+   "colazione",
+   "meal prep",
+   "vegetariano",
+   "forno",
+   "spuntino"
+  ],
+  "kcalPerServing": 285,
+  "proteinPerServing": 8,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Burro di arachidi",
+    "alternative": "crema di mandorle o tahina"
+   },
+   {
+    "ingredient": "Uvetta",
+    "alternative": "mirtilli rossi essiccati o datteri a pezzetti"
+   },
+   {
+    "ingredient": "Miele",
+    "alternative": "sciroppo d'acero"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 486,
+  "slug": "muffin-banana-e-cioccolato",
+  "title": "Muffin banana e cioccolato",
+  "category": "dolci",
+  "description": "Il modo migliore per salvare le banane troppo mature: muffin umidi, profumati e pieni di gocce di cioccolato.",
+  "baseServings": 8,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Banane",
+    "note": "molto mature, circa 300 g di polpa",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 220,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero",
+    "note": "",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "a temperatura ambiente",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di semi",
+    "note": "",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt bianco",
+    "note": "",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cioccolato fondente",
+    "note": "a gocce o a pezzetti",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lievito per dolci",
+    "note": "mezza bustina",
+    "qty": 8,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cannella",
+    "note": "1 cucchiaino",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "un pizzico",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Scalda il forno",
+    "text": "Accendi il forno a 180 °C statico e fodera uno stampo da muffin con 8 pirottini.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Schiaccia le banane",
+    "text": "Schiaccia le banane con una forchetta fino a una purea grossolana, poi unisci uova, zucchero, olio e yogurt.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Unisci i secchi",
+    "text": "Aggiungi farina, lievito, cannella e sale setacciati insieme. Mescola poco, giusto finché la farina sparisce: l'impasto deve restare grumoso.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cioccolato e stampi",
+    "text": "Incorpora il cioccolato, distribuisci nei pirottini riempiendoli per tre quarti.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci",
+    "text": "Inforna 20-22 minuti: lo stecchino deve uscire con qualche briciola umida, non bagnato.",
+    "timerMinutes": 22
+   }
+  ],
+  "notes": "Si conservano 3 giorni in contenitore chiuso e si congelano benissimo già cotti: 30 secondi al microonde e tornano soffici.",
+  "tags": [
+   "dolce",
+   "forno",
+   "vegetariano",
+   "meal prep",
+   "svuota-frigo"
+  ],
+  "kcalPerServing": 320,
+  "proteinPerServing": 6,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Yogurt bianco",
+    "alternative": "latte o bevanda vegetale, stessa quantità"
+   },
+   {
+    "ingredient": "Cioccolato fondente",
+    "alternative": "noci tritate o uvetta"
+   },
+   {
+    "ingredient": "Olio di semi",
+    "alternative": "burro fuso, stessa quantità"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 487,
+  "slug": "torta-soffice-al-limone-e-semi-di-papavero",
+  "title": "Torta soffice al limone e semi di papavero",
+  "category": "dolci",
+  "description": "Soffice, profumatissima di limone e con il croccantino dei semi di papavero: la torta da colazione che finisce in fretta.",
+  "baseServings": 8,
+  "totalMinutes": 55,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 280,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero",
+    "note": "",
+    "qty": 180,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "a temperatura ambiente",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "morbido",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt bianco",
+    "note": "",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limoni",
+    "note": "scorza di entrambi, succo di uno",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Semi di papavero",
+    "note": "",
+    "qty": 25,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lievito per dolci",
+    "note": "una bustina",
+    "qty": 16,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "",
+    "qty": 50,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero a velo",
+    "note": "per la glassa con poco succo di limone",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "un pizzico",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Monta burro e zucchero",
+    "text": "Lavora burro morbido e zucchero con le fruste 3 minuti, finché il composto è chiaro e spumoso.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Uova e limone",
+    "text": "Aggiungi le uova una alla volta, poi scorza, succo di limone e yogurt.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Farina e semi",
+    "text": "Incorpora farina, lievito e sale setacciati alternando con il latte, infine i semi di papavero.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci",
+    "text": "Versa in uno stampo da 22 cm imburrato e infarinato, inforna a 175 °C statico per 35-40 minuti. Prova stecchino asciutto.",
+    "timerMinutes": 40
+   },
+   {
+    "title": "Glassa",
+    "text": "Da tiepida, versa sopra lo zucchero a velo sciolto con 1-2 cucchiai di succo di limone: deve colare denso.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Resta soffice 3-4 giorni sotto una campana. I semi di papavero si possono tostare 1 minuto in padella asciutta per un profumo più intenso.",
+  "tags": [
+   "dolce",
+   "forno",
+   "vegetariano",
+   "colazione"
+  ],
+  "kcalPerServing": 390,
+  "proteinPerServing": 7,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Yogurt bianco",
+    "alternative": "ricotta setacciata o panna acida"
+   },
+   {
+    "ingredient": "Semi di papavero",
+    "alternative": "semi di sesamo o scorza d'arancia in più"
+   },
+   {
+    "ingredient": "Burro",
+    "alternative": "olio di semi, 100 g"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 488,
+  "slug": "torta-soffice-pere-e-cioccolato",
+  "title": "Torta soffice pere e cioccolato",
+  "category": "dolci",
+  "description": "Pere fondenti e cioccolato fondente in un impasto morbido: un classico abbinamento che non sbaglia mai.",
+  "baseServings": 8,
+  "totalMinutes": 60,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero",
+    "note": "",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "fuso e intiepidito",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "",
+    "qty": 80,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pere",
+    "note": "circa 400 g, sode, a cubetti",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cioccolato fondente",
+    "note": "a pezzetti grossolani",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lievito per dolci",
+    "note": "una bustina",
+    "qty": 16,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cannella",
+    "note": "mezzo cucchiaino",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "un pizzico",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Prepara le pere",
+    "text": "Sbuccia le pere, tagliale a cubetti e infarinali leggermente con un cucchiaio della farina: così non affondano tutte sul fondo.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Impasto",
+    "text": "Monta uova e zucchero 3 minuti finché sono chiari, poi unisci burro fuso e latte a filo.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Secchi e ripieno",
+    "text": "Incorpora farina, lievito, cannella e sale, infine pere e cioccolato mescolando delicatamente.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci",
+    "text": "Versa in uno stampo da 22 cm foderato, inforna a 175 °C statico per 40-45 minuti. Lo stecchino deve uscire quasi asciutto.",
+    "timerMinutes": 45
+   },
+   {
+    "title": "Riposo",
+    "text": "Lascia intiepidire 15 minuti prima di sformare: le pere calde rendono la torta fragile.",
+    "timerMinutes": 15
+   }
+  ],
+  "notes": "Il giorno dopo è ancora più buona. Con pere molto mature riduci lo zucchero a 120 g.",
+  "tags": [
+   "dolce",
+   "forno",
+   "vegetariano",
+   "autunno"
+  ],
+  "kcalPerServing": 425,
+  "proteinPerServing": 7,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Pere",
+    "alternative": "mele a cubetti con un po' di cannella in più"
+   },
+   {
+    "ingredient": "Cioccolato fondente",
+    "alternative": "cacao amaro 30 g nell'impasto"
+   },
+   {
+    "ingredient": "Burro",
+    "alternative": "olio di semi, 80 g"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 489,
+  "slug": "crostata-con-confettura-di-lamponi-e-mandorle",
+  "title": "Crostata con confettura di lamponi e mandorle",
+  "category": "dolci",
+  "description": "Frolla friabile, confettura di lamponi acidula e mandorle tostate sopra: semplice, bella e sempre apprezzata.",
+  "baseServings": 8,
+  "totalMinutes": 75,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "freddo, a cubetti",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero",
+    "note": "",
+    "qty": 110,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "più un tuorlo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Confettura di lamponi",
+    "note": "",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Mandorle a lamelle",
+    "note": "",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "scorza grattugiata",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lievito per dolci",
+    "note": "un cucchiaino scarso",
+    "qty": 4,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "un pizzico",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Frolla",
+    "text": "Sabbiate farina, burro freddo, zucchero, lievito e sale con la punta delle dita, poi unisci uovo, tuorlo e scorza. Impasta poco, forma un panetto e riposa in frigo 30 minuti.",
+    "timerMinutes": 30
+   },
+   {
+    "title": "Stendi",
+    "text": "Stendi tre quarti della frolla a 4-5 mm e fodera uno stampo da crostata da 24 cm. Bucherella il fondo con una forchetta.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Farcisci",
+    "text": "Spalma la confettura di lamponi in uno strato uniforme, lasciando 1 cm libero dal bordo.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Griglia e mandorle",
+    "text": "Con la frolla rimasta fai strisce per la griglia, poi cospargi le mandorle a lamelle su tutta la superficie.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci",
+    "text": "Inforna a 180 °C statico per 30-35 minuti, finché frolla e mandorle sono dorate. Raffredda completamente prima di tagliare.",
+    "timerMinutes": 35
+   }
+  ],
+  "notes": "Si conserva 4 giorni a temperatura ambiente. Se la confettura è molto liquida, mescolala con un cucchiaio di pangrattato o farina di mandorle.",
+  "tags": [
+   "dolce",
+   "forno",
+   "vegetariano"
+  ],
+  "kcalPerServing": 460,
+  "proteinPerServing": 6,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Confettura di lamponi",
+    "alternative": "confettura di fragole o frutti di bosco"
+   },
+   {
+    "ingredient": "Mandorle a lamelle",
+    "alternative": "nocciole tritate grossolanamente"
+   },
+   {
+    "ingredient": "Burro",
+    "alternative": "margarina vegetale, stessa quantità"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 490,
+  "slug": "blondies-al-cioccolato-bianco-e-lamponi",
+  "title": "Blondies al cioccolato bianco e lamponi",
+  "category": "dolci",
+  "description": "Quadretti dorati e burrosi, dolci di zucchero di canna e cioccolato bianco, con l'acidità dei lamponi a bilanciare.",
+  "baseServings": 8,
+  "totalMinutes": 45,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 180,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero di canna",
+    "note": "",
+    "qty": 180,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Burro",
+    "note": "fuso",
+    "qty": 130,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cioccolato bianco",
+    "note": "a pezzetti",
+    "qty": 120,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lamponi",
+    "note": "freschi o surgelati non scongelati",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vaniglia",
+    "note": "estratto o semi di mezza bacca",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "mezzo cucchiaino",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Base burrosa",
+    "text": "Mescola burro fuso e zucchero di canna finché lo zucchero si scioglie in parte, poi unisci uova e vaniglia.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Farina",
+    "text": "Incorpora farina e sale senza lavorare troppo: l'impasto deve restare denso e lucido.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cioccolato e lamponi",
+    "text": "Aggiungi il cioccolato bianco, versa in una teglia 20x20 cm foderata e distribuisci i lamponi premendoli appena in superficie.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Cuoci",
+    "text": "Inforna a 175 °C statico per 25-28 minuti: i bordi dorati, il centro ancora leggermente morbido. Non cuocere oltre, devono restare fondenti.",
+    "timerMinutes": 28
+   },
+   {
+    "title": "Taglia",
+    "text": "Raffredda completamente in teglia, poi taglia in 8 quadretti.",
+    "timerMinutes": 20
+   }
+  ],
+  "notes": "Con lamponi surgelati aggiungi 2-3 minuti di cottura. Si conservano 4 giorni in contenitore ermetico, meglio in frigo d'estate.",
+  "tags": [
+   "dolce",
+   "forno",
+   "vegetariano"
+  ],
+  "kcalPerServing": 395,
+  "proteinPerServing": 5,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Lamponi",
+    "alternative": "fragole a pezzetti o mirtilli"
+   },
+   {
+    "ingredient": "Cioccolato bianco",
+    "alternative": "cioccolato al latte o noci pecan"
+   },
+   {
+    "ingredient": "Zucchero di canna",
+    "alternative": "zucchero bianco, sapore meno caramellato"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 491,
+  "slug": "panna-cotta-allo-yogurt-con-frutti-di-bosco",
+  "title": "Panna cotta allo yogurt con frutti di bosco",
+  "category": "dolci",
+  "description": "Più fresca e leggera della classica, con l'acidità dello yogurt e una salsa rapida di frutti di bosco.",
+  "baseServings": 4,
+  "totalMinutes": 25,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt greco",
+    "note": "al naturale, intero",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Panna fresca",
+    "note": "",
+    "qty": 250,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero",
+    "note": "",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Gelatina in fogli",
+    "note": "4 fogli",
+    "qty": 8,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa",
+    "name": "Frutti di bosco",
+    "note": "misti, freschi o surgelati",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa",
+    "name": "Miele",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Vaniglia",
+    "note": "estratto o semi di mezza bacca",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Ammolla la gelatina",
+    "text": "Metti i fogli di gelatina in acqua fredda per 10 minuti.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Scalda panna e latte",
+    "text": "Scalda panna, latte, zucchero e vaniglia fino a sfiorare il bollore, senza far bollire. Togli dal fuoco e sciogli dentro la gelatina strizzata.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Unisci lo yogurt",
+    "text": "Lascia intiepidire 5 minuti, poi incorpora lo yogurt mescolando bene. Versa in 4 bicchieri o stampini.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Riposo in frigo",
+    "text": "Fai rassodare in frigorifero almeno 4 ore, meglio tutta la notte.",
+    "timerMinutes": 240
+   },
+   {
+    "title": "Salsa di frutti di bosco",
+    "text": "Cuoci i frutti di bosco con miele e succo di limone 3-4 minuti finché rilasciano il succo. Raffredda e versa sulla panna cotta prima di servire.",
+    "timerMinutes": 4
+   }
+  ],
+  "notes": "In bicchiere non serve sformarla ed è più semplice. Si conserva 3 giorni in frigo, con la salsa aggiunta al momento.",
+  "tags": [
+   "dolce",
+   "senza cottura",
+   "vegetariano",
+   "estate"
+  ],
+  "kcalPerServing": 380,
+  "proteinPerServing": 11,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Yogurt greco",
+    "alternative": "yogurt bianco intero ben scolato"
+   },
+   {
+    "ingredient": "Frutti di bosco",
+    "alternative": "fragole a pezzetti o coulis di lamponi"
+   },
+   {
+    "ingredient": "Gelatina in fogli",
+    "alternative": "agar agar, circa 4 g, da bollire 2 minuti nel latte"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 492,
+  "slug": "tiramisu-alle-fragole",
+  "title": "Tiramisù alle fragole",
+  "category": "dolci",
+  "description": "Versione fresca e primaverile del tiramisù: crema leggera al mascarpone e yogurt, savoiardi e tante fragole.",
+  "baseServings": 6,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Mascarpone",
+    "note": "",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt greco",
+    "note": "",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Panna fresca",
+    "note": "da montare",
+    "qty": 150,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Savoiardi",
+    "note": "",
+    "qty": 180,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Fragole",
+    "note": "",
+    "qty": 450,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero",
+    "note": "",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte",
+    "note": "per inzuppare, con poco succo di limone",
+    "qty": 100,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo e scorza",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Menta",
+    "note": "foglie per decorare",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Fragole",
+    "text": "Taglia 300 g di fragole a pezzetti e mescolale con 20 g di zucchero e il succo di limone. Lascia macerare 15 minuti: il succo servirà per inzuppare.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Crema",
+    "text": "Lavora mascarpone, yogurt, zucchero rimasto e scorza di limone, poi incorpora delicatamente la panna montata a neve morbida.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Primo strato",
+    "text": "Inzuppa rapidamente i savoiardi nel succo delle fragole allungato con il latte e disponili in una pirofila. Copri con metà crema e metà fragole macerate.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Secondo strato",
+    "text": "Ripeti con savoiardi, crema rimasta e le fragole fresche tenute da parte, tagliate a fettine.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Riposo",
+    "text": "Riposa in frigorifero almeno 3 ore, meglio 6, prima di servire con qualche foglia di menta.",
+    "timerMinutes": 180
+   }
+  ],
+  "notes": "Si conserva 2 giorni in frigo. Non inzuppare troppo i savoiardi: devono restare riconoscibili, non diventare una pappa.",
+  "tags": [
+   "dolce",
+   "senza cottura",
+   "vegetariano",
+   "estate"
+  ],
+  "kcalPerServing": 455,
+  "proteinPerServing": 9,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Fragole",
+    "alternative": "lamponi o pesche mature a fettine"
+   },
+   {
+    "ingredient": "Yogurt greco",
+    "alternative": "altrettanto mascarpone, crema più ricca"
+   },
+   {
+    "ingredient": "Savoiardi",
+    "alternative": "pavesini o fette di pan di Spagna"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 493,
+  "slug": "ramen-di-pollo-con-uovo-marinato",
+  "title": "Ramen di pollo con uovo marinato",
+  "category": "piatti_unici",
+  "description": "Brodo profumato allo zenzero e miso, noodles, pollo tenero e l'uovo marinato dal tuorlo cremoso: il comfort food giapponese a casa.",
+  "baseServings": 2,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Noodles per ramen",
+    "note": "secchi",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Petto di pollo",
+    "note": "in un pezzo solo",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Brodo di pollo",
+    "note": "",
+    "qty": 1000,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Funghi shiitake",
+    "note": "freschi o secchi ammollati",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Spinaci",
+    "note": "freschi",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Mais dolce",
+    "note": "in scatola, scolato",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipollotto",
+    "note": "parte verde a rondelle",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Miso",
+    "note": "pasta",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsa di soia",
+    "note": "più un po' per marinare le uova",
+    "qty": 40,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di sesamo",
+    "note": "",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zenzero fresco",
+    "note": "grattugiato",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi grattugiati",
+    "qty": 2,
+    "unit": "pz"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Uova marinate",
+    "text": "Cuoci le uova 6 minuti e mezzo in acqua bollente, raffreddale in acqua ghiacciata, sbucciale e mettile in un sacchetto con salsa di soia e un po' d'acqua. Riposo minimo 30 minuti, meglio qualche ora.",
+    "timerMinutes": 37
+   },
+   {
+    "title": "Brodo e pollo",
+    "text": "Porta il brodo a leggero bollore con zenzero, aglio e funghi. Immergi il petto di pollo e cuoci dolcemente 15 minuti, poi spegni e lascia riposare nel brodo 5 minuti.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Verdure",
+    "text": "Aggiungi spinaci e mais al brodo caldo per 1 minuto, giusto il tempo di appassire gli spinaci.",
+    "timerMinutes": 1
+   },
+   {
+    "title": "Noodles",
+    "text": "Cuoci i noodles a parte secondo i tempi della confezione, scolali e dividili in due ciotole grandi.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Assembla",
+    "text": "Sciogli il miso in un mestolo di brodo caldo (non bollente) e uniscilo al resto con salsa di soia e olio di sesamo. Versa sulle ciotole, aggiungi pollo a fette, verdure, uovo tagliato a metà e cipollotto.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il miso non deve bollire, perde profumo. Il pollo cotto dolcemente nel brodo resta succoso: non farlo bollire forte.",
+  "tags": [
+   "etnica",
+   "giapponese",
+   "proteico",
+   "piatto unico"
+  ],
+  "kcalPerServing": 650,
+  "proteinPerServing": 45,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Petto di pollo",
+    "alternative": "cosce disossate, più succose, 18 minuti di cottura"
+   },
+   {
+    "ingredient": "Funghi shiitake",
+    "alternative": "champignon o funghi misti"
+   },
+   {
+    "ingredient": "Miso",
+    "alternative": "un cucchiaio in più di salsa di soia"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 494,
+  "slug": "curry-verde-tailandese-con-pollo-e-verdure",
+  "title": "Curry verde tailandese con pollo e verdure",
+  "category": "piatti_unici",
+  "description": "Piccante, cremoso e profumato di lime e basilico: il curry verde con latte di cocco servito sul riso basmati.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Petto di pollo",
+    "note": "a bocconcini",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Latte di cocco",
+    "note": "una lattina",
+    "qty": 400,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pasta di curry verde",
+    "note": "regola secondo la piccantezza",
+    "qty": 50,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoni",
+    "note": "uno rosso e uno giallo, a strisce",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "a mezze rondelle",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "a spicchi",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di semi",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Riso basmati",
+    "note": "",
+    "qty": 280,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lime",
+    "note": "succo e scorza",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Basilico",
+    "note": "foglie, meglio thai se lo trovi",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsa di pesce",
+    "note": "o salsa di soia",
+    "qty": 15,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchero di canna",
+    "note": "per bilanciare",
+    "qty": 10,
+    "unit": "g"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Riso",
+    "text": "Cuoci il riso basmati per assorbimento: risciacqualo, coprilo con 420 ml d'acqua, coperchio e fuoco basso 12 minuti, poi riposo 5 minuti senza aprire.",
+    "timerMinutes": 17
+   },
+   {
+    "title": "Tosta la pasta di curry",
+    "text": "Scalda l'olio in un wok o tegame largo, friggi la pasta di curry verde 1 minuto finché profuma, poi aggiungi metà latte di cocco e fai ridurre finché si vede l'olio in superficie.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Pollo",
+    "text": "Unisci il pollo e cuocilo 5-6 minuti mescolando, finché cambia colore da tutti i lati.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Verdure e cocco",
+    "text": "Aggiungi peperoni, zucchine, cipolla e il resto del latte di cocco. Cuoci 8-10 minuti: le verdure devono restare croccanti.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Bilancia e servi",
+    "text": "Condisci con salsa di pesce, zucchero, succo e scorza di lime. Fuori dal fuoco unisci il basilico e servi sul riso.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "La pasta di curry verde è già piccante: parti da 40 g se non ami il piccante forte. Il giorno dopo, riscaldato, è ancora più buono.",
+  "tags": [
+   "etnica",
+   "thailandese",
+   "piccante",
+   "piatto unico",
+   "proteico"
+  ],
+  "kcalPerServing": 685,
+  "proteinPerServing": 38,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Petto di pollo",
+    "alternative": "gamberi, aggiunti negli ultimi 4 minuti"
+   },
+   {
+    "ingredient": "Pasta di curry verde",
+    "alternative": "pasta di curry rosso, sapore diverso ma stessa procedura"
+   },
+   {
+    "ingredient": "Salsa di pesce",
+    "alternative": "salsa di soia più un pizzico di sale"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 495,
+  "slug": "pad-thai-vegetariano-con-tofu-e-arachidi",
+  "title": "Pad thai vegetariano con tofu e arachidi",
+  "category": "piatti_unici",
+  "description": "Noodles di riso saltati nel wok con tofu dorato, uova, germogli e arachidi: dolce, salato e acidulo in equilibrio.",
+  "baseServings": 2,
+  "totalMinutes": 35,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Noodles di riso",
+    "note": "piatti, da ammollare",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Tofu",
+    "note": "sodo, a cubetti",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Germogli di soia",
+    "note": "",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a julienne",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipollotto",
+    "note": "a tronchetti",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Arachidi",
+    "note": "tostate e tritate grossolanamente",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di semi",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa",
+    "name": "Salsa di soia",
+    "note": "",
+    "qty": 40,
+    "unit": "ml"
+   },
+   {
+    "group": "Per la salsa",
+    "name": "Zucchero di canna",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa",
+    "name": "Lime",
+    "note": "succo, più spicchi per servire",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi tritati",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "facoltativo",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Ammolla i noodles",
+    "text": "Copri i noodles di riso con acqua tiepida per 20 minuti: devono ammorbidirsi ma restare al dente, finiranno nel wok. Scolali.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Salsa",
+    "text": "Mescola salsa di soia, zucchero di canna, succo di lime e 3 cucchiai d'acqua finché lo zucchero si scioglie.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Dora il tofu",
+    "text": "Nel wok ben caldo con metà olio, rosola i cubetti di tofu 5-6 minuti finché sono dorati su più lati. Mettili da parte.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Uova e verdure",
+    "text": "Nello stesso wok con l'olio rimasto soffriggi aglio e peperoncino, aggiungi carote e cipollotto 2 minuti, poi sposta tutto di lato e strapazza le uova.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Salta tutto",
+    "text": "Unisci noodles, tofu e salsa: salta a fuoco vivo 2-3 minuti finché i noodles assorbono la salsa. Fuori dal fuoco aggiungi germogli, arachidi e servi con spicchi di lime.",
+    "timerMinutes": 3
+   }
+  ],
+  "notes": "Il segreto è il wok ben caldo e gli ingredienti pronti prima di iniziare: la cottura finale dura pochi minuti. Non cuocere i germogli, devono restare croccanti.",
+  "tags": [
+   "etnica",
+   "thailandese",
+   "vegetariano",
+   "wok",
+   "piatto unico"
+  ],
+  "kcalPerServing": 680,
+  "proteinPerServing": 27,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Tofu",
+    "alternative": "tempeh o uova in più"
+   },
+   {
+    "ingredient": "Germogli di soia",
+    "alternative": "cavolo cappuccio a julienne fine"
+   },
+   {
+    "ingredient": "Arachidi",
+    "alternative": "anacardi tostati"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 496,
+  "slug": "bibimbap-vegetariano-con-uovo",
+  "title": "Bibimbap vegetariano con uovo",
+  "category": "piatti_unici",
+  "description": "La ciotola coreana di riso con verdure saltate una a una, uovo all'occhio di bue e salsa piccante da mescolare tutto insieme.",
+  "baseServings": 2,
+  "totalMinutes": 45,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Riso",
+    "note": "a chicco corto o basmati",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Spinaci",
+    "note": "freschi",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Carote",
+    "note": "a julienne",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zucchine",
+    "note": "a julienne",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Funghi champignon",
+    "note": "a fettine",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Germogli di soia",
+    "note": "",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di sesamo",
+    "note": "diviso tra verdure e riso",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di semi",
+    "note": "per saltare le verdure",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa",
+    "name": "Salsa gochujang",
+    "note": "pasta di peperoncino coreana",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa",
+    "name": "Salsa di soia",
+    "note": "",
+    "qty": 15,
+    "unit": "ml"
+   },
+   {
+    "group": "Per la salsa",
+    "name": "Zucchero",
+    "note": "",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Semi di sesamo",
+    "note": "tostati",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchio grattugiato",
+    "qty": 1,
+    "unit": "pz"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Riso",
+    "text": "Cuoci il riso per assorbimento con 240 ml d'acqua: coperchio, fuoco basso 12 minuti, riposo 5 minuti. Condiscilo con metà olio di sesamo.",
+    "timerMinutes": 17
+   },
+   {
+    "title": "Verdure una a una",
+    "text": "Salta separatamente in padella calda con poco olio di semi: carote 2 minuti, zucchine 2 minuti, funghi 4 minuti finché dorano, germogli 1 minuto. Gli spinaci sbollentali 30 secondi e condiscili con aglio e olio di sesamo.",
+    "timerMinutes": 12
+   },
+   {
+    "title": "Salsa",
+    "text": "Mescola gochujang, salsa di soia, zucchero e 2 cucchiai d'acqua fino a una salsa fluida.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Uova",
+    "text": "Cuoci le uova all'occhio di bue con il tuorlo ancora morbido.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Componi",
+    "text": "Dividi il riso in due ciotole, disponi le verdure a spicchi separati, al centro l'uovo. Completa con salsa, semi di sesamo e mescola tutto prima di mangiare.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Ogni verdura va saltata a parte per mantenere colori e consistenze diverse. Ottimo svuota-frigo: vanno bene quasi tutte le verdure a julienne.",
+  "tags": [
+   "etnica",
+   "coreana",
+   "vegetariano",
+   "piatto unico",
+   "svuota-frigo"
+  ],
+  "kcalPerServing": 540,
+  "proteinPerServing": 18,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Salsa gochujang",
+    "alternative": "salsa piccante tipo sriracha con un pizzico di zucchero"
+   },
+   {
+    "ingredient": "Funghi champignon",
+    "alternative": "funghi shiitake a fettine"
+   },
+   {
+    "ingredient": "Spinaci",
+    "alternative": "bietole o cavolo nero sbollentato"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 497,
+  "slug": "tacos-di-pesce-con-cavolo-e-lime",
+  "title": "Tacos di pesce con cavolo e lime",
+  "category": "piatti_unici",
+  "description": "Pesce in pastella croccante, insalata di cavolo acidula e salsa allo yogurt e lime, nelle tortillas calde: freschi e divertenti.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Merluzzo",
+    "note": "filetti senza pelle, a strisce spesse",
+    "qty": 600,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Tortillas di mais",
+    "note": "o di grano piccole",
+    "qty": 8,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cavolo cappuccio",
+    "note": "a julienne fine",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Avocado",
+    "note": "a fettine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Per la salsa",
+    "name": "Yogurt greco",
+    "note": "",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lime",
+    "note": "succo di entrambi, scorza di uno",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Per la pastella",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 80,
+    "unit": "g"
+   },
+   {
+    "group": "Per la pastella",
+    "name": "Acqua frizzante",
+    "note": "ghiacciata",
+    "qty": 120,
+    "unit": "ml"
+   },
+   {
+    "group": "Per la pastella",
+    "name": "Paprika affumicata",
+    "note": "1 cucchiaino",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di semi",
+    "note": "per friggere in padella",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Coriandolo",
+    "note": "o prezzemolo, tritato",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Insalata di cavolo",
+    "text": "Condisci il cavolo con succo di mezzo lime, un pizzico di sale e metà coriandolo. Massaggialo con le mani e lascialo riposare: si ammorbidisce restando croccante.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Salsa allo yogurt",
+    "text": "Mescola yogurt, scorza e succo di un lime, sale e un cucchiaio d'acqua se serve più fluida.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Pastella e pesce",
+    "text": "Mescola farina, paprika e sale con l'acqua frizzante ghiacciata, senza lavorare troppo. Sala le strisce di merluzzo, immergile nella pastella e friggile in olio caldo 3-4 minuti per lato finché sono dorate. Scola su carta.",
+    "timerMinutes": 8
+   },
+   {
+    "title": "Scalda le tortillas",
+    "text": "Scalda le tortillas in padella asciutta 30 secondi per lato e tienile avvolte in un canovaccio.",
+    "timerMinutes": 4
+   },
+   {
+    "title": "Assembla",
+    "text": "Su ogni tortilla: salsa allo yogurt, cavolo, pesce croccante, avocado, coriandolo e una spruzzata di lime.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "La pastella con acqua frizzante ghiacciata viene più leggera e croccante. Servi subito: il pesce fritto aspetta male.",
+  "tags": [
+   "etnica",
+   "messicana",
+   "pesce",
+   "piatto unico"
+  ],
+  "kcalPerServing": 575,
+  "proteinPerServing": 32,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Merluzzo",
+    "alternative": "orata, branzino o gamberi sgusciati"
+   },
+   {
+    "ingredient": "Yogurt greco",
+    "alternative": "maionese alleggerita con yogurt"
+   },
+   {
+    "ingredient": "Cavolo cappuccio",
+    "alternative": "insalata iceberg a julienne"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 498,
+  "slug": "burrito-con-manzo-riso-e-fagioli",
+  "title": "Burrito con manzo, riso e fagioli",
+  "category": "piatti_unici",
+  "description": "Tortillas grandi ripiene di manzo speziato, riso, fagioli neri e formaggio filante, tostate in padella: un pasto completo in mano.",
+  "baseServings": 4,
+  "totalMinutes": 45,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Tortillas di grano",
+    "note": "grandi, da burrito",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Manzo macinato",
+    "note": "",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Riso",
+    "note": "a chicco lungo",
+    "qty": 160,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Fagioli neri",
+    "note": "cotti e scolati",
+    "qty": 240,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Mais dolce",
+    "note": "scolato",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Formaggio cheddar",
+    "note": "grattugiato, o altro formaggio filante",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Passata di pomodoro",
+    "note": "",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Avocado",
+    "note": "a fettine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Paprika affumicata",
+    "note": "2 cucchiaini",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cumino",
+    "note": "1 cucchiaino",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lime",
+    "note": "succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Riso",
+    "text": "Cuoci il riso per assorbimento con 240 ml d'acqua salata: coperchio, fuoco basso 12 minuti, riposo 5 minuti. Sgranalo con succo di lime.",
+    "timerMinutes": 17
+   },
+   {
+    "title": "Manzo speziato",
+    "text": "Rosola cipolla e manzo in olio a fuoco vivo 6-8 minuti, sbriciolando la carne, finché è ben dorata. Aggiungi paprika, cumino, sale e passata e cuoci altri 5 minuti finché il sugo si restringe.",
+    "timerMinutes": 13
+   },
+   {
+    "title": "Fagioli e mais",
+    "text": "Scalda fagioli e mais in un pentolino con un pizzico di sale e cumino.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Farcisci",
+    "text": "Scalda le tortillas per renderle flessibili. Al centro di ognuna disponi in fila riso, manzo, fagioli e mais, formaggio e avocado, lasciando liberi i bordi.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Chiudi e tosta",
+    "text": "Ripiega i lati corti, poi arrotola stretto. Tosta i burrito in padella asciutta 2 minuti per lato, con la chiusura sotto per prima: si sigillano e diventano croccanti.",
+    "timerMinutes": 4
+   }
+  ],
+  "notes": "Non esagerare con i liquidi nel ripieno o la tortilla si rompe. Si possono preparare in anticipo e tostare al momento; in freezer, già arrotolati, durano un mese.",
+  "tags": [
+   "etnica",
+   "messicana",
+   "piatto unico",
+   "meal prep"
+  ],
+  "kcalPerServing": 760,
+  "proteinPerServing": 38,
+  "vegetarian": false,
+  "substitutions": [
+   {
+    "ingredient": "Manzo macinato",
+    "alternative": "pollo a striscioline speziato allo stesso modo"
+   },
+   {
+    "ingredient": "Fagioli neri",
+    "alternative": "fagioli borlotti o rossi"
+   },
+   {
+    "ingredient": "Formaggio cheddar",
+    "alternative": "scamorza o mozzarella ben scolata"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 499,
+  "slug": "falafel-wrap-con-tahina-e-verdure",
+  "title": "Falafel wrap con tahina e verdure",
+  "category": "piatti_unici",
+  "description": "Falafel croccanti di ceci ed erbe, salsa tahina al limone e verdure fresche arrotolati nella piadina.",
+  "baseServings": 4,
+  "totalMinutes": 50,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Ceci secchi",
+    "note": "ammollati 12 ore, NON cotti",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "piccola, a pezzi",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Prezzemolo",
+    "note": "foglie",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Farina di ceci",
+    "note": "o farina 00",
+    "qty": 40,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cumino",
+    "note": "2 cucchiaini",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di semi",
+    "note": "per cuocere i falafel in padella o forno",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Piadine",
+    "note": "grandi",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Per la salsa",
+    "name": "Tahina",
+    "note": "",
+    "qty": 60,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa",
+    "name": "Yogurt bianco",
+    "note": "",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Per la salsa",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodori",
+    "note": "a fettine",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Insalata",
+    "note": "lattuga o misticanza",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cetriolo",
+    "note": "a rondelle",
+    "qty": 1,
+    "unit": "pz"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Impasto falafel",
+    "text": "Scola i ceci ammollati e frullali a intermittenza con cipolla, erbe, aglio, cumino e sale: deve restare granuloso, non una crema. Unisci la farina di ceci e riposa in frigo 20 minuti.",
+    "timerMinutes": 20
+   },
+   {
+    "title": "Salsa tahina",
+    "text": "Mescola tahina, yogurt, succo di limone e sale, allungando con acqua fredda un cucchiaio alla volta finché è fluida e chiara.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Forma e cuoci",
+    "text": "Con le mani bagnate forma 16 polpettine schiacciate. Cuocile in padella con l'olio caldo 4-5 minuti per lato finché sono ben dorate e croccanti, oppure in forno a 200 °C per 20 minuti girandole a metà.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Assembla",
+    "text": "Scalda le piadine, spalmale di salsa tahina, aggiungi insalata, pomodoro, cetriolo e 4 falafel per piadina. Arrotola stretto e servi con altra salsa.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "I ceci devono essere ammollati ma crudi: con quelli cotti in scatola i falafel si disfano in cottura. L'impasto si conserva un giorno in frigo.",
+  "tags": [
+   "etnica",
+   "mediorientale",
+   "vegetariano",
+   "piatto unico"
+  ],
+  "kcalPerServing": 615,
+  "proteinPerServing": 20,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Ceci secchi",
+    "alternative": "fave secche ammollate, come nella versione egiziana"
+   },
+   {
+    "ingredient": "Piadine",
+    "alternative": "pane pita o tortillas di grano"
+   },
+   {
+    "ingredient": "Tahina",
+    "alternative": "yogurt greco con aglio e limone"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 500,
+  "slug": "huevos-rancheros-con-fagioli-neri-e-avocado",
+  "title": "Huevos rancheros con fagioli neri e avocado",
+  "category": "piatti_unici",
+  "description": "Uova in salsa di pomodoro speziata su tortillas tostate, con fagioli neri e avocado: la colazione messicana che vale un pranzo.",
+  "baseServings": 2,
+  "totalMinutes": 30,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Uova",
+    "note": "",
+    "qty": 4,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Tortillas di mais",
+    "note": "grandi, o 4 piccole",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Fagioli neri",
+    "note": "cotti e scolati",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodori pelati",
+    "note": "schiacciati con le mani",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Avocado",
+    "note": "a fettine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "piccola, tritata",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperone",
+    "note": "rosso, a cubetti",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio extravergine d'oliva",
+    "note": "",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Feta",
+    "note": "sbriciolata, facoltativa",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Lime",
+    "note": "succo",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Coriandolo",
+    "note": "o prezzemolo",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cumino",
+    "note": "mezzo cucchiaino",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Peperoncino",
+    "note": "a piacere",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Salsa ranchera",
+    "text": "Soffriggi cipolla e peperone in olio 5 minuti, aggiungi pomodori pelati, cumino, peperoncino e sale. Cuoci 10 minuti finché la salsa si restringe.",
+    "timerMinutes": 15
+   },
+   {
+    "title": "Fagioli",
+    "text": "Scalda i fagioli neri in un pentolino con un pizzico di sale e cumino, schiacciandone qualcuno con la forchetta per renderli cremosi.",
+    "timerMinutes": 5
+   },
+   {
+    "title": "Tortillas",
+    "text": "Tosta le tortillas in padella asciutta finché sono calde e leggermente croccanti ai bordi, poi dividile nei piatti.",
+    "timerMinutes": 2
+   },
+   {
+    "title": "Uova nella salsa",
+    "text": "Fai 4 incavi nella salsa, rompi dentro le uova, copri e cuoci a fuoco basso 5-6 minuti: albume rappreso, tuorlo morbido.",
+    "timerMinutes": 6
+   },
+   {
+    "title": "Componi",
+    "text": "Sulle tortillas metti fagioli, uova con la loro salsa, avocado con succo di lime, feta e coriandolo.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Se preferisci il tuorlo sodo, prolunga la cottura coperta di 2 minuti. La salsa si può preparare il giorno prima.",
+  "tags": [
+   "etnica",
+   "messicana",
+   "vegetariano",
+   "piatto unico",
+   "colazione"
+  ],
+  "kcalPerServing": 650,
+  "proteinPerServing": 26,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Fagioli neri",
+    "alternative": "fagioli borlotti o rossi"
+   },
+   {
+    "ingredient": "Feta",
+    "alternative": "queso fresco o ricotta salata"
+   },
+   {
+    "ingredient": "Tortillas di mais",
+    "alternative": "pane tostato rustico"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 501,
+  "slug": "chana-masala-ceci-speziati-al-pomodoro-con-riso-basmati",
+  "title": "Chana masala: ceci speziati al pomodoro con riso basmati",
+  "category": "piatti_unici",
+  "description": "Ceci in una salsa densa di pomodoro, zenzero e garam masala, serviti sul basmati: il curry indiano vegetariano per eccellenza.",
+  "baseServings": 4,
+  "totalMinutes": 40,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Ingredienti",
+    "name": "Ceci",
+    "note": "cotti e scolati, circa 2 scatole",
+    "qty": 480,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Pomodori pelati",
+    "note": "",
+    "qty": 400,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cipolla",
+    "note": "grande, tritata fine",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Riso basmati",
+    "note": "",
+    "qty": 280,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di semi",
+    "note": "",
+    "qty": 30,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Zenzero fresco",
+    "note": "grattugiato",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aglio",
+    "note": "spicchi tritati",
+    "qty": 3,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Garam masala",
+    "note": "2 cucchiaini",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Curcuma",
+    "note": "1 cucchiaino",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Cumino",
+    "note": "1 cucchiaino in polvere",
+    "qty": null,
+    "unit": "q.b."
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Yogurt bianco",
+    "note": "per servire",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Limone",
+    "note": "succo",
+    "qty": 0.5,
+    "unit": "pz"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Coriandolo",
+    "note": "o prezzemolo",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Riso basmati",
+    "text": "Risciacqua il riso, cuocilo per assorbimento con 420 ml d'acqua: coperchio, fuoco basso 12 minuti, riposo 5 minuti senza aprire.",
+    "timerMinutes": 17
+   },
+   {
+    "title": "Base speziata",
+    "text": "Soffriggi la cipolla in olio a fuoco medio 8 minuti finché è dorata: è la base del sapore. Aggiungi zenzero, aglio e spezie e tosta 1 minuto.",
+    "timerMinutes": 9
+   },
+   {
+    "title": "Salsa di pomodoro",
+    "text": "Unisci i pomodori pelati schiacciati e cuoci 10 minuti finché la salsa è densa e l'olio affiora ai bordi.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Ceci",
+    "text": "Aggiungi i ceci con un mestolo della loro acqua o acqua calda, schiacciane qualcuno contro il bordo per addensare. Cuoci 10 minuti.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Finisci",
+    "text": "Regola di sale, aggiungi succo di limone e coriandolo. Servi sul riso con un cucchiaio di yogurt sopra.",
+    "timerMinutes": null
+   }
+  ],
+  "notes": "Il giorno dopo è ancora più buono, le spezie si amalgamano. Si congela benissimo senza il riso, fino a 3 mesi.",
+  "tags": [
+   "etnica",
+   "indiana",
+   "vegetariano",
+   "piatto unico",
+   "meal prep"
+  ],
+  "kcalPerServing": 550,
+  "proteinPerServing": 17,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Ceci",
+    "alternative": "fagioli rossi o lenticchie cotte"
+   },
+   {
+    "ingredient": "Garam masala",
+    "alternative": "curry in polvere di buona qualità"
+   },
+   {
+    "ingredient": "Yogurt bianco",
+    "alternative": "latte di cocco, 100 ml nella salsa"
+   }
+  ],
+  "sourceLabel": "Proposta di Pino",
+  "sourceUrl": "",
+  "imageKey": "",
+  "lastCookedAt": null,
+  "timesCooked": 0
+ },
+ {
+  "id": 502,
+  "slug": "gyoza-vegetariani-con-cavolo-e-funghi",
+  "title": "Gyoza vegetariani con cavolo e funghi",
+  "category": "antipasti",
+  "description": "Raviolini giapponesi dalla base croccante e il sopra morbido al vapore, ripieni di cavolo, funghi e tofu.",
+  "baseServings": 4,
+  "totalMinutes": 60,
+  "pressureMinutes": null,
+  "pressureNote": "",
+  "ingredients": [
+   {
+    "group": "Per la sfoglia",
+    "name": "Farina 00",
+    "note": "",
+    "qty": 250,
+    "unit": "g"
+   },
+   {
+    "group": "Per la sfoglia",
+    "name": "Acqua",
+    "note": "bollente",
+    "qty": 130,
+    "unit": "ml"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Cavolo cappuccio",
+    "note": "tritato fine",
+    "qty": 300,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Funghi champignon",
+    "note": "tritati fine",
+    "qty": 200,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Tofu",
+    "note": "sodo, sbriciolato",
+    "qty": 150,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Carote",
+    "note": "grattugiate",
+    "qty": 100,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Cipollotto",
+    "note": "tritati",
+    "qty": 2,
+    "unit": "pz"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Zenzero fresco",
+    "note": "grattugiato",
+    "qty": 15,
+    "unit": "g"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Aglio",
+    "note": "spicchio grattugiato",
+    "qty": 1,
+    "unit": "pz"
+   },
+   {
+    "group": "Per il ripieno",
+    "name": "Olio di sesamo",
+    "note": "",
+    "qty": 10,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Olio di semi",
+    "note": "per rosolare in padella",
+    "qty": 20,
+    "unit": "g"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Salsa di soia",
+    "note": "più altra per intingere",
+    "qty": 30,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Aceto di riso",
+    "note": "per la salsa di accompagnamento",
+    "qty": 15,
+    "unit": "ml"
+   },
+   {
+    "group": "Ingredienti",
+    "name": "Sale",
+    "note": "",
+    "qty": null,
+    "unit": "q.b."
+   }
+  ],
+  "steps": [
+   {
+    "title": "Sfoglia",
+    "text": "Versa l'acqua bollente sulla farina con un pizzico di sale, mescola con le bacchette o un cucchiaio, poi impasta 5 minuti fino a un panetto liscio. Riposa coperto 30 minuti.",
+    "timerMinutes": 35
+   },
+   {
+    "title": "Ripieno",
+    "text": "Sala il cavolo tritato, lascialo 10 minuti e strizzalo forte: deve perdere l'acqua. Mescolalo con funghi, tofu, carote, cipollotto, zenzero, aglio, olio di sesamo e salsa di soia.",
+    "timerMinutes": 10
+   },
+   {
+    "title": "Forma i gyoza",
+    "text": "Dividi la sfoglia in 24 palline, stendile in dischetti da 8 cm. Un cucchiaino di ripieno al centro, bagna il bordo, chiudi a mezzaluna pizzicando 4-5 pieghe su un lato.",
+    "timerMinutes": null
+   },
+   {
+    "title": "Rosola la base",
+    "text": "Disponi i gyoza in una padella antiaderente con l'olio caldo, base piatta sotto. Rosola 2-3 minuti senza toccarli finché la base è dorata.",
+    "timerMinutes": 3
+   },
+   {
+    "title": "Vapore in padella",
+    "text": "Versa 100 ml d'acqua, copri subito e cuoci 5 minuti finché l'acqua evapora. Scopri e lascia asciugare 1 minuto per riavere la base croccante. Servi con salsa di soia e aceto di riso.",
+    "timerMinutes": 6
+   }
+  ],
+  "notes": "Si congelano da crudi su un vassoio infarinato, poi in sacchetto: si cuociono allo stesso modo con 2 minuti di vapore in più.",
+  "tags": [
+   "etnica",
+   "giapponese",
+   "vegetariano",
+   "padella"
+  ],
+  "kcalPerServing": 345,
+  "proteinPerServing": 11,
+  "vegetarian": true,
+  "substitutions": [
+   {
+    "ingredient": "Tofu",
+    "alternative": "funghi in più e una carota extra"
+   },
+   {
+    "ingredient": "Cavolo cappuccio",
+    "alternative": "cavolo cinese o verza tritata fine"
+   },
+   {
+    "ingredient": "Aceto di riso",
+    "alternative": "aceto di mele con un pizzico di zucchero"
    }
   ],
   "sourceLabel": "Proposta di Pino",
