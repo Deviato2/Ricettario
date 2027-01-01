@@ -60,17 +60,36 @@ for (const r of recipes) {
 check(Object.keys(images).length === recipes.length,
   'foto specifiche attese ' + recipes.length + ' (una per ricetta), trovate ' + Object.keys(images).length);
 const seenUris = new Set();
+let photoBytes = 0;
 for (const r of recipes) {
   const uri = images[String(r.id)];
-  check(typeof uri === 'string' && uri.startsWith('data:image/jpeg;base64,'),
+  /* Alleggerimento in corso: foto WebP 600x400 in arrivo a blocchi,
+     le JPEG 720x480 restanti vengono sostituite subito dopo. */
+  check(typeof uri === 'string' && /^data:image\/(webp|jpeg);base64,/.test(uri),
     'foto specifica mancante/non valida per id ' + r.id + ' (' + r.title + ')');
   if (typeof uri === 'string') {
     check(!seenUris.has(uri), 'foto duplicata per id ' + r.id + ' (' + r.title + ')');
     seenUris.add(uri);
+    const buf = Buffer.from(uri.slice(uri.indexOf(',') + 1), 'base64');
+    photoBytes += buf.length;
+    check(buf.length > 5000 && buf.length < 140000,
+      'foto fuori misura (' + buf.length + ' byte) per id ' + r.id + ' (' + r.title + ')');
+    /* Dimensioni dall'header VP8: larghezza/altezza a 14 bit agli offset 26/28 */
+    const isWebp = buf.length > 30 && buf.toString('ascii', 0, 4) === 'RIFF' &&
+      buf.toString('ascii', 8, 12) === 'WEBP' && buf.toString('ascii', 12, 16) === 'VP8 ';
+    check(!uri.startsWith('data:image/webp') || isWebp, 'header WebP non valido per id ' + r.id + ' (' + r.title + ')');
+    if (isWebp) {
+      const w = buf.readUInt16LE(26) & 0x3fff;
+      const h = buf.readUInt16LE(28) & 0x3fff;
+      check(w === 600 && h === 400,
+        'foto ' + w + 'x' + h + ' invece di 600x400 per id ' + r.id + ' (' + r.title + ')');
+    }
     if (typeof imageForRecipe === 'function')
       check(imageForRecipe(r) === uri, 'imageForRecipe non restituisce la foto specifica per id ' + r.id);
   }
 }
+check(photoBytes < 40000000,
+  'foto troppo pesanti in totale: ' + photoBytes + ' byte');
 for (const [k, v] of Object.entries(images)) {
   check(typeof v === 'string' && v.startsWith('data:image/'), 'foto non valida: ' + k);
   check(recipes.some(r => String(r.id) === k), 'foto per id inesistente: ' + k);
